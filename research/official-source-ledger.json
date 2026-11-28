@@ -13,8 +13,8 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-11-02T09:51:15Z",
-      "lastSuccessfulAt": "2026-11-02T09:51:15Z",
+      "lastAttemptAt": "2026-11-28T23:02:56+00:00",
+      "lastSuccessfulAt": "2026-11-28T23:02:56+00:00",
       "lastResult": "success",
       "resultSummary": "今回抽出範囲に新会場追加未確認。（cloud_web）",
       "lastFailure": {
@@ -36,10 +36,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-11-02T09:51:29Z",
-      "lastSuccessfulAt": "2026-11-02T09:51:29Z",
+      "lastAttemptAt": "2026-11-28T23:02:57+00:00",
+      "lastSuccessfulAt": "2026-11-28T23:02:57+00:00",
       "lastResult": "success",
-      "resultSummary": "既掲載催事。（cloud_web）",
+      "resultSummary": "国内の会場照合、佐野・下田・溝口・水戸は既掲載。",
       "lastFailure": {
         "at": "2026-10-27T22:59:19.367+00:00",
         "kind": "access_limited",
@@ -245,10 +245,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-11-02T09:51:29Z",
-      "lastSuccessfulAt": "2026-11-02T09:51:29Z",
+      "lastAttemptAt": "2026-11-28T23:02:54+00:00",
+      "lastSuccessfulAt": "2026-11-28T23:02:54+00:00",
       "lastResult": "success",
-      "resultSummary": "既掲載海老名・福岡、忠清は国外。（cloud_web）",
+      "resultSummary": "国内の会場照合、静岡PARCOは既掲載。",
       "lastFailure": null,
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。\n朝のweb観測: success。web代替で取得。忠清10/30–11/12は既存rejected候補（海外）、国内新規なし。 観測の時刻精度: 2026-10-22朝の巡回（取得成功の厳密時刻は未保存）。HTTP取得履歴・既知のlastSuccessfulAtを維持。根拠: research/morning-existing-2026-10-22-evidence.json 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回観測は research/morning-20261031/source-observations.json。 今回の観測は取得完了時刻が未記録のため、既存の最終試行・成功日時・結果を保持。観測本文と時刻精度は別記録を参照。 今回の経路別観測は research/evening-20261031/source-observations.json。失敗・部分取得で過去成功日時は消去しない。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。 今回の経路別観測は research/evening-20261102/source-observations.json。既存enabledと過去成功・失敗を保持。"
     },
@@ -470,8 +470,8 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-11-02T09:51:15Z",
-      "lastSuccessfulAt": "2026-11-02T09:51:15Z",
+      "lastAttemptAt": "2026-11-28T23:02:54+00:00",
+      "lastSuccessfulAt": "2026-11-28T23:02:54+00:00",
       "lastResult": "success",
       "resultSummary": "新国内施設追加未確認。（cloud_web）",
       "lastFailure": null,
@@ -16969,9 +16969,9 @@
       "lastAttemptAt": "2026-11-12T14:31:57.654Z",
       "lastSuccessfulAt": "2026-11-12T14:31:57.654Z",
       "lastResult": "success",
-      "resultSummary": "11/24〜30の対象2店WEB整理券と、別の館内券当日6時Airウェイトを確認。店舗券の受付時刻・取得先は未確認。",
+      "resultSummary": "フロアAirウェイトは対象日の当日08:00。各店の店舗整理券・集合場所は別。",
       "lastFailure": null,
-      "note": "今回の根拠は research/nov12-clinic-lucua に記録。未確定の日時・受付状態は推測しない。"
+      "note": "今回の根拠は research/nov12-clinic-lucua に記録。未確定の日時・受付状態は推測しない。 既知の最新公式観測は別記録。正確な取得完了時刻が不明のため、直接取得の履歴を書き換えない。"
     },
     {
       "id": "chiikawa-popup-kyoto-west-20261126",
@@ -17182,6 +17182,110 @@
       "lastSuccessfulAt": "2026-11-15T23:07:20.931Z",
       "lastResult": "success",
       "resultSummary": "公式現行本文の整理券配布時刻・場所・混雑時条件を確認。research/morning-20261116/kobekita-asahikawa-entry-evidence.json"
+    },
+    {
+      "id": "aeon-hamamatsu-ichino-nagano-photo-20261128",
+      "name": "イオンモール浜松市野 くま撮影会",
+      "url": "https://www.aeon.jp/sc/hamamatsuichino/event/event_e95911_as.html",
+      "kind": "venue",
+      "scope": [
+        "official",
+        "nagano"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": "2026-11-28T23:02:54+00:00",
+      "lastSuccessfulAt": "2026-11-28T23:02:54+00:00",
+      "lastResult": "success",
+      "resultSummary": "11/28の1日開催を公式会場ページで確認。物販は対象外。",
+      "lastFailure": null,
+      "note": "公式の掲載情報に限って確認する。"
+    },
+    {
+      "id": "talking-clinic-nurses-print-20261128",
+      "name": "トーキング ちいかわクリニック Tシャツ案内",
+      "url": "https://x.com/talkingheads_0/status/2126616407848669494",
+      "kind": "social",
+      "scope": [
+        "official",
+        "collaboration"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": null,
+      "lastSuccessfulAt": null,
+      "lastResult": "not_checked",
+      "resultSummary": null,
+      "lastFailure": null,
+      "note": "公式の掲載情報に限って確認する。 既知の最新公式観測は別記録。正確な取得完了時刻が不明のため、直接取得の履歴を書き換えない。 メーカー公式ポストを公式広報の転載本文と照合。X直取得403。店頭販売一時停止、11/30交換方法案内、通販の未発送分は差し替え。"
+    },
+    {
+      "id": "mogumogu-fushimi-novelty-ended-20261128",
+      "name": "もぐもぐ本舗伏見 特典終了",
+      "url": "https://www.chiikawamogumogu.jp/2026/11/28/2600/",
+      "kind": "venue",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": null,
+      "lastSuccessfulAt": null,
+      "lastResult": "not_checked",
+      "resultSummary": null,
+      "lastFailure": null,
+      "note": "公式の掲載情報に限って確認する。 既知の最新公式観測は別記録。正確な取得完了時刻が不明のため、直接取得の履歴を書き換えない。 3周年の2種の購入特典終了を確認。"
+    },
+    {
+      "id": "mogumogu-otaru-entry-20261205",
+      "name": "もぐもぐ本舗小樽 週末の入場案内",
+      "url": "https://x.com/chiikawamgmg/status/2126149158847267241",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": null,
+      "lastSuccessfulAt": null,
+      "lastResult": "not_checked",
+      "resultSummary": null,
+      "lastFailure": null,
+      "note": "公式の掲載情報に限って確認する。 既知の最新公式観測は別記録。正確な取得完了時刻が不明のため、直接取得の履歴を書き換えない。 公式発信の転載本文を確認。12/5以降の土日祝、前日20時のLINE整理券。"
+    },
+    {
+      "id": "aeon-sano-popup-20261211",
+      "name": "イオンモール佐野新都市 ちいかわPOP UP",
+      "url": "https://www.aeon.jp/sc/sanoshintoshi/event/event_e95397_as.html",
+      "kind": "venue",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": null,
+      "lastSuccessfulAt": null,
+      "lastResult": "not_checked",
+      "resultSummary": null,
+      "lastFailure": null,
+      "note": "公式の掲載情報に限って確認する。 既知の最新公式観測は別記録。正確な取得完了時刻が不明のため、直接取得の履歴を書き換えない。 現行HTMLで12/11 LINE mogily、開始時刻未確認。旧検索表示の現地配布とは区別。"
+    },
+    {
+      "id": "aeon-shimoda-popup-20261211",
+      "name": "イオンモール下田 ちいかわPOP UP",
+      "url": "https://shimoda.aeonmall.jp/event/06fffcb8-caee-4f29-b9ce-c1e59995f2a0",
+      "kind": "venue",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": null,
+      "lastSuccessfulAt": null,
+      "lastResult": "not_checked",
+      "resultSummary": null,
+      "lastFailure": null,
+      "note": "公式の掲載情報に限って確認する。 既知の最新公式観測は別記録。正確な取得完了時刻が不明のため、直接取得の履歴を書き換えない。 11/28更新本文で12/11〜13 LINE mogilyを確認。開始時刻未確認。"
     }
   ]
 }

@@ -29027,6 +29027,304 @@
       "nextCheck": "公開実体照合後、通常巡回で各店舗の新しい入場・販売条件を確認。",
       "recheckDueAt": "2026-11-16T19:00:00+09:00",
       "publishedAt": null
+    },
+    {
+      "id": "archive-nagano-photo-hamamatsu-20261129",
+      "title": "浜松市野 くま撮影会の終了",
+      "kind": "listing_update",
+      "targetKey": "archive-nagano-photo-hamamatsu-20261129",
+      "sourceIds": [
+        "aeon-hamamatsu-ichino-nagano-photo-20261128"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-11-29",
+      "eventStartsAt": null,
+      "eventEndsAt": "2026-11-28",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-11-29",
+      "evidence": [
+        {
+          "url": "https://www.aeon.jp/sc/hamamatsuichino/event/event_e95911_as.html",
+          "observedAt": "2026-11-29",
+          "summary": "11/28の1日開催を会場案内で確認。同じIDで履歴に移動し、物販は変更しない。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-kuma-photo-2026-11-28-aeon-hamamatsu-ichino"
+        ],
+        "note": "同一企画と既存掲載IDを照合した。"
+      },
+      "listingIds": [
+        "nagano-kuma-photo-2026-11-28-aeon-hamamatsu-ichino"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "decision": "11/28の1日開催を会場案内で確認。同じIDで履歴に移動し、物販は変更しない。",
+      "nextCheck": "更新後の公開JSONと履歴ページを照合。",
+      "recheckDueAt": "2026-11-29",
+      "publishedAt": null
+    },
+    {
+      "id": "clinic-nurses-white-print-20261129",
+      "title": "ちいかわクリニック ナースたち 白Tシャツ販売一時停止",
+      "kind": "listing_update",
+      "targetKey": "clinic-nurses-white-print-20261129",
+      "sourceIds": [
+        "talking-clinic-nurses-print-20261128"
+      ],
+      "officialAnnouncedAt": "2026-11-28",
+      "discoveredAt": "2026-11-29",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-11-29",
+      "evidence": [
+        {
+          "url": "https://x.com/talkingheads_0/status/2126616407848669494",
+          "observedAt": "2026-11-29",
+          "summary": "メーカー公式発表の転載本文で単一商品の販売一時停止、店頭購入分の交換と通販未発送分の差し替えを確認。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-clinic-2026-11-27-tokyo-station",
+          "chiikawa-clinic-2026-11-27-ginza",
+          "chiikawa-clinic-2026-11-27-nagoya-parco",
+          "chiikawa-clinic-2026-11-27-osaka-umeda",
+          "chiikawa-clinic-2026-11-27-hiroshima-parco",
+          "chiikawa-clinic-2026-11-27-sapporo-apia",
+          "chiikawa-clinic-2026-11-27-sendai-parco",
+          "chiikawa-clinic-2026-11-27-amu-kumamoto",
+          "chiikawa-clinic-2026-online"
+        ],
+        "note": "同一企画と既存掲載IDを照合した。"
+      },
+      "listingIds": [
+        "chiikawa-clinic-2026-11-27-tokyo-station",
+        "chiikawa-clinic-2026-11-27-ginza",
+        "chiikawa-clinic-2026-11-27-nagoya-parco",
+        "chiikawa-clinic-2026-11-27-osaka-umeda",
+        "chiikawa-clinic-2026-11-27-hiroshima-parco",
+        "chiikawa-clinic-2026-11-27-sapporo-apia",
+        "chiikawa-clinic-2026-11-27-sendai-parco",
+        "chiikawa-clinic-2026-11-27-amu-kumamoto",
+        "chiikawa-clinic-2026-online"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "decision": "メーカー公式発表の転載本文で単一商品の販売一時停止、店頭購入分の交換と通販未発送分の差し替えを確認。",
+      "nextCheck": "11/30の交換方法案内と販売再開日をメーカー公式サイトと公式Xで再確認。",
+      "recheckDueAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "fushimi-novelty-ended-20261128",
+      "title": "伏見もぐもぐ本舗 3周年の購入特典終了",
+      "kind": "listing_update",
+      "targetKey": "fushimi-novelty-ended-20261128",
+      "sourceIds": [
+        "mogumogu-fushimi-novelty-ended-20261128"
+      ],
+      "officialAnnouncedAt": "2026-11-28",
+      "discoveredAt": "2026-11-28",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-11-28",
+      "evidence": [
+        {
+          "url": "https://www.chiikawamogumogu.jp/2026/11/28/2600/",
+          "observedAt": "2026-11-28",
+          "summary": "2種の購入特典の配布終了を公式で確認。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "mogumogu-fushimi"
+        ],
+        "note": "同一企画と既存掲載IDを照合した。"
+      },
+      "listingIds": [
+        "mogumogu-fushimi"
+      ],
+      "state": "published",
+      "priority": "high",
+      "decision": "2種の購入特典の配布終了を公式で確認。",
+      "nextCheck": "公式の続報を定時巡回で確認。",
+      "recheckDueAt": null,
+      "publishedAt": "2026-11-28T18:12:52+09:00"
+    },
+    {
+      "id": "otaru-wrap-weekend-20261205",
+      "title": "小樽もぐもぐ本舗 土日祝の整理券",
+      "kind": "reservation_update",
+      "targetKey": "otaru-wrap-weekend-20261205",
+      "sourceIds": [
+        "mogumogu-otaru-entry-20261205"
+      ],
+      "officialAnnouncedAt": "2026-11-27T12:00:00+09:00",
+      "discoveredAt": "2026-11-28",
+      "eventStartsAt": "2026-12-05",
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-04T20:00:00+09:00",
+      "reflectDueAt": "2026-12-04T20:00:00+09:00",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawamgmg/status/2126149158847267241",
+          "observedAt": "2026-11-28",
+          "summary": "12/5以降の土日祝は前日20時にLINE整理券。ベビーカステラ店は別。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "mogumogu-otaru"
+        ],
+        "note": "同一企画と既存掲載IDを照合した。"
+      },
+      "listingIds": [
+        "mogumogu-otaru"
+      ],
+      "state": "published",
+      "priority": "high",
+      "decision": "12/5以降の土日祝は前日20時にLINE整理券。ベビーカステラ店は別。",
+      "nextCheck": "公式の続報を定時巡回で確認。",
+      "recheckDueAt": null,
+      "publishedAt": "2026-11-28T18:12:52+09:00"
+    },
+    {
+      "id": "lucua-floor-0800-20261128",
+      "title": "LUCUAフロア券の時刻・集合案内",
+      "kind": "reservation_update",
+      "targetKey": "lucua-floor-0800-20261128",
+      "sourceIds": [
+        "lucua-south-entry-calendar"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-11-28",
+      "eventStartsAt": "2026-11-25",
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-11-29",
+      "evidence": [
+        {
+          "url": "https://www.lucua.jp/south-entry/",
+          "observedAt": "2026-11-28",
+          "summary": "11/25から対象日当日の朝8時に受付。店舗券とは異なる。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-park-store-osaka",
+          "nagano-market-umeda"
+        ],
+        "note": "同一企画と既存掲載IDを照合した。"
+      },
+      "listingIds": [
+        "chiikawa-park-store-osaka",
+        "nagano-market-umeda"
+      ],
+      "state": "published",
+      "priority": "high",
+      "decision": "11/25から対象日当日の朝8時に受付。店舗券とは異なる。",
+      "nextCheck": "公式の続報を定時巡回で確認。",
+      "recheckDueAt": "2026-11-29",
+      "publishedAt": "2026-11-28T22:05:55+09:00"
+    },
+    {
+      "id": "sano-mogily-20261128",
+      "title": "佐野新都市POP UP 初日のLINE整理券",
+      "kind": "reservation_update",
+      "targetKey": "sano-mogily-20261128",
+      "sourceIds": [
+        "aeon-sano-popup-20261211"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-11-28",
+      "eventStartsAt": "2026-12-11",
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "evidence": [
+        {
+          "url": "https://www.aeon.jp/sc/sanoshintoshi/event/event_e95397_as.html",
+          "observedAt": "2026-11-28",
+          "summary": "12/11は現行の会場案内でLINE mogily。時刻と12/12〜13の方法は未確認。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-11-aeon-sano-shintoshin"
+        ],
+        "note": "同一企画と既存掲載IDを照合した。"
+      },
+      "listingIds": [
+        "popup-2026-12-11-aeon-sano-shintoshin"
+      ],
+      "state": "published",
+      "priority": "high",
+      "decision": "12/11は現行の会場案内でLINE mogily。時刻と12/12〜13の方法は未確認。",
+      "nextCheck": "公式の続報を定時巡回で確認。",
+      "recheckDueAt": "2026-12-09",
+      "publishedAt": "2026-11-28T22:05:55+09:00"
+    },
+    {
+      "id": "shimoda-mogily-20261128",
+      "title": "下田POP UP 初日から3日間のLINE整理券",
+      "kind": "reservation_update",
+      "targetKey": "shimoda-mogily-20261128",
+      "sourceIds": [
+        "aeon-shimoda-popup-20261211"
+      ],
+      "officialAnnouncedAt": "2026-11-28",
+      "discoveredAt": "2026-11-28",
+      "eventStartsAt": "2026-12-11",
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "evidence": [
+        {
+          "url": "https://shimoda.aeonmall.jp/event/06fffcb8-caee-4f29-b9ce-c1e59995f2a0",
+          "observedAt": "2026-11-28",
+          "summary": "11/28の会場案内で12/11〜13 LINE mogily。開始時刻は未確認。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-11-aeon-shimoda"
+        ],
+        "note": "同一企画と既存掲載IDを照合した。"
+      },
+      "listingIds": [
+        "popup-2026-12-11-aeon-shimoda"
+      ],
+      "state": "published",
+      "priority": "high",
+      "decision": "11/28の会場案内で12/11〜13 LINE mogily。開始時刻は未確認。",
+      "nextCheck": "公式の続報を定時巡回で確認。",
+      "recheckDueAt": "2026-12-09",
+      "publishedAt": "2026-11-28T22:05:55+09:00"
     }
   ]
 }
