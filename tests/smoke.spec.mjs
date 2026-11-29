@@ -2454,7 +2454,8 @@ const NAGOYA_LAND = "chiikawaland-nagoya";
 const NAGOYA_BAKERY = "chiikawa-bakery-popup-2026-12-11-nagoya-parco";
 const NAGOYA_ARCHIVE = "pocket-popup-nagoya";
 const NAGOYA_POINT = '.spot-group-marker[data-spot-group="35.163600,136.907400"]';
-const NAGOYA_TODAY = new Date("2026-11-25T03:00:00Z");
+// Test after the Pocket pop-up ends and before the Bakery pop-up opens.
+const NAGOYA_TODAY = new Date("2026-11-30T03:00:00Z");
 
 async function realNagoyaSpots() {
   const sources = ["official-spots", "nagano-spots", "community-spots", "official-events-archive"];

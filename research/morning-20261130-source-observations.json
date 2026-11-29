@@ -1,0 +1,284 @@
+{
+  "dateJst": "2026-11-30",
+  "observations": [
+    {
+      "id": "chiikawa-official-index",
+      "url": "https://chiikawa-info.jp/",
+      "resolvedUrl": "https://chiikawa-info.jp/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:15+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "chiikawa-popup-list",
+      "url": "https://chiikawa-info.jp/pus.html",
+      "resolvedUrl": "https://chiikawa-info.jp/pus.html",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:15+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "nagano-official-index",
+      "url": "https://nagano-info.jp/",
+      "resolvedUrl": "https://nagano-info.jp/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:15+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "nagano-popup-list",
+      "url": "https://nagano-info.jp/pus.html",
+      "resolvedUrl": "https://nagano-info.jp/pus.html",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:15+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "park",
+      "url": "https://chiikawapark-tokyo.jp/",
+      "resolvedUrl": "https://chiikawapark-tokyo.jp/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:14+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "land",
+      "url": "https://chiikawa-info.jp/chiikawaland/",
+      "result": "failure",
+      "detail": "HTTP Error 403: Forbidden",
+      "httpStatus": 403,
+      "at": "2026-11-30T08:07:15+09:00",
+      "summary": "直接取得が制限されたため、新着なしとは扱わない。"
+    },
+    {
+      "id": "clinic",
+      "url": "https://chiikawamarket.jp/pages/chiikawaclinic",
+      "resolvedUrl": "https://chiikawamarket.jp/pages/chiikawaclinic",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:15+09:00",
+      "summary": "公式本文で12/11 11:00のオンラインくじ限定グッズ同時販売を確認。"
+    },
+    {
+      "id": "bakery",
+      "url": "https://chiikawabakery.jp/",
+      "resolvedUrl": "https://chiikawabakery.jp/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:18+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "mito",
+      "url": "https://chiikawa-info.jp/p26/pus_mtes/index.html",
+      "resolvedUrl": "https://chiikawa-info.jp/p26/pus_mtes/index.html",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:15+09:00",
+      "summary": "会場ページを取得。受付時刻の新規告知は確認できず。"
+    },
+    {
+      "id": "shizuoka",
+      "url": "https://nagano-info.jp/popupshop/shizuoka_p/index.html",
+      "resolvedUrl": "https://nagano-info.jp/popupshop/shizuoka_p/index.html",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:15+09:00",
+      "summary": "12/4〜6に整理券配布。表示中の本文は公式SNSへの案内。HTMLコメントに残る横浜向け案内は根拠から除外。"
+    },
+    {
+      "id": "parco-shizuoka",
+      "url": "https://shizuoka.parco.jp/pnews/detail/?id=39551",
+      "resolvedUrl": "https://shizuoka.parco.jp/pnews/detail/?id=39551",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:16+09:00",
+      "summary": "開催12/4〜1/11、12/4〜6整理券。受付時刻の告知は確認できず。"
+    },
+    {
+      "id": "talking",
+      "url": "https://x.com/talkingheads_0/status/2126616407848669494",
+      "result": "failure",
+      "detail": "HTTP Error 403: Forbidden",
+      "httpStatus": 403,
+      "at": "2026-11-30T08:07:15+09:00",
+      "summary": "直接取得が制限されたため、新着なしとは扱わない。"
+    },
+    {
+      "id": "talking-current",
+      "url": "https://talking.design/",
+      "resolvedUrl": "https://talking.design/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:19+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "shimo",
+      "url": "https://chiikawa-info.jp/p26/pus_smd/index.html",
+      "result": "failure",
+      "detail": "HTTP Error 404: Not Found",
+      "httpStatus": 404,
+      "at": "2026-11-30T08:07:19+09:00",
+      "summary": "直接取得が制限されたため、新着なしとは扱わない。"
+    },
+    {
+      "id": "lucua",
+      "url": "https://www.lucua.jp/special/south-open/",
+      "resolvedUrl": "https://www.lucua.jp/special/south-open/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:18+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "banana",
+      "url": "https://www.tokyobanana.jp/products/banana_chiikawa.html",
+      "resolvedUrl": "https://www.tokyobanana.jp/products/banana_chiikawa.html",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:19+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "kodansha",
+      "url": "https://morning.kodansha.co.jp/news/4262.html",
+      "resolvedUrl": "https://morning.kodansha.co.jp/news/4262.html",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:19+09:00",
+      "summary": "東京は11/30から1週間予定。掲出駅は本文に未記載。"
+    },
+    {
+      "id": "makuhari",
+      "url": "https://contents-abema.com/chiikawa-christmas-market/",
+      "resolvedUrl": "https://contents-abema.com/chiikawa-christmas-market/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:19+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "nagano-store",
+      "url": "https://x.com/nagano_mkt_shop",
+      "result": "failure",
+      "detail": "HTTP Error 403: Forbidden",
+      "httpStatus": 403,
+      "at": "2026-11-30T08:07:18+09:00",
+      "summary": "直接取得が制限されたため、新着なしとは扱わない。"
+    },
+    {
+      "id": "kiddy",
+      "url": "https://x.com/kiddyevent",
+      "result": "failure",
+      "detail": "HTTP Error 403: Forbidden",
+      "httpStatus": 403,
+      "at": "2026-11-30T08:07:18+09:00",
+      "summary": "直接取得が制限されたため、新着なしとは扱わない。"
+    },
+    {
+      "id": "publicity",
+      "url": "https://x.com/chiikawa_kouhou",
+      "result": "failure",
+      "detail": "HTTP Error 403: Forbidden",
+      "httpStatus": 403,
+      "at": "2026-11-30T08:07:18+09:00",
+      "summary": "直接取得が制限されたため、新着なしとは扱わない。"
+    },
+    {
+      "id": "yaki",
+      "url": "https://www.chiikawa-yaki.com/",
+      "resolvedUrl": "https://www.chiikawa-yaki.com/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:19+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "fushimi",
+      "url": "https://www.chiikawamogumogu.jp/stores/fushimi/",
+      "resolvedUrl": "https://www.chiikawamogumogu.jp/stores/fushimi/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:23+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "otaru",
+      "url": "https://www.chiikawamogumogu.jp/stores/otaru/",
+      "resolvedUrl": "https://www.chiikawamogumogu.jp/stores/otaru/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:23+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "kawagoe",
+      "url": "https://www.chiikawamogumogu.jp/stores/kawagoe/",
+      "resolvedUrl": "https://www.chiikawamogumogu.jp/stores/kawagoe/",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:23+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "marina",
+      "url": "https://tenpo.aeon-kyushu.info/detail/marina-town/event-news/2016513/",
+      "result": "failure",
+      "detail": "HTTP Error 404: Not Found",
+      "httpStatus": 404,
+      "at": "2026-11-30T08:07:27+09:00",
+      "summary": "施設公式の検索保存本文で11/29開催を確認。現地日程終了後の発見。公開3JSONで同企画なし。現行には追加しない。"
+    },
+    {
+      "id": "loft",
+      "url": "https://www.loft.co.jp/shop_list/info.php?info_id=724151&shop_id=143",
+      "resolvedUrl": "https://www.loft.co.jp/shop_list/info.php?info_id=724151&shop_id=143",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:24+09:00",
+      "summary": "本文は掲載終了後の店舗案内のみ。発売日は主催者のLivePocketで確認。"
+    },
+    {
+      "id": "loft-ticket",
+      "url": "https://livepocket.jp/e/p_6z0",
+      "resolvedUrl": "https://livepocket.jp/e/p_6z0",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:22+09:00",
+      "summary": "会場と11/27〜29の店頭販売を主催者掲載本文で確認。"
+    },
+    {
+      "id": "donki",
+      "url": "https://donki-aizu.jp/event/index.html",
+      "resolvedUrl": "https://donki-aizu.jp/event/index.html",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:22+09:00",
+      "summary": "HTTP本文の取得を記録。"
+    },
+    {
+      "id": "hineno",
+      "url": "https://www.aeon.jp/sc/hineno/event/2026blackfriday-ru.html",
+      "resolvedUrl": "https://www.aeon.jp/sc/hineno/event/2026blackfriday-ru.html",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:23+09:00",
+      "summary": "施設ブラックフライデー告知で11/28・29確認。個別ページの404のみを終了根拠にしない。"
+    },
+    {
+      "id": "parco-pocket",
+      "url": "https://www.cyberagent.co.jp/news/detail/id=33903",
+      "resolvedUrl": "https://www.cyberagent.co.jp/news/detail/id=33903",
+      "result": "retrieved",
+      "httpStatus": 200,
+      "at": "2026-11-30T08:07:26+09:00",
+      "summary": "主催者プレスを照合。"
+    }
+  ]
+}
