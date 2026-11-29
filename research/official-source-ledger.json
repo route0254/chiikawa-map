@@ -17286,6 +17286,46 @@
       "resultSummary": null,
       "lastFailure": null,
       "note": "公式の掲載情報に限って確認する。 既知の最新公式観測は別記録。正確な取得完了時刻が不明のため、直接取得の履歴を書き換えない。 11/28更新本文で12/11〜13 LINE mogilyを確認。開始時刻未確認。"
+    },
+    {
+      "id": "kiddy-clinic-phase2-ticket-20261126",
+      "name": "キデイランドイベント ちいかわクリニック第2弾入店案内",
+      "url": "https://x.com/kiddyevent/status/2125874296228888727",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": "2026-11-29T19:05:44+09:00",
+      "lastSuccessfulAt": null,
+      "lastResult": "access_limited",
+      "resultSummary": "Xの直接取得は403。公式投稿の本文は同一投稿IDのミラーで照合し、添付の公式原画像を直接取得して予約条件を確認。",
+      "lastFailure": {
+        "at": "2026-11-29T19:05:44+09:00",
+        "kind": "access_limited",
+        "httpStatus": 403,
+        "detail": "X公式投稿の直接取得が制限。公式告知画像で条件確認済み。",
+        "evidenceUrl": "https://pbs.twimg.com/media/HYCfZ7BaYAA1-8D.jpg?name=orig"
+      },
+      "note": "公式投稿IDと添付原画像を照合。"
+    },
+    {
+      "id": "kiddy-clinic-phase2-ticket-20261126-image",
+      "name": "ちいかわクリニック第2弾 公式入店チケット画像",
+      "url": "https://pbs.twimg.com/media/HYCfZ7BaYAA1-8D.jpg?name=orig",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": "2026-11-29T19:05:44+09:00",
+      "lastSuccessfulAt": "2026-11-29T19:05:44+09:00",
+      "lastResult": "success",
+      "resultSummary": "東京駅・銀座・名古屋・札幌・仙台・広島・熊本の7会場。12/1 11:00抽選開始、会場別二次先着、12/15以降の前日受付、大阪の取扱店を確認。",
+      "lastFailure": null,
+      "note": "キデイランドイベント11/26投稿の添付公式原画像。"
     }
   ]
 }
