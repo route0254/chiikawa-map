@@ -17578,8 +17578,8 @@
         }
       ],
       "decision": "11/13朝、公式求人は非公開。公式ニュース・トップ・運営店舗一覧にも正式開業日・予約日は確認できない。12月予定の既知根拠は保持するが一般来店の開始日を推定せず保留。",
-      "nextCheck": "公式ニュース・店舗案内・求人に鎌倉の正式開業日や予約告知が出たか確認。勤務時間を営業時間に転用しない。",
-      "recheckDueAt": "2026-11-14T08:00:00+09:00"
+      "nextCheck": "店舗公式と運営元の正式開店日・予約案内を再確認。11/29時点では日付・予約未確認。",
+      "recheckDueAt": "2026-12-01"
     },
     {
       "id": "update-ana-purchase-limit-extension-20261022",
@@ -20926,8 +20926,8 @@
       "state": "on_hold",
       "priority": "normal",
       "decision": "11/13朝、通常HTTP403と別Web本文を区別。公式本文は優先入場券販売停止継続、大阪10〜12月完売。1月券の正式日程・受付再開は未確認。旧年表記不一致を解消済みとせず保留。",
-      "nextCheck": "公式予約ページと大阪公式Xで1月詳細・受付再開・訂正を確認。画像未取得や予約画面未確認を受付成功とみなさない。",
-      "recheckDueAt": "2026-11-14T08:00:00+09:00",
+      "nextCheck": "1月分の予約窓口・大阪公式告知を再確認。11/29時点で不整合の解消は未確認。",
+      "recheckDueAt": "2026-12-01",
       "publishedAt": null
     },
     {
@@ -29379,6 +29379,94 @@
       "decision": "公式原画像を確認。7会場の予約条件と大阪の会場の区別を反映。",
       "nextCheck": "公開内容を検証し、LINE受付とちいかわらんど大阪梅田店の続報を確認。",
       "recheckDueAt": "2026-12-01",
+      "publishedAt": null
+    },
+    {
+      "id": "chiikawa-muchaphoto-2026-12-12-aeon-kumiyama-listing",
+      "title": "ちいかわ むちゃフォトパーティ!! イオンモール久御山",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-muchaphoto-2026-12-12-aeon-kumiyama",
+      "sourceIds": [
+        "aeon-kumiyama-photo-20261212"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-11-29",
+      "eventStartsAt": "2026-12-12",
+      "eventEndsAt": "2026-12-12",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-11-29",
+      "evidence": [
+        {
+          "url": "https://www.aeon.jp/sc/kumiyama/event/event_e96653_as.html",
+          "observedAt": "2026-11-29",
+          "summary": "施設公式から会場、開催時刻、南東バス停側入口で9:00配布を確認。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-muchaphoto-2026-12-12-aeon-kumiyama"
+        ],
+        "note": "変更前の現行・履歴・コラボに同一企画なし。今回追加する公開IDと照合。"
+      },
+      "listingIds": [
+        "chiikawa-muchaphoto-2026-12-12-aeon-kumiyama"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "decision": "会場別の公式情報を確認。新規の実会場を掲載。",
+      "nextCheck": "公開を確認し、直前に会場と入場方法を再照合。",
+      "recheckDueAt": "2026-12-10",
+      "publishedAt": null
+    },
+    {
+      "id": "chiikawa-gpsbox-2026-12-11-tokyo-comic-con-listing",
+      "title": "ちいかわグッズ販売 東京コミコン2026（グレイ・パーカー・サービス）",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-gpsbox-2026-12-11-tokyo-comic-con",
+      "sourceIds": [
+        "gps-tokyocomiccon-2026",
+        "makuhari-messe-tokyocomiccon-2026",
+        "tokyocomiccon-entry-2026"
+      ],
+      "officialAnnouncedAt": "2026-11-25T12:00:00+09:00",
+      "discoveredAt": "2026-11-29",
+      "eventStartsAt": "2026-12-11",
+      "eventEndsAt": "2026-12-13",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-07-27T12:00:00+09:00",
+      "reflectDueAt": "2026-11-29",
+      "evidence": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000085.000168561.html",
+          "observedAt": "2026-11-29",
+          "summary": "出展者がちいかわのフィギュア販売と展示ホール2 E-34を発表。",
+          "recordPath": null
+        },
+        {
+          "url": "https://tokyocomiccon.jp/ticket",
+          "observedAt": "2026-11-29",
+          "summary": "イベント入場券の開催日と料金を確認。チケット販売開始はイベント全体の時刻。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-gpsbox-2026-12-11-tokyo-comic-con"
+        ],
+        "note": "変更前の現行・履歴・コラボに同一企画なし。今回追加する公開IDと照合。"
+      },
+      "listingIds": [
+        "chiikawa-gpsbox-2026-12-11-tokyo-comic-con"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "decision": "会場別の公式情報を確認。新規の実会場を掲載。",
+      "nextCheck": "公開を確認し、直前に会場と入場方法を再照合。",
+      "recheckDueAt": "2026-12-10",
       "publishedAt": null
     }
   ]
