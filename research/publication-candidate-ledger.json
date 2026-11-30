@@ -29468,6 +29468,92 @@
       "nextCheck": "公開を確認し、直前に会場と入場方法を再照合。",
       "recheckDueAt": "2026-12-10",
       "publishedAt": "2026-11-29T19:17:28+09:00"
+    },
+    {
+      "id": "kyoto-nishiki-notice-20261214-lottery",
+      "title": "京都錦店：12月14日～20日入店抽選の短文案内",
+      "kind": "reservation_update",
+      "targetKey": "kyoto-nishiki-notice-20261214-lottery",
+      "sourceIds": [
+        "official-observation-894ca986cd6d"
+      ],
+      "officialAnnouncedAt": "2026-10-28",
+      "discoveredAt": "2026-11-30",
+      "eventStartsAt": "2026-12-14",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-02T18:00:00+09:00",
+      "reflectDueAt": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.chiikawamogumogu.jp/2026/10/28/post-2535/",
+          "observedAt": "2026-11-30",
+          "summary": "12/2 18:00受付開始、12/5 18:00締切、12/7結果。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "baby-castella-kyoto-nishiki"
+        ],
+        "note": "既存掲載または追加IDを確認。"
+      },
+      "listingIds": [
+        "baby-castella-kyoto-nishiki"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "decision": "終了した初回の短文を次回受付に更新。既掲載の全日程は維持。",
+      "nextCheck": "受付終了後は次の募集に案内を更新。",
+      "recheckDueAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "bandai-seven-manmaruyaki-20261201-listing",
+      "title": "ちいかわ まんまる焼き チョコレート味",
+      "kind": "new_listing",
+      "targetKey": "bandai-seven-manmaruyaki-20261201-listing",
+      "sourceIds": [
+        "bandai-chiikawa-manmaruyaki-chocolate-20261201"
+      ],
+      "officialAnnouncedAt": "2026-11-26",
+      "discoveredAt": "2026-11-30",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-01",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.bandai.co.jp/candy/products/2026/4570117935886000.html",
+          "observedAt": "2026-11-30",
+          "summary": "販売日・販売先・内容を確認。",
+          "recordPath": null
+        },
+        {
+          "url": "https://www.atpress.ne.jp/news/636636",
+          "observedAt": "2026-11-30",
+          "summary": "メーカー発表で税込価格とチルドスイーツ売場を確認。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "bandai-seven-chiikawa-manmaruyaki-chocolate-2026"
+        ],
+        "note": "既存掲載または追加IDを確認。"
+      },
+      "listingIds": [
+        "bandai-seven-chiikawa-manmaruyaki-chocolate-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "decision": "冬フェアの既存掲載とは別に、メーカーのセブン限定商品を掲載。",
+      "nextCheck": "公開ページで表示を確認。",
+      "recheckDueAt": "2026-12-02",
+      "publishedAt": null
     }
   ]
 }

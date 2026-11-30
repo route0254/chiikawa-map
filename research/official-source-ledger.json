@@ -13997,10 +13997,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-11-01T22:50:58.000Z",
-      "lastSuccessfulAt": "2026-11-01T22:50:58.000Z",
+      "lastAttemptAt": "2026-11-30T18:56:40+09:00",
+      "lastSuccessfulAt": "2026-11-30T18:56:40+09:00",
       "lastResult": "success",
-      "resultSummary": "京都錦11/18～1/3完全予約、初回抽選11/4～7、既掲載一致。（cloud_web）",
+      "resultSummary": "公式で12月14日～20日の入店抽選日程を確認。",
       "lastFailure": null,
       "note": "今回候補の公式根拠。本文・画像・取得経路の観測は research/evening-20261028/source-observations.json。不明な成功時刻は推測しない。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。"
     },
@@ -17346,6 +17346,23 @@
       "resultSummary": "日程、会場、または参加・入場条件を公式案内で確認。",
       "lastFailure": null,
       "note": "今後の開催変更・入場条件を定時巡回で確認。"
+    },
+    {
+      "id": "bandai-chiikawa-manmaruyaki-chocolate-20261201",
+      "name": "バンダイ キャンディ公式：ちいかわ まんまる焼き（チョコレート味）",
+      "url": "https://www.bandai.co.jp/candy/products/2026/4570117935886000.html",
+      "kind": "official_index",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastFailure": null,
+      "note": "公式の商品・発売情報。",
+      "lastAttemptAt": "2026-11-30T18:56:44+09:00",
+      "lastSuccessfulAt": "2026-11-30T18:56:44+09:00",
+      "lastResult": "success",
+      "resultSummary": "12月1日発売、セブン-イレブン限定のチョコレート味。"
     }
   ]
 }
