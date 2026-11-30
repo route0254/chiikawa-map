@@ -29647,12 +29647,12 @@
       "listingIds": [
         "chiikawa-vol9-flash-ad-2026-shinjuku"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "decision": "東京の掲出場所が確定したため掲載。",
       "nextCheck": "公開表示を確認し、公式の変更があれば更新。",
       "recheckDueAt": "2026-12-07",
-      "publishedAt": null
+      "publishedAt": "2026-11-30T22:11:41+09:00"
     },
     {
       "id": "talking-clinic-shirt-exchange-20261130",
@@ -29709,12 +29709,12 @@
         "chiikawa-clinic-2026-11-27-amu-kumamoto",
         "chiikawa-clinic-2026-online"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "decision": "予告を確定した手順に差替。",
       "nextCheck": "公開表示を確認し、公式の変更があれば更新。",
       "recheckDueAt": "2026-12-14",
-      "publishedAt": null
+      "publishedAt": "2026-11-30T22:11:41+09:00"
     },
     {
       "id": "gray-parka-clinic-pouch-exchange-20261130",
@@ -29771,11 +29771,91 @@
         "chiikawa-clinic-2026-11-27-amu-kumamoto",
         "chiikawa-clinic-2026-online"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "decision": "別商品かつ別の受付経路のため個別に掲載。",
       "nextCheck": "公開表示を確認し、公式の変更があれば更新。",
       "recheckDueAt": "2026-12-14",
+      "publishedAt": "2026-11-30T22:11:41+09:00"
+    },
+    {
+      "id": "seven-eleven-chiikawa-winter-mug-20261201",
+      "title": "セブン ちいかわマグカップ店頭予約の詳細",
+      "kind": "listing_update",
+      "targetKey": "seven-eleven-chiikawa-winter-mug-20261201",
+      "sourceIds": [
+        "seven-eleven-chiikawa-winter-mug-20261201"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-01T07:05:00+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": "2026-12-18",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-03T10:01:00+09:00",
+      "reflectDueAt": "2026-12-01",
+      "evidence": [
+        {
+          "url": "https://www.sej.co.jp/cmp/ck2612/mgc.html",
+          "observedAt": "2026-12-01",
+          "summary": "公式の商品番号と店頭申込書を掲載する。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "seven-eleven-chiikawa-winter-2026"
+        ],
+        "note": "冬のコラボの既存掲載を更新。"
+      },
+      "listingIds": [
+        "seven-eleven-chiikawa-winter-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "decision": "公式の商品番号と店頭申込書を掲載する。",
+      "nextCheck": "公開後にデータ実体と表示を照合する。",
+      "recheckDueAt": "2026-12-03",
+      "publishedAt": null
+    },
+    {
+      "id": "seven-eleven-chiikawa-winter-food-20261201",
+      "title": "セブン ちいかわ 12/1順次発売の食品5品",
+      "kind": "listing_update",
+      "targetKey": "seven-eleven-chiikawa-winter-food-20261201",
+      "sourceIds": [
+        "seven-eleven-chiikawa-winter-food-20261201"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-01T07:05:00+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-01",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-01",
+      "evidence": [
+        {
+          "url": "https://www.sej.co.jp/cmp/ck2612/collabo.html",
+          "observedAt": "2026-12-01",
+          "summary": "発売日とシリアル付与開始日の区別、在庫確認先を掲載する。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "seven-eleven-chiikawa-winter-2026"
+        ],
+        "note": "冬のコラボの既存掲載を更新。"
+      },
+      "listingIds": [
+        "seven-eleven-chiikawa-winter-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "decision": "発売日とシリアル付与開始日の区別、在庫確認先を掲載する。",
+      "nextCheck": "公開後にデータ実体と表示を照合する。",
+      "recheckDueAt": "2026-12-03",
       "publishedAt": null
     }
   ]
