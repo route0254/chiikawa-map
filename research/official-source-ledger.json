@@ -16918,10 +16918,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-11-12T14:31:57.654Z",
-      "lastSuccessfulAt": "2026-11-12T14:31:57.654Z",
+      "lastAttemptAt": "2026-11-30T20:05:20+09:00",
+      "lastSuccessfulAt": "2026-11-30T20:05:20+09:00",
       "lastResult": "success",
-      "resultSummary": "フロアAirウェイトは対象日の当日08:00。各店の店舗整理券・集合場所は別。",
+      "resultSummary": "フロア制限の対象日、当日8:00の先着Airウェイト。店舗整理券とは別。",
       "lastFailure": null,
       "note": "今回の根拠は research/nov12-clinic-lucua に記録。未確定の日時・受付状態は推測しない。 既知の最新公式観測は別記録。正確な取得完了時刻が不明のため、直接取得の履歴を書き換えない。"
     },
@@ -17363,6 +17363,23 @@
       "lastSuccessfulAt": "2026-11-30T18:56:44+09:00",
       "lastResult": "success",
       "resultSummary": "12月1日発売、セブン-イレブン限定のチョコレート味。"
+    },
+    {
+      "id": "nagano-umeda-20261130-ticket-transition",
+      "name": "ナガノマーケット UMEDA 店舗整理券終了の告知",
+      "url": "https://x.com/nagano_mkt_shop/status/2127274904269811732",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": "2026-11-30T20:05:45+09:00",
+      "lastSuccessfulAt": "2026-11-30T20:05:45+09:00",
+      "lastResult": "success",
+      "resultSummary": "11/30 14:33 JST発表。店舗券は11/30終了、12/1以降はフロア券の案内。",
+      "lastFailure": null,
+      "note": "公式アカウントの投稿本文をXの公開埋め込み応答で確認。通常のXページは取得制限。"
     }
   ]
 }
