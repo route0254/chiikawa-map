@@ -29502,12 +29502,12 @@
       "listingIds": [
         "baby-castella-kyoto-nishiki"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "decision": "終了した初回の短文を次回受付に更新。既掲載の全日程は維持。",
       "nextCheck": "受付終了後は次の募集に案内を更新。",
       "recheckDueAt": "2026-12-06",
-      "publishedAt": null
+      "publishedAt": "2026-11-30T19:03:33+09:00"
     },
     {
       "id": "bandai-seven-manmaruyaki-20261201-listing",
@@ -29548,11 +29548,58 @@
       "listingIds": [
         "bandai-seven-chiikawa-manmaruyaki-chocolate-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "decision": "冬フェアの既存掲載とは別に、メーカーのセブン限定商品を掲載。",
       "nextCheck": "公開ページで表示を確認。",
       "recheckDueAt": "2026-12-02",
+      "publishedAt": "2026-11-30T19:03:33+09:00"
+    },
+    {
+      "id": "nagano-umeda-20261130-ticket-transition",
+      "title": "ナガノマーケット UMEDA：店舗LINE整理券の終了",
+      "kind": "reservation_update",
+      "targetKey": "nagano-umeda-20261130-ticket-transition",
+      "sourceIds": [
+        "nagano-umeda-20261130-ticket-transition",
+        "lucua-south-entry-calendar"
+      ],
+      "officialAnnouncedAt": "2026-11-30T14:33:54+09:00",
+      "discoveredAt": "2026-11-30",
+      "eventStartsAt": "2026-12-01",
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://x.com/nagano_mkt_shop/status/2127274904269811732",
+          "observedAt": "2026-11-30",
+          "summary": "店独自の整理券は11/30で終了、12/1からフロア整理券の案内。",
+          "recordPath": null
+        },
+        {
+          "url": "https://www.lucua.jp/south-entry/",
+          "observedAt": "2026-11-30",
+          "summary": "入場制限日に限り当日朝8時からAirウェイトで先着。",
+          "recordPath": null
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-market-umeda"
+        ],
+        "note": "既存の常設店1件のみ。パークストアと区別。"
+      },
+      "listingIds": [
+        "nagano-market-umeda"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "decision": "次の営業日より前に、店舗券終了とフロア券の受付案内を反映する。",
+      "nextCheck": "施設の対象日カレンダーと店舗続報を確認。",
+      "recheckDueAt": "2026-12-01",
       "publishedAt": null
     }
   ]
