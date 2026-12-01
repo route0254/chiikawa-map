@@ -1,0 +1,70 @@
+import { test, expect } from "@playwright/test";
+
+const special = "/seven-chiikawa.html";
+const active = new Date("2026-12-01T12:00:00+09:00");
+const expired = new Date("2027-01-16T00:00:00+09:00");
+
+test("temporary special link works from main, list, legal, and nested spot pages", async ({ page }) => {
+  await page.clock.setFixedTime(active);
+  for (const path of ["/", "/collaborations.html", "/terms.html", "/spot/baby-castella-kyoto-nishiki/"]) {
+    await page.goto(path, { waitUntil: "domcontentloaded" });
+    await expect(page.locator("#seven-seasonal-link")).toHaveAttribute("href", new RegExp(special + "$"));
+  }
+  await page.locator("#seven-seasonal-link").click();
+  await expect(page).toHaveURL(new RegExp(special + "$"));
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("ちいかわコラボ");
+  await page.clock.setFixedTime(expired);
+  await page.goto("/terms.html");
+  await expect(page.locator('script[src="./seasonal-banner.js"]')).toHaveCount(1);
+  await expect(page.locator("#seven-seasonal-link")).toHaveCount(0);
+});
+
+test("product list is mobile friendly with JST status, filters, and official links", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 820 });
+  await page.clock.setFixedTime(active);
+  await page.goto(special);
+  const cards = page.locator(".tile");
+  await expect(cards).toHaveCount(37);
+  await expect(page.locator("img, iframe")).toHaveCount(0);
+  expect(await cards.evaluateAll(all => all.every(card => card.querySelector('.actions a[href^="https://"]')))).toBeTruthy();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+  await page.getByLabel("LINE対象商品だけ").check();
+  expect(await page.locator(".tile:visible").evaluateAll(all => all.length > 0 && all.every(card => card.dataset.line === "yes"))).toBeTruthy();
+  await page.getByLabel("開始済みだけ").check();
+  expect(await page.locator(".tile:visible").evaluateAll(all => all.length > 0 && all.every(card => card.dataset.state === "live"))).toBeTruthy();
+  await page.locator('.quick a[href="#d2026-12-12"]').click();
+  await expect(page.locator("#d2026-12-12")).toBeVisible();
+  const mug = cards.filter({ hasText: "307909" }).locator(".state");
+  for (const [time, label] of [["10:00", "開始前"], ["10:01", "予約"]]) {
+    await page.clock.setFixedTime(new Date(`2026-12-03T${time}:00+09:00`));
+    await page.reload();
+    await expect(mug).toContainText(label);
+  }
+});
+
+test("only loaded local photos appear in the matching card", async ({ page }) => {
+  const entries = {
+    "20261130-01": [
+      { src: "photos/test.png", alt: "テスト用の撮影写真" },
+      { src: "photos/broken.png", alt: "表示しない" },
+      { src: "https://example.invalid/remote.png", alt: "表示しない" }
+    ]
+  };
+  await page.route("**/seven-chiikawa.html", async route => {
+    const response = await route.fetch();
+    const body = (await response.text()).replace(
+      'id="product-photos">{}</script>',
+      'id="product-photos">' + JSON.stringify(entries) + '</script>'
+    );
+    await route.fulfill({ response, body });
+  });
+  await page.route("**/photos/test.png", route => route.fulfill({
+    contentType: "image/png",
+    body: Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/l3sAAAAASUVORK5CYII=", "base64")
+  }));
+  await page.route("**/photos/broken.png", route => route.fulfill({ status: 404 }));
+  await page.goto(special);
+  await expect(page.locator('[data-product-id="20261130-01"] img')).toBeVisible();
+  await expect(page.locator("figure.product-photo")).toHaveCount(1);
+  await expect(page.getByAltText("テスト用の撮影写真")).toBeVisible();
+});

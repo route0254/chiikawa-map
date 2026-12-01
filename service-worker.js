@@ -1,7 +1,7 @@
 "use strict";
 
 const CACHE_VERSION =
-  "chiikatsu-map-v20261125-pin-chooser-1";
+  "chiikatsu-map-v20261201-seasonal-1";
 const CORE_CACHE =
   CACHE_VERSION + "-core";
 const RUNTIME_CACHE =
@@ -42,6 +42,8 @@ const CORE_FILES = [
   "./cloud-sync-ui.js",
   "./cloud-sync-merge.js",
   "./pwa.js",
+  "./seasonal-banner.js",
+  "./seven-chiikawa.html",
   "./manifest.webmanifest",
   "./favicon.svg",
   "./assets/app-icon-192.png",
