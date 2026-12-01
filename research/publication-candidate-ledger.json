@@ -30095,6 +30095,46 @@
       "decision": "会場・主催両方で最終日12/1を確認。IDを変えずに履歴へ。",
       "nextCheck": "公開後、現行なし・履歴1件を確認。",
       "recheckDueAt": "2026-12-02"
+    },
+    {
+      "id": "nagano-shizuoka-line-20261204",
+      "title": "静岡PARCO ナガノマーケット 12/4～6 LINE入場整理券",
+      "kind": "reservation_update",
+      "targetKey": "nagano-shizuoka-line-20261204",
+      "sourceIds": [
+        "nagano-shizuoka-line-image-dec02"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-01T23:04:06.149Z",
+      "eventStartsAt": "2026-12-04",
+      "eventEndsAt": "2026-12-06",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-03T19:00:00+09:00",
+      "reflectDueAt": "2026-12-02",
+      "publishedAt": null,
+      "evidence": [
+        {
+          "url": "https://pbs.twimg.com/media/HYcRA4Ga8AEMq4W.jpg",
+          "observedAt": "2026-12-01T23:04:06.149Z",
+          "summary": "主催公式画像原本を目視。開店〜12:30枠は前日19時、13時以降は1時間前。顔写真付き身分証が必要。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        }
+      ],
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-market-popup-2026-12-04-shizuoka-parco"
+        ],
+        "note": "公開済み既存会場。開催期間・営業時間の比較表記は維持。"
+      },
+      "listingIds": [
+        "nagano-market-popup-2026-12-04-shizuoka-parco"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "decision": "既存の未確定部分を公式画像の内容で更新。",
+      "nextCheck": "公開実測後、初回受付・対象期間以降の案内を確認。",
+      "recheckDueAt": "2026-12-03"
     }
   ]
 }

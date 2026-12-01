@@ -17624,6 +17624,23 @@
       "resultSummary": "12/2 朝に取得。観測と媒体の範囲は research/morning-20261202-source-observations.json に記録。",
       "lastFailure": null,
       "note": "12/2 朝の観測記録に取得経路を記録。"
+    },
+    {
+      "id": "nagano-shizuoka-line-image-dec02",
+      "name": "ナガノマーケット公式 静岡PARCO整理券案内画像",
+      "url": "https://pbs.twimg.com/media/HYcRA4Ga8AEMq4W.jpg",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": "2026-12-01T23:04:06.149Z",
+      "lastSuccessfulAt": "2026-12-01T23:04:06.149Z",
+      "lastResult": "success",
+      "resultSummary": "公式画像を直接取得し日程、時刻、条件を目視確認。",
+      "lastFailure": null,
+      "note": "公式Xの直接アクセス制限とは区別。"
     }
   ]
 }
