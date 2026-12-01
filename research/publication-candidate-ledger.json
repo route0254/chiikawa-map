@@ -17277,16 +17277,16 @@
     },
     {
       "id": "chiikawa-mogumogu-kamakura-opening-202612",
-      "title": "ちいかわもぐもぐ本舗 鎌倉店（開業予定の調査候補）",
+      "title": "ちいかわもぐもぐ本舗 鎌倉店",
       "kind": "new_listing",
       "targetKey": "chiikawa-mogumogu-kamakura:opening-2026",
-      "officialAnnouncedAt": null,
+      "officialAnnouncedAt": "2026-12-01T10:00:00+09:00",
       "discoveredAt": "2026-10-21T23:00:30.703+00:00",
-      "eventStartsAt": null,
+      "eventStartsAt": "2026-12-21",
       "eventEndsAt": null,
       "releaseAt": null,
-      "reservationOpensAt": null,
-      "reflectDueAt": null,
+      "reservationOpensAt": "2026-12-07T18:00:00+09:00",
+      "reflectDueAt": "2026-12-07",
       "publishedAt": null,
       "sourceIds": [
         "morning-https-www-chiikawamogumogu-jp-news",
@@ -17298,12 +17298,16 @@
         "kamakura-recruitment-36318"
       ],
       "existingMatch": {
-        "status": "new",
-        "ids": [],
-        "note": "11/13朝の公開3JSON83/716/21件と基準main f4fb4632を照合。同一候補ID・既存掲載IDを保持し重複登録しない。"
+        "status": "matched",
+        "ids": [
+          "mogumogu-kamakura"
+        ],
+        "note": "同じ変更に含まれる新規ピン。12/1夕の公開3 JSONに同店の掲載がないことを確認。"
       },
-      "listingIds": [],
-      "state": "on_hold",
+      "listingIds": [
+        "mogumogu-kamakura"
+      ],
+      "state": "ready",
       "priority": "normal",
       "evidence": [
         {
@@ -17575,11 +17579,29 @@
           "observedAt": null,
           "summary": "公式ニュースの確認範囲は11/11伏見・小樽まで。鎌倉の正式日程・受付は未確認。",
           "recordPath": "research/evening-20261113/observations.json"
+        },
+        {
+          "url": "https://www.chiikawamogumogu.jp/2026/12/01/post-2848/",
+          "observedAt": "2026-12-01",
+          "summary": "12/21の開業を正式発表。",
+          "recordPath": "research/evening-20261201-source-observations.json"
+        },
+        {
+          "url": "https://www.chiikawamogumogu.jp/stores/kamakura/",
+          "observedAt": "2026-12-01",
+          "summary": "二の鳥居ビル1階、10:00～18:00、公式LINE抽選。地図は店舗公式リンクに一致。",
+          "recordPath": "research/evening-20261201-source-observations.json"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000192.000035374.html",
+          "observedAt": "2026-12-01",
+          "summary": "寺子屋の一次発表。12/21～1/11は事前入店予約、初回12/7 18:00、計3期。",
+          "recordPath": "research/evening-20261201-source-observations.json"
         }
       ],
-      "decision": "11/13朝、公式求人は非公開。公式ニュース・トップ・運営店舗一覧にも正式開業日・予約日は確認できない。12月予定の既知根拠は保持するが一般来店の開始日を推定せず保留。",
-      "nextCheck": "店舗公式と運営元の正式開店日・予約案内を再確認。11/29時点では日付・予約未確認。",
-      "recheckDueAt": "2026-12-01"
+      "decision": "店舗公式と運営元の発表で開業日・住所・3期の抽選日程を確定したため掲載。1月12日以降の入店条件は未確定。",
+      "nextCheck": "公開確認の後、初回抽選の受付開始前に最新の公式案内を再確認。",
+      "recheckDueAt": "2026-12-07"
     },
     {
       "id": "update-ana-purchase-limit-extension-20261022",
@@ -29811,12 +29833,12 @@
       "listingIds": [
         "seven-eleven-chiikawa-winter-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "decision": "公式の商品番号と店頭申込書を掲載する。",
-      "nextCheck": "公開後にデータ実体と表示を照合する。",
+      "nextCheck": "通常巡回で12/3開始分と公式案内を再確認。",
       "recheckDueAt": "2026-12-03",
-      "publishedAt": null
+      "publishedAt": "2026-12-01T08:13:15+09:00"
     },
     {
       "id": "seven-eleven-chiikawa-winter-food-20261201",
@@ -29851,12 +29873,12 @@
       "listingIds": [
         "seven-eleven-chiikawa-winter-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "decision": "発売日とシリアル付与開始日の区別、在庫確認先を掲載する。",
-      "nextCheck": "公開後にデータ実体と表示を照合する。",
+      "nextCheck": "通常巡回で12/3開始分と公式案内を再確認。",
       "recheckDueAt": "2026-12-03",
-      "publishedAt": null
+      "publishedAt": "2026-12-01T08:13:15+09:00"
     }
   ]
 }
