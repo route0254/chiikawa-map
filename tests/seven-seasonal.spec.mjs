@@ -83,3 +83,12 @@ test("the tortilla shows both regional dates and does not announce outside Kanto
   await page.reload();
   await expect(wrap.locator(".state")).toHaveText("順次発売中");
 });
+
+test("the salad lists all three overlapping sales areas and both official products", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/seven-chiikawa.html#d2026-12-01");
+  const salad = page.locator('[data-product-id="20261201-02"]');
+  await expect(salad).toContainText("埼玉県・大阪府・和歌山県は、両品番の販売地域に含まれます");
+  await expect(salad.getByRole("link", { name: /対象地域①/ })).toHaveAttribute("href", "https://www.sej.co.jp/products/a/item/106220/");
+  await expect(salad.getByRole("link", { name: /対象地域②/ })).toHaveAttribute("href", "https://www.sej.co.jp/products/a/item/106223/");
+});
