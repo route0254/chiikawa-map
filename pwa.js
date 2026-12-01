@@ -1,5 +1,12 @@
 "use strict";
 
+// The seasonal promotion uses the script URL so generated spot pages need no edits.
+if (document.currentScript?.src) {
+  const seasonal = document.createElement("script");
+  seasonal.src = new URL("./seasonal-banner.js", document.currentScript.src).href;
+  document.head.appendChild(seasonal);
+}
+
 let deferredInstallPrompt = null;
 
 const homeScreenCards =
