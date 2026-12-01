@@ -17287,7 +17287,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-07T18:00:00+09:00",
       "reflectDueAt": "2026-12-07",
-      "publishedAt": null,
+      "publishedAt": "2026-12-01T19:14:23+09:00",
       "sourceIds": [
         "morning-https-www-chiikawamogumogu-jp-news",
         "kamakura-recruitment",
@@ -17307,7 +17307,7 @@
       "listingIds": [
         "mogumogu-kamakura"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -17600,7 +17600,7 @@
         }
       ],
       "decision": "店舗公式と運営元の発表で開業日・住所・3期の抽選日程を確定したため掲載。1月12日以降の入店条件は未確定。",
-      "nextCheck": "公開確認の後、初回抽選の受付開始前に最新の公式案内を再確認。",
+      "nextCheck": "12/1 19:14:23 JST に本番掲載確認。12/7 の第1回抽選受付前に公式案内を再確認。",
       "recheckDueAt": "2026-12-07"
     },
     {
@@ -29879,6 +29879,222 @@
       "nextCheck": "通常巡回で12/3開始分と公式案内を再確認。",
       "recheckDueAt": "2026-12-03",
       "publishedAt": "2026-12-01T08:13:15+09:00"
+    },
+    {
+      "id": "popup-mito-excel-line-20261204",
+      "title": "水戸エクセル 12/4～6のLINE整理券",
+      "kind": "reservation_update",
+      "targetKey": "popup-mito-excel-line-20261204",
+      "sourceIds": [
+        "dec02-source-20",
+        "dec02-source-21",
+        "dec02-source-23"
+      ],
+      "officialAnnouncedAt": "2026-12-01",
+      "discoveredAt": "2026-12-01T22:59:13.144+00:00",
+      "eventStartsAt": "2026-12-04",
+      "eventEndsAt": "2026-12-06",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-03T19:00:00+09:00",
+      "reflectDueAt": "2026-12-02",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-04-mito-excel"
+        ],
+        "note": "現行データの既存IDと一致。同じIDで更新。"
+      },
+      "listingIds": [
+        "popup-2026-12-04-mito-excel"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://chiikawa-info.jp/p26/pus_mtes/index.html",
+          "observedAt": "2026-12-01T22:59:11.465+00:00",
+          "summary": "公式X本文と配布案内画像を照合。12:30枠までは前日19時、13時以降は枠の1時間前。顔写真付き本人確認書類が必要。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYcQtxWbkAEY4Uf.jpg",
+          "observedAt": "2026-12-01T22:59:08.768+00:00",
+          "summary": "公式X本文と配布案内画像を照合。12:30枠までは前日19時、13時以降は枠の1時間前。顔写真付き本人確認書類が必要。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        },
+        {
+          "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fchiikawa_popup%2Fstatus%2F2127687732000616796",
+          "observedAt": "2026-12-01T22:59:13.144+00:00",
+          "summary": "公式X本文と配布案内画像を照合。12:30枠までは前日19時、13時以降は枠の1時間前。顔写真付き本人確認書類が必要。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        }
+      ],
+      "decision": "公式X本文と配布案内画像を照合。12:30枠までは前日19時、13時以降は枠の1時間前。顔写真付き本人確認書類が必要。",
+      "nextCheck": "公開実測を記録し、初日と12/7以降の続報を確認。",
+      "recheckDueAt": "2026-12-04"
+    },
+    {
+      "id": "popup-aeon-shinrifu-december-2026",
+      "title": "イオンモール新利府 12/15～1/5",
+      "kind": "new_listing",
+      "targetKey": "popup-aeon-shinrifu-december-2026",
+      "sourceIds": [
+        "dec02-source-17",
+        "dec02-source-18",
+        "dec02-source-19"
+      ],
+      "officialAnnouncedAt": "2026-12-01",
+      "discoveredAt": "2026-12-01T22:59:03.761+00:00",
+      "eventStartsAt": "2026-12-15",
+      "eventEndsAt": "2027-01-05",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-15-aeon-shinrifu"
+        ],
+        "note": "過去年の同会場とは別。照合時は未掲載、今回は新しいIDを同じ変更に含める。"
+      },
+      "listingIds": [
+        "popup-2026-12-15-aeon-shinrifu"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://chiikawa-info.jp/p26/pus_amsr/index.html",
+          "observedAt": "2026-12-01T22:59:03.761+00:00",
+          "summary": "公式会場個別ページと現行掲載画像を確認。12/15～20は入場整理券、申込み開始は未発表。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        },
+        {
+          "url": "https://chiikawa-info.jp/p26/pus_amsr/img/main_v11.jpg",
+          "observedAt": "2026-12-01T22:59:03.524+00:00",
+          "summary": "公式会場個別ページと現行掲載画像を確認。12/15～20は入場整理券、申込み開始は未発表。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        },
+        {
+          "url": "https://chiikawa-info.jp/p26/pus_amsr/img/moushikomi_261030.jpg",
+          "observedAt": "2026-12-01T22:59:03.472+00:00",
+          "summary": "公式会場個別ページと現行掲載画像を確認。12/15～20は入場整理券、申込み開始は未発表。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        }
+      ],
+      "decision": "公式会場個別ページと現行掲載画像を確認。12/15～20は入場整理券、申込み開始は未発表。",
+      "nextCheck": "公開実測を記録。受付条件を再確認し、混雑時の変更は公式発表のみ反映。",
+      "recheckDueAt": "2026-12-10"
+    },
+    {
+      "id": "kyoto-nishiki-open-wording-20261202",
+      "title": "京都錦店の開店表記・営業時間",
+      "kind": "listing_update",
+      "targetKey": "kyoto-nishiki-open-wording-20261202",
+      "sourceIds": [
+        "baby-castella-otaru-official",
+        "official-observation-894ca986cd6d",
+        "dec02-source-9",
+        "baby-castella-kyoto-nishiki-open-novelty-20261104"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-01T11:58:37.906Z",
+      "eventStartsAt": "2026-11-18",
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-02",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "baby-castella-kyoto-nishiki"
+        ],
+        "note": "現行データの既存IDと一致。同じIDで更新。"
+      },
+      "listingIds": [
+        "baby-castella-kyoto-nishiki"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.chiikawamogumogu.jp/stores/castella/",
+          "observedAt": "2026-12-01T22:59:04.096+00:00",
+          "summary": "開店済み・営業時間を公式店舗と照合。12/14～20入店分の抽選日程は変更なし。ステッカー・限定品の在庫は未確認。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        },
+        {
+          "url": "https://www.chiikawamogumogu.jp/2026/10/28/post-2535/",
+          "observedAt": "2026-12-01T22:59:04.320+00:00",
+          "summary": "開店済み・営業時間を公式店舗と照合。12/14～20入店分の抽選日程は変更なし。ステッカー・限定品の在庫は未確認。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        },
+        {
+          "url": "https://www.chiikawamogumogu.jp/2026/11/16/post-2798/",
+          "observedAt": "2026-12-01T22:59:04.163+00:00",
+          "summary": "開店済み・営業時間を公式店舗と照合。12/14～20入店分の抽選日程は変更なし。ステッカー・限定品の在庫は未確認。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        },
+        {
+          "url": "https://www.chiikawamogumogu.jp/2026/11/04/post-2710/",
+          "observedAt": "2026-12-01T22:59:04.328+00:00",
+          "summary": "開店済み・営業時間を公式店舗と照合。12/14～20入店分の抽選日程は変更なし。ステッカー・限定品の在庫は未確認。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        }
+      ],
+      "decision": "開店済み・営業時間を公式店舗と照合。12/14～20入店分の抽選日程は変更なし。ステッカー・限定品の在庫は未確認。",
+      "nextCheck": "公開測定を記録。予約要否を通常巡回で再確認。",
+      "recheckDueAt": "2026-12-05"
+    },
+    {
+      "id": "archive-tobu-utsunomiya-20261202",
+      "title": "東武宇都宮 12/1終了",
+      "kind": "history_import",
+      "targetKey": "archive-tobu-utsunomiya-20261202",
+      "sourceIds": [
+        "dec02-source-15",
+        "observed-56bcac6888a0"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-01T22:59:03.572+00:00",
+      "eventStartsAt": "2026-11-13",
+      "eventEndsAt": "2026-12-01",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-02",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-11-13-tobu-utsunomiya"
+        ],
+        "note": "現行データの既存IDと一致。同じIDで更新。"
+      },
+      "listingIds": [
+        "popup-2026-11-13-tobu-utsunomiya"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.tobu-u-dept.jp/event.html",
+          "observedAt": "2026-12-01T22:59:02.129+00:00",
+          "summary": "会場・主催両方で最終日12/1を確認。IDを変えずに履歴へ。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        },
+        {
+          "url": "https://chiikawa-info.jp/p26/pus_tbun/index.html",
+          "observedAt": "2026-12-01T22:59:03.572+00:00",
+          "summary": "会場・主催両方で最終日12/1を確認。IDを変えずに履歴へ。",
+          "recordPath": "research/morning-20261202-source-observations.json"
+        }
+      ],
+      "decision": "会場・主催両方で最終日12/1を確認。IDを変えずに履歴へ。",
+      "nextCheck": "公開後、現行なし・履歴1件を確認。",
+      "recheckDueAt": "2026-12-02"
     }
   ]
 }
