@@ -17,6 +17,10 @@
     link.id = "seven-seasonal-link";
     link.href = new URL("./seven-chiikawa.html", source).href;
     link.style.cssText = "display:flex;align-items:center;justify-content:space-between;gap:.55rem;flex-wrap:wrap;max-width:100%;width:fit-content;margin:.55rem auto .2rem;padding:.50rem .78rem;box-sizing:border-box;border:1px solid #e4d2ee;border-radius:12px;background:#f5eafa;color:#4c306c;font-size:.86rem;font-weight:750;line-height:1.4;text-decoration:underline;text-underline-offset:.22em;";
+    if (document.querySelector("#map")) {
+      link.style.margin = ".15rem auto 0";
+      link.style.padding = ".24rem .70rem";
+    }
     const text = document.createElement("span");
     text.textContent = "期間限定｜セブンのちいかわコラボ";
     const arrow = document.createElement("span");
