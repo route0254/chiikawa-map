@@ -68,3 +68,18 @@ test("only loaded local photos appear in the matching card", async ({ page }) =>
   await expect(page.locator("figure.product-photo")).toHaveCount(1);
   await expect(page.getByAltText("テスト用の撮影写真")).toBeVisible();
 });
+
+test("the tortilla shows both regional dates and does not announce outside Kanto early", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 820 });
+  await page.clock.setFixedTime(new Date("2026-12-01T23:59:00+09:00"));
+  await page.goto(special);
+  const wrap = page.locator('[data-product-id="20261130-01"]');
+  await expect(wrap.locator(".state")).toHaveText("関東で順次発売中");
+  await expect(wrap.locator(".region-row")).toHaveText([/関東（東京・埼玉など）.*11\/30/, /関東以外（沖縄を除く）.*12\/2/]);
+  await expect(wrap.locator(".region-note")).toContainText("沖縄は販売対象外");
+  await expect(page.locator("#status-note a")).toHaveAttribute("href", /faq\.sej\.co\.jp/);
+  await expect(page.locator('[data-product-id="20261201-02"] .actions a[href*="/products/a/item/"]')).toHaveCount(2);
+  await page.clock.setFixedTime(new Date("2026-12-02T00:00:00+09:00"));
+  await page.reload();
+  await expect(wrap.locator(".state")).toHaveText("順次発売中");
+});
