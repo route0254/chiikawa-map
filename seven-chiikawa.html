@@ -53,6 +53,7 @@ body{background:var(--bg)}
 
 /* 撮影写真は、読み込みに成功したカードにだけ追加する。 */
 .product-photo{display:grid;gap:3px;margin:2px 0 0}
+.product-photo[hidden]{display:none}
 .product-photo img{display:block;width:100%;max-height:245px;aspect-ratio:4/3;object-fit:contain;border-radius:10px;background:#f8f5fc}
 .product-photo figcaption{color:var(--muted);font-size:.75rem}
 .tile .regional-dates{display:grid;gap:4px;margin:1px 0}
@@ -88,7 +89,44 @@ body{background:var(--bg)}
 <!-- 撮影写真を追加するときだけ、このJSONに商品IDと相対ファイル名を登録。
 例: {"20261130-01":[{"src":"photos/tortilla.webp","alt":"包装を開けて断面を撮影したトルティーヤ"}]}
 商品IDは各カードの data-product-id。外部画像URLは登録不可。 -->
-<script type="application/json" id="product-photos">{}</script>
+<script type="application/json" id="product-photos">{
+  "20261130-01": [
+    {
+      "src": "photos/seven-2026-winter/hachiware-tortilla.webp",
+      "alt": "ハチワレのトルティーヤ巻き巻きのパッケージ"
+    }
+  ],
+  "20261201-01": [
+    {
+      "src": "photos/seven-2026-winter/omelette-rice.webp",
+      "alt": "三ツ星のオムライスのパッケージ"
+    }
+  ],
+  "20261201-02": [
+    {
+      "src": "photos/seven-2026-winter/broccoli-salad.webp",
+      "alt": "ブロッコリーの森サラダのパッケージ"
+    }
+  ],
+  "20261201-03": [
+    {
+      "src": "photos/seven-2026-winter/mushroom-soup.webp",
+      "alt": "きのこクリームスープのカップ"
+    }
+  ],
+  "20261201-05": [
+    {
+      "src": "photos/seven-2026-winter/berry-smoothie.webp",
+      "alt": "あくむのぐるぐるスムージーのふたと、作った後のカップ"
+    }
+  ],
+  "20261202-01": [
+    {
+      "src": "photos/seven-2026-winter/haitoku-ramen.webp",
+      "alt": "背徳ラーメンのパッケージ"
+    }
+  ]
+}</script>
 <script>
 (()=>{
   let photos; try { photos=JSON.parse(document.getElementById('product-photos').textContent); }
@@ -107,7 +145,7 @@ body{background:var(--bg)}
       img.alt=typeof item.alt==='string'&&item.alt.trim()?item.alt.trim():title.textContent+'の撮影写真';
       img.decoding='async'; img.addEventListener('load',()=>{figure.hidden=false;},{once:true});
       img.addEventListener('error',()=>figure.remove(),{once:true});
-      caption.textContent='撮影写真';
+      caption.textContent='写真：ちい活マップ ／ キャラクター：©nagano';
       figure.append(img,caption); anchor.after(figure); anchor=figure;
       img.src=item.src;
     }
