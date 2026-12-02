@@ -29897,7 +29897,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-03T19:00:00+09:00",
       "reflectDueAt": "2026-12-02",
-      "publishedAt": null,
+      "publishedAt": "2026-12-02T08:12:06.790+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -29908,7 +29908,7 @@
       "listingIds": [
         "popup-2026-12-04-mito-excel"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -29951,7 +29951,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-14",
-      "publishedAt": null,
+      "publishedAt": "2026-12-02T08:12:06.790+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -29962,7 +29962,7 @@
       "listingIds": [
         "popup-2026-12-15-aeon-shinrifu"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -30006,7 +30006,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-02",
-      "publishedAt": null,
+      "publishedAt": "2026-12-02T08:12:06.790+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30017,7 +30017,7 @@
       "listingIds": [
         "baby-castella-kyoto-nishiki"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -30065,7 +30065,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-02",
-      "publishedAt": null,
+      "publishedAt": "2026-12-02T08:12:06.790+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30076,7 +30076,7 @@
       "listingIds": [
         "popup-2026-11-13-tobu-utsunomiya"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -30111,7 +30111,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-03T19:00:00+09:00",
       "reflectDueAt": "2026-12-02",
-      "publishedAt": null,
+      "publishedAt": "2026-12-02T08:12:06.790+09:00",
       "evidence": [
         {
           "url": "https://pbs.twimg.com/media/HYcRA4Ga8AEMq4W.jpg",
@@ -30130,11 +30130,232 @@
       "listingIds": [
         "nagano-market-popup-2026-12-04-shizuoka-parco"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "decision": "既存の未確定部分を公式画像の内容で更新。",
       "nextCheck": "公開実測後、初回受付・対象期間以降の案内を確認。",
       "recheckDueAt": "2026-12-03"
+    },
+    {
+      "id": "aeon-shimoda-photo-20261220",
+      "title": "イオンモール下田 12/20撮影会",
+      "kind": "new_listing",
+      "targetKey": "aeon-shimoda-photo-20261220",
+      "sourceIds": [
+        "dec02-evening-26",
+        "aeon-shimoda-popup-20261211"
+      ],
+      "officialAnnouncedAt": "2026-11-29",
+      "discoveredAt": "2026-12-02",
+      "eventStartsAt": "2026-12-20",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-02",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-photo-2026-12-20-aeon-shimoda"
+        ],
+        "note": "作業前の現行・履歴・コラボに同企画なし。今回追加した現行IDと照合。物販は別企画。"
+      },
+      "listingIds": [
+        "chiikawa-photo-2026-12-20-aeon-shimoda"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://shimoda.aeonmall.jp/event/49c2d09b-4fc7-4895-ba47-5dc79dcaf023",
+          "observedAt": "2026-12-02T09:57:12.288+00:00",
+          "summary": "12/20 1F西コート。9:30頃に全回分の整理券を配布。",
+          "recordPath": "research/evening-20261202-source-observations.json"
+        },
+        {
+          "url": "https://shimoda.aeonmall.jp/event/06fffcb8-caee-4f29-b9ce-c1e59995f2a0",
+          "observedAt": "2026-12-02T09:57:11.844+00:00",
+          "summary": "撮影会とは別の物販。LINEの最初の受付時刻の記載は未確認。",
+          "recordPath": "research/evening-20261202-source-observations.json"
+        }
+      ],
+      "decision": "会場公式で撮影会の開始・整理券詳細を確認。",
+      "nextCheck": "公開後に実測時刻を記録。12/19に当日の案内を再確認。",
+      "recheckDueAt": "2026-12-19"
+    },
+    {
+      "id": "daimaru-kyoto-tokyobanana-entry-20261202",
+      "title": "大丸京都店 東京ばな奈の整理券なし",
+      "kind": "listing_update",
+      "targetKey": "daimaru-kyoto-tokyobanana-entry-20261202",
+      "sourceIds": [
+        "dec02-evening-27"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-02",
+      "eventStartsAt": "2026-12-02",
+      "eventEndsAt": "2026-12-08",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-02",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "tokyo-banana-popup-daimaru-kyoto-2026-12"
+        ],
+        "note": "既存IDと一致。同じIDで更新。"
+      },
+      "listingIds": [
+        "tokyo-banana-popup-daimaru-kyoto-2026-12"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.daimaru.co.jp/kyoto/topics/wss_261202_08.html",
+          "observedAt": "2026-12-02T09:57:12.018+00:00",
+          "summary": "整理券配布なし。電話予約・取り置き不可。数量限定。",
+          "recordPath": "research/evening-20261202-source-observations.json"
+        }
+      ],
+      "decision": "主催発表の記載なしから、会場が整理券を配らない旨の明示へ更新。",
+      "nextCheck": "公開後に実測時刻を記録。会期中の変更を通常巡回で確認。",
+      "recheckDueAt": "2026-12-02"
+    },
+    {
+      "id": "seven-winter-line-rules-20261202",
+      "title": "セブン冬コラボ LINEシリアル応募の条件",
+      "kind": "listing_update",
+      "targetKey": "seven-winter-line-rules-20261202",
+      "sourceIds": [
+        "dec02-evening-29",
+        "dec02-evening-31"
+      ],
+      "officialAnnouncedAt": "2026-11-24",
+      "discoveredAt": "2026-12-02",
+      "eventStartsAt": "2026-12-03",
+      "eventEndsAt": "2026-12-18",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-02",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "seven-eleven-chiikawa-winter-2026"
+        ],
+        "note": "既存IDと一致。同じIDで更新。"
+      },
+      "listingIds": [
+        "seven-eleven-chiikawa-winter-2026"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.sej.co.jp/cmp/ck2612/receipt/",
+          "observedAt": "2026-12-02T09:57:11.236+00:00",
+          "summary": "支払前会員コード提示で2倍、追加分は24時間以内。",
+          "recordPath": "research/evening-20261202-source-observations.json"
+        },
+        {
+          "url": "https://www.sej.co.jp/company/news_release/news/2026/20261124.html",
+          "observedAt": "2026-12-02T09:57:11.646+00:00",
+          "summary": "応募1回で全5種から1種を選択。",
+          "recordPath": "research/evening-20261202-source-observations.json"
+        }
+      ],
+      "decision": "1シリアルでフォトフレーム1種。会員コード提示時の追加分は24時間以内。",
+      "nextCheck": "公開後に実測時刻を記録。応募開始後に公式案内の更新を確認。",
+      "recheckDueAt": "2026-12-02"
+    },
+    {
+      "id": "seven-winter-a5-details-20261202",
+      "title": "セブン冬コラボ A5ノートの詳細",
+      "kind": "listing_update",
+      "targetKey": "seven-winter-a5-details-20261202",
+      "sourceIds": [
+        "dec02-evening-28"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-02",
+      "eventStartsAt": "2026-12-05",
+      "eventEndsAt": "2026-12-18",
+      "releaseAt": "2026-12-05T10:00:00+09:00",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-02",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "seven-eleven-chiikawa-winter-2026"
+        ],
+        "note": "既存IDと一致。同じIDで更新。"
+      },
+      "listingIds": [
+        "seven-eleven-chiikawa-winter-2026"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.sej.co.jp/cmp/ck2612/energy/",
+          "observedAt": "2026-12-02T09:57:13.287+00:00",
+          "summary": "12/5 10:00から12/18。全6種、各5冊。対象品14点を公式の一覧に表示。",
+          "recordPath": "research/evening-20261202-source-observations.json"
+        }
+      ],
+      "decision": "専用の対象商品一覧にリンク、店舗開始時刻の例外と景品の数量を明示。",
+      "nextCheck": "公開後に実測時刻を記録。開始前に公式案内の更新を確認。",
+      "recheckDueAt": "2026-12-02"
+    },
+    {
+      "id": "bakery-mini-daimaru-new-year-20261202",
+      "title": "ちいかわベーカリー mini 大丸東京店 正月休業",
+      "kind": "listing_update",
+      "targetKey": "bakery-mini-daimaru-new-year-20261202",
+      "sourceIds": [
+        "daimaru-tokyo-hours",
+        "bakery-mini-daimaru-tokyo-open"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-02",
+      "eventStartsAt": "2027-01-01",
+      "eventEndsAt": "2027-01-02",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-bakery-mini-daimaru-tokyo"
+        ],
+        "note": "既存店に追記。名古屋POP UPとは別。"
+      },
+      "listingIds": [
+        "chiikawa-bakery-mini-daimaru-tokyo"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.daimaru.co.jp/tokyo/hours.html",
+          "observedAt": "2026-12-02T10:00:04.565+00:00",
+          "summary": "1月1日・2日を除き営業と施設が明示。",
+          "recordPath": "research/evening-20261202-source-observations.json"
+        },
+        {
+          "url": "https://chiikawabakery.jp/topics/20261127/",
+          "observedAt": "2026-12-02T10:00:04.565+00:00",
+          "summary": "定休日は施設に準ずると運営者が明示。",
+          "recordPath": "research/evening-20261202-source-observations.json"
+        }
+      ],
+      "decision": "大丸東京店の営業日とベーカリーの開店案内を照合。12/31の営業時間や整理券の受付開始は記載しない。",
+      "nextCheck": "公開実測を記録。12/31の時間・整理券は個別告知のみ反映。",
+      "recheckDueAt": "2026-12-17"
     }
   ]
 }
