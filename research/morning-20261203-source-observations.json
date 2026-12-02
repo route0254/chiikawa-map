@@ -465,5 +465,51 @@
     }
   ],
   "ciNote": "12/2夜に実行された定期データ・公開サイト検査は現行mainで成功。11/30週次の既報は再実行していない。12/3朝に終了移動候補なし。",
-  "duplicateCheck": "現行・履歴・コラボ公開JSONを直接取得し現行mainと一致。同会場の履歴は別企画。"
+  "duplicateCheck": "現行・履歴・コラボ公開JSONを直接取得し現行mainと一致。同会場の履歴は別企画。",
+  "posterChecks": [
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_amsr/img/main_v12.jpg",
+      "checkedAt": "2026-12-02T23:04:11.853+00:00",
+      "result": "confirmed",
+      "detail": "新利府の初日12/18、1/5まで。10〜19時、最終日18時。"
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_amsr/img/moushikomi_261202.jpg",
+      "checkedAt": "2026-12-02T23:04:11.853+00:00",
+      "result": "confirmed",
+      "detail": "新利府の整理券対象は12/18〜20。受付詳細は公式Xの続報。"
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_tsts/img/main_v12.jpg",
+      "checkedAt": "2026-12-02T23:04:11.853+00:00",
+      "result": "confirmed",
+      "detail": "高崎：12/16〜1/4。10〜19時、12/31は18時、1/4は17時閉場。1/1・2は休業。6階催会場。"
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_aksr/img/main_v11.jpg",
+      "checkedAt": "2026-12-02T23:04:11.853+00:00",
+      "result": "confirmed",
+      "detail": "木更津：12/16〜27。10〜19時、最終日18時閉場。1Fサウスアトリウム。"
+    },
+    {
+      "url": "https://www.takashimaya.co.jp/takasaki/businesshours/",
+      "checkedAt": "2026-12-02T23:04:11.853+00:00",
+      "result": "confirmed",
+      "detail": "施設側も2027/1/1・2の全館休業を掲載。"
+    }
+  ],
+  "additionalOfficialPageAttempts": [
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_tsts/",
+      "date": "2026-12-03",
+      "directHttpStatus": 403,
+      "alternateResult": "公式ページ本文の画像リンク取得、公式ポスター画像の直接取得と目視確認"
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_aksr/",
+      "date": "2026-12-03",
+      "directHttpStatus": 403,
+      "alternateResult": "公式ページ本文の画像リンク取得、公式ポスター画像の直接取得と目視確認"
+    }
+  ]
 }
