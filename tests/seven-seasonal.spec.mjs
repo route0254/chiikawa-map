@@ -25,7 +25,20 @@ test("product list is mobile friendly with JST status, filters, and official lin
   await page.goto(special);
   const cards = page.locator(".tile");
   await expect(cards).toHaveCount(37);
-  await expect(page.locator("img, iframe")).toHaveCount(0);
+  await expect(page.locator("figure.product-photo:visible img")).toHaveCount(6);
+  await expect(page.locator("iframe")).toHaveCount(0);
+  await expect(page.locator("figure.product-photo figcaption")).toHaveText(
+    Array(6).fill("写真：ちい活マップ ／ キャラクター：©nagano")
+  );
+  const photos = await cards.evaluateAll(all => all.flatMap(card => [...card.querySelectorAll("figure.product-photo img")].map(img => [card.dataset.productId, img.getAttribute("src"), img.naturalWidth])));
+  expect(photos).toEqual([
+    ["20261130-01", "photos/seven-2026-winter/hachiware-tortilla.webp", 720],
+    ["20261201-01", "photos/seven-2026-winter/omelette-rice.webp", 720],
+    ["20261201-02", "photos/seven-2026-winter/broccoli-salad.webp", 720],
+    ["20261201-03", "photos/seven-2026-winter/mushroom-soup.webp", 720],
+    ["20261201-05", "photos/seven-2026-winter/berry-smoothie.webp", 720],
+    ["20261202-01", "photos/seven-2026-winter/haitoku-ramen.webp", 720]
+  ]);
   expect(await cards.evaluateAll(all => all.every(card => card.querySelector('.actions a[href^="https://"]')))).toBeTruthy();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
   await page.getByLabel("LINE対象商品だけ").check();
@@ -53,7 +66,7 @@ test("only loaded local photos appear in the matching card", async ({ page }) =>
   await page.route("**/seven-chiikawa.html", async route => {
     const response = await route.fetch();
     const body = (await response.text()).replace(
-      'id="product-photos">{}</script>',
+      /id="product-photos">[\s\S]*?<\/script>/,
       'id="product-photos">' + JSON.stringify(entries) + '</script>'
     );
     await route.fulfill({ response, body });
