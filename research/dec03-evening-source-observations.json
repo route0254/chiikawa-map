@@ -1,0 +1,109 @@
+{
+  "monitoredAt": "2026-12-03T09:57:38.896+00:00",
+  "sources": [
+    {
+      "url": "https://chiikawa-info.jp/",
+      "attemptedAt": "2026-12-03T09:57:30.274+00:00",
+      "httpStatus": 200,
+      "bytes": 42952,
+      "error": null,
+      "observation": "公式総合を閲覧。"
+    },
+    {
+      "url": "https://chiikawa-info.jp/pus.html",
+      "attemptedAt": "2026-12-03T09:57:30.453+00:00",
+      "httpStatus": 200,
+      "bytes": 237440,
+      "error": null,
+      "observation": "国内の会場別開催一覧を確認。"
+    },
+    {
+      "url": "https://nagano-info.jp/",
+      "attemptedAt": "2026-12-03T09:57:30.627+00:00",
+      "httpStatus": 200,
+      "bytes": 15164,
+      "error": null,
+      "observation": "ナガノの系列案内を閲覧。"
+    },
+    {
+      "url": "https://nagano-info.jp/pus.html",
+      "attemptedAt": "2026-12-03T09:57:30.519+00:00",
+      "httpStatus": 200,
+      "bytes": 72066,
+      "error": null,
+      "observation": "静岡・浜松の既掲載会場と照合。"
+    },
+    {
+      "url": "https://www.chiikawamogumogu.jp/",
+      "attemptedAt": "2026-12-03T09:57:29.617+00:00",
+      "httpStatus": 200,
+      "bytes": 20754,
+      "error": null,
+      "observation": "鎌倉・京都錦の告知を閲覧。"
+    },
+    {
+      "url": "https://chiikawapark-tokyo.jp/news/",
+      "attemptedAt": "2026-12-03T09:57:29.557+00:00",
+      "httpStatus": 200,
+      "bytes": 45376,
+      "error": null,
+      "observation": "パークのお知らせを閲覧。"
+    },
+    {
+      "url": "https://chiikawabakery.jp/",
+      "attemptedAt": "2026-12-03T09:57:30.109+00:00",
+      "httpStatus": 200,
+      "bytes": 92869,
+      "error": null,
+      "observation": "東京mini・名古屋の告知を閲覧。"
+    },
+    {
+      "url": "https://shizuoka.parco.jp/pnews/detail/?id=39551",
+      "attemptedAt": "2026-12-03T09:57:39.901+00:00",
+      "httpStatus": 503,
+      "bytes": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "observation": "静岡PARCOは直取得で503。"
+    },
+    {
+      "url": "https://www.jrkumamotocity.com/newsevent/detail/?cd=000688",
+      "attemptedAt": "2026-12-03T09:57:38.820+00:00",
+      "httpStatus": null,
+      "bytes": null,
+      "error": "The read operation timed out",
+      "observation": "熊本会場は夕方の直取得でタイムアウト、17:01 JSTの取得成功で営業時間・集合場所を確認。"
+    },
+    {
+      "url": "https://www.sej.co.jp/cmp/ck2612/collabo.html",
+      "attemptedAt": "2026-12-03T09:57:29.637+00:00",
+      "httpStatus": 200,
+      "bytes": 230900,
+      "error": null,
+      "observation": "恵方巻2商品の予約開始とLINE対象外を確認。"
+    },
+    {
+      "url": "https://www.sej.co.jp/products/ehomaki/",
+      "attemptedAt": "2026-12-03T09:57:38.896+00:00",
+      "httpStatus": 200,
+      "bytes": 170061,
+      "error": null,
+      "observation": "両商品の締切・受取日を確認。"
+    },
+    {
+      "url": "https://contents-abema.com/chiikawa-christmas-market/news/",
+      "attemptedAt": "2026-12-03T09:57:37.417+00:00",
+      "httpStatus": 200,
+      "bytes": 97399,
+      "error": null,
+      "observation": "幕張の主催案内を閲覧。"
+    },
+    {
+      "url": "https://www.mito-excel.com/",
+      "attemptedAt": "2026-12-03T09:57:34.704+00:00",
+      "httpStatus": 503,
+      "bytes": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "observation": "水戸エクセルは直取得で503。"
+    }
+  ]
+}

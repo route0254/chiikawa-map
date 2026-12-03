@@ -24,7 +24,7 @@ test("product list is mobile friendly with JST status, filters, and official lin
   await page.clock.setFixedTime(active);
   await page.goto(special);
   const cards = page.locator(".tile");
-  await expect(cards).toHaveCount(37);
+  await expect(cards).toHaveCount(39);
   await expect(page.locator("figure.product-photo:visible img")).toHaveCount(10);
   await expect(page.locator("iframe")).toHaveCount(0);
   await expect(page.locator("figure.product-photo figcaption")).toHaveText(
@@ -116,4 +116,26 @@ test("the salad lists all three overlapping sales areas and both official produc
   await expect(salad).toContainText("埼玉県・大阪府・和歌山県は、両品番の販売地域に含まれます");
   await expect(salad.getByRole("link", { name: /対象地域①/ })).toHaveAttribute("href", "https://www.sej.co.jp/products/a/item/106220/");
   await expect(salad.getByRole("link", { name: /対象地域②/ })).toHaveAttribute("href", "https://www.sej.co.jp/products/a/item/106223/");
+});
+
+test("the Chiikawa ehomaki cards show both reservation methods and local cutoffs", async ({ page }) => {
+  const group = page.locator("#d2026-12-21");
+  const cards = group.locator(".tile");
+  for (const [time, label] of [
+    ["2026-12-21T10:00:59+09:00", "開始前"],
+    ["2026-12-21T10:01:00+09:00", "予約受付中"],
+    ["2027-01-30T10:29:00+09:00", "予約受付終了"],
+  ]) {
+    await page.clock.setFixedTime(new Date(time));
+    await page.goto(special, { waitUntil: "domcontentloaded" });
+    await expect(cards).toHaveCount(2);
+    await expect(group.locator(".state")).toHaveText(Array(2).fill(label));
+  }
+  await expect(group.locator(".linebadge")).toHaveText(Array(2).fill("LINE対象外"));
+  for (const card of await cards.all()) {
+    await expect(card).toContainText("店頭締切：2027/1/29");
+    await expect(card).toContainText("7NOW締切：2027/1/30 10:29");
+    await expect(card).toContainText("受取：2027/2/1〜2/3");
+    await expect(card.getByRole("link", { name: /公式で商品画像/ })).toHaveAttribute("href", /sej\.co\.jp\/products\/ehomaki\//);
+  }
 });
