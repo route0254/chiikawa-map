@@ -25,19 +25,23 @@ test("product list is mobile friendly with JST status, filters, and official lin
   await page.goto(special);
   const cards = page.locator(".tile");
   await expect(cards).toHaveCount(37);
-  await expect(page.locator("figure.product-photo:visible img")).toHaveCount(6);
+  await expect(page.locator("figure.product-photo:visible img")).toHaveCount(10);
   await expect(page.locator("iframe")).toHaveCount(0);
   await expect(page.locator("figure.product-photo figcaption")).toHaveText(
-    Array(6).fill("写真：ちい活マップ ／ キャラクター：©nagano")
+    Array(10).fill("写真：ちい活マップ ／ キャラクター：©nagano")
   );
   const photos = await cards.evaluateAll(all => all.flatMap(card => [...card.querySelectorAll("figure.product-photo img")].map(img => [card.dataset.productId, img.getAttribute("src"), img.naturalWidth])));
   expect(photos).toEqual([
     ["20261130-01", "photos/seven-2026-winter/hachiware-tortilla.webp", 720],
     ["20261201-01", "photos/seven-2026-winter/omelette-rice.webp", 720],
     ["20261201-02", "photos/seven-2026-winter/broccoli-salad.webp", 720],
-    ["20261201-03", "photos/seven-2026-winter/mushroom-soup.webp", 720],
+    ["20261201-03", "photos/seven-2026-winter/mushroom-soup-closeup.webp", 720],
+    ["20261201-04", "photos/seven-2026-winter/momonga-omelet.webp", 720],
     ["20261201-05", "photos/seven-2026-winter/berry-smoothie.webp", 720],
-    ["20261202-01", "photos/seven-2026-winter/haitoku-ramen.webp", 720]
+    ["20261202-01", "photos/seven-2026-winter/haitoku-ramen.webp", 720],
+    ["20261202-02", "photos/seven-2026-winter/butamen-thick-noodle-snack.webp", 720],
+    ["20261202-03", "photos/seven-2026-winter/cut-yocchan.webp", 720],
+    ["20261202-04", "photos/seven-2026-winter/lucky-mayo-okaki.webp", 720]
   ]);
   expect(await cards.evaluateAll(all => all.every(card => card.querySelector('.actions a[href^="https://"]')))).toBeTruthy();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
