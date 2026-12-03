@@ -64,3 +64,27 @@ test('offline query matching does not expand to data or other resources', async 
   assert.deepEqual(worker.fallbackRequests, []);
   assert.equal(await worker.request('https://another.test/official.js?v=other'), undefined);
 });
+
+test('activation removes superseded site caches while keeping current and unrelated caches', async () => {
+  const handlers = new Map(), deleted = [];
+  const oldCore = 'chiikatsu-map-v20261201-seasonal-1-core';
+  const oldRuntime = 'chiikatsu-map-v20261201-seasonal-1-runtime';
+  const currentCore = `${cacheVersion}-core`;
+  const currentRuntime = `${cacheVersion}-runtime`;
+  let claimed = false, wait;
+  const context = vm.createContext({
+    self: {
+      addEventListener: (name, handler) => handlers.set(name, handler),
+      clients: {claim: async () => { claimed = true; }}
+    },
+    caches: {
+      keys: async () => [oldCore, currentCore, 'unrelated', oldRuntime, currentRuntime],
+      delete: async key => { deleted.push(key); return true; }
+    }
+  });
+  vm.runInContext(source, context);
+  handlers.get('activate')({waitUntil: promise => { wait = promise; }});
+  await wait;
+  assert.deepEqual(deleted, [oldCore, oldRuntime]);
+  assert.equal(claimed, true);
+});
