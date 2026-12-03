@@ -30546,7 +30546,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-03",
-      "publishedAt": null,
+      "publishedAt": "2026-12-03T13:06:53+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30559,7 +30559,7 @@
         "chiikawa-christmas-market-2026-toyosuna",
         "abema-chiikawa-christmas-market-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -30570,7 +30570,7 @@
         }
       ],
       "decision": "主催告知を既存の会場・企画へ反映。",
-      "nextCheck": "公開ページの反映を確認。",
+      "nextCheck": null,
       "recheckDueAt": null
     },
     {
@@ -30588,7 +30588,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-04T12:00:00+09:00",
       "reflectDueAt": "2026-12-03",
-      "publishedAt": null,
+      "publishedAt": "2026-12-03T13:06:53+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30601,7 +30601,7 @@
         "chiikawa-christmas-market-2026-toyosuna",
         "abema-chiikawa-christmas-market-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -30618,7 +30618,94 @@
         }
       ],
       "decision": "主催告知を既存の会場・企画へ反映。",
-      "nextCheck": "公開ページの反映を確認。",
+      "nextCheck": "一般受注の詳細を主催者が発表したら確認。",
+      "recheckDueAt": "2026-12-26"
+    },
+    {
+      "id": "kumamoto-clinic-holiday-hours-20261203",
+      "title": "熊本クリニックの年末年始営業と集合場所",
+      "kind": "listing_update",
+      "targetKey": "chiikawa-clinic-2026-11-27-amu-kumamoto:kumamoto-clinic-holiday-hours-20261203",
+      "sourceIds": [
+        "dec03-amu-kumamoto-venue"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-03",
+      "eventStartsAt": null,
+      "eventEndsAt": "2027-01-11",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-03",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-clinic-2026-11-27-amu-kumamoto"
+        ],
+        "note": "既存の掲載を更新。"
+      },
+      "listingIds": [
+        "chiikawa-clinic-2026-11-27-amu-kumamoto"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.jrkumamotocity.com/newsevent/detail/?cd=000688",
+          "observedAt": "2026-12-03T08:01:13.608+00:00",
+          "summary": "熊本会場は夕方の直取得でタイムアウト、17:01 JSTの取得成功で営業時間・集合場所を確認。",
+          "recordPath": "research/dec03-evening-source-observations.json"
+        }
+      ],
+      "decision": "既存の抽選日程を保ち、年末営業時間・元日休館・集合場所を補う。",
+      "nextCheck": "実際の公開反映を確認。",
+      "recheckDueAt": null
+    },
+    {
+      "id": "seven-winter-ehomaki-20261203",
+      "title": "セブンのちいかわ恵方巻2種の予約と受取",
+      "kind": "listing_update",
+      "targetKey": "seven-eleven-chiikawa-winter-2026:seven-winter-ehomaki-20261203",
+      "sourceIds": [
+        "seven-eleven-chiikawa-winter-food-20261201",
+        "dec03-seven-ehomaki"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-03",
+      "eventStartsAt": null,
+      "eventEndsAt": "2027-02-03",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-21T10:01:00+09:00",
+      "reflectDueAt": "2026-12-03",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "seven-eleven-chiikawa-winter-2026"
+        ],
+        "note": "既存の掲載を更新。"
+      },
+      "listingIds": [
+        "seven-eleven-chiikawa-winter-2026"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.sej.co.jp/cmp/ck2612/collabo.html",
+          "observedAt": "2026-12-03T09:57:29.637+00:00",
+          "summary": "恵方巻2商品の予約開始とLINE対象外を確認。",
+          "recordPath": "research/dec03-evening-source-observations.json"
+        },
+        {
+          "url": "https://www.sej.co.jp/products/ehomaki/",
+          "observedAt": "2026-12-03T09:57:38.896+00:00",
+          "summary": "両商品の締切・受取日を確認。",
+          "recordPath": "research/dec03-evening-source-observations.json"
+        }
+      ],
+      "decision": "12月21日の特設の日付欄に両商品を追加。",
+      "nextCheck": "実際の公開反映を確認。",
       "recheckDueAt": null
     }
   ]
