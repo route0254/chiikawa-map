@@ -24,7 +24,7 @@ test("product list is mobile friendly with JST status, filters, and official lin
   await page.clock.setFixedTime(active);
   await page.goto(special);
   const cards = page.locator(".tile");
-  await expect(cards).toHaveCount(39);
+  await expect(cards).toHaveCount(40);
   await expect(page.locator("figure.product-photo:visible img")).toHaveCount(10);
   await expect(page.locator("iframe")).toHaveCount(0);
   await expect(page.locator("figure.product-photo figcaption")).toHaveText(
@@ -51,7 +51,7 @@ test("product list is mobile friendly with JST status, filters, and official lin
   expect(await page.locator(".tile:visible").evaluateAll(all => all.length > 0 && all.every(card => card.dataset.state === "live"))).toBeTruthy();
   await page.locator('.quick a[href="#d2026-12-12"]').click();
   await expect(page.locator("#d2026-12-12")).toBeVisible();
-  const mug = cards.filter({ hasText: "307909" }).locator(".state");
+  const mug = page.locator('[data-product-id="20261203-02"]').locator(".state");
   for (const [time, label] of [["10:00", "開始前"], ["10:01", "予約"]]) {
     await page.clock.setFixedTime(new Date(`2026-12-03T${time}:00+09:00`));
     await page.reload();
@@ -138,4 +138,25 @@ test("the Chiikawa ehomaki cards show both reservation methods and local cutoffs
     await expect(card).toContainText("受取：2027/2/1〜2/3");
     await expect(card.getByRole("link", { name: /公式で商品画像/ })).toHaveAttribute("href", /sej\.co\.jp\/products\/ehomaki\//);
   }
+});
+
+test("sold-out mugs and the separate X campaign have the right states", async ({ page }) => {
+  const mugs = page.locator('[data-close-observed]');
+  const light = page.locator('[data-product-id="seven-x-bun-light"]');
+  await page.clock.setFixedTime(new Date("2026-12-04T09:00:00+09:00"));
+  await page.goto(special);
+  await expect(mugs).toHaveCount(3);
+  await expect(mugs.locator(".state")).toHaveText(Array(3).fill("予約受付終了"));
+  await expect(light.locator(".state")).toHaveText("応募受付中");
+  await expect(light).toContainText("12/9（水）23:59");
+  await expect(light).toContainText("LINEとは別");
+  await expect(light.getByRole("link")).toHaveAttribute("href", "https://www.sej.co.jp/cmp/fr_ck2612.html");
+  await page.getByLabel("開始済みだけ").check();
+  await expect(mugs.first()).toBeHidden();
+  await expect(light).toBeVisible();
+  await page.getByLabel("LINE対象商品だけ").check();
+  await expect(light).toBeHidden();
+  await page.clock.setFixedTime(new Date("2026-12-10T00:00:00+09:00"));
+  await page.reload();
+  await expect(light.locator(".state")).toHaveText("応募受付終了");
 });

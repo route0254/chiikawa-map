@@ -30636,7 +30636,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-03",
-      "publishedAt": null,
+      "publishedAt": "2026-12-03T19:04:46+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30647,7 +30647,7 @@
       "listingIds": [
         "chiikawa-clinic-2026-11-27-amu-kumamoto"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -30658,7 +30658,7 @@
         }
       ],
       "decision": "既存の抽選日程を保ち、年末営業時間・元日休館・集合場所を補う。",
-      "nextCheck": "実際の公開反映を確認。",
+      "nextCheck": null,
       "recheckDueAt": null
     },
     {
@@ -30677,7 +30677,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-21T10:01:00+09:00",
       "reflectDueAt": "2026-12-03",
-      "publishedAt": null,
+      "publishedAt": "2026-12-03T19:04:46+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30688,7 +30688,7 @@
       "listingIds": [
         "seven-eleven-chiikawa-winter-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -30705,8 +30705,88 @@
         }
       ],
       "decision": "12月21日の特設の日付欄に両商品を追加。",
-      "nextCheck": "実際の公開反映を確認。",
+      "nextCheck": null,
       "recheckDueAt": null
+    },
+    {
+      "id": "seven-mug-reservations-sold-out-20261204",
+      "title": "セブン ちいかわふたつきマグ3種の予約終了",
+      "kind": "listing_update",
+      "targetKey": "seven-eleven-chiikawa-winter-2026:seven-mug-reservations-sold-out-20261204",
+      "sourceIds": [
+        "seven-eleven-chiikawa-winter-mug-20261201"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-03T23:06:08.210+00:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-03T10:01:00+09:00",
+      "reflectDueAt": "2026-12-04",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "seven-eleven-chiikawa-winter-2026"
+        ],
+        "note": "既存のセブン特設の案内を更新。"
+      },
+      "listingIds": [
+        "seven-eleven-chiikawa-winter-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.sej.co.jp/cmp/ck2612/mgc.html",
+          "observedAt": "2026-12-03T23:06:08.210+00:00",
+          "summary": "予定数に達したため3種類とも店頭予約受付終了。終了の正確な時刻は不明。",
+          "recordPath": "research/dec04-morning-source-observations.json"
+        }
+      ],
+      "decision": "セブン特設の12月3日欄へ反映。",
+      "nextCheck": "実際の公開反映を確認。",
+      "recheckDueAt": "2026-12-04"
+    },
+    {
+      "id": "seven-x-bun-light-20261204",
+      "title": "セブン ちいかわまんまる中華まんライト X応募",
+      "kind": "listing_update",
+      "targetKey": "seven-eleven-chiikawa-winter-2026:seven-x-bun-light-20261204",
+      "sourceIds": [
+        "dec04-seven-x-bun-light"
+      ],
+      "officialAnnouncedAt": "2026-11-24",
+      "discoveredAt": "2026-12-03T23:08:33+00:00",
+      "eventStartsAt": "2026-12-03T10:00:00+09:00",
+      "eventEndsAt": "2026-12-09T23:59:00+09:00",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-04",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "seven-eleven-chiikawa-winter-2026"
+        ],
+        "note": "既存のセブン特設の案内を更新。"
+      },
+      "listingIds": [
+        "seven-eleven-chiikawa-winter-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.sej.co.jp/cmp/fr_ck2612.html",
+          "observedAt": "2026-12-03T23:08:33+00:00",
+          "summary": "公式応募要項で期間・50名・フォロー＋指定タグ付き引用ポストを確認。LINE応募とは別。",
+          "recordPath": "research/dec04-morning-source-observations.json"
+        }
+      ],
+      "decision": "セブン特設の12月3日欄へ反映。",
+      "nextCheck": "実際の公開反映を確認。",
+      "recheckDueAt": "2026-12-04"
     }
   ]
 }
