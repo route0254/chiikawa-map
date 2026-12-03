@@ -32,15 +32,15 @@ test("product list is mobile friendly with JST status, filters, and official lin
   );
   const photos = await cards.evaluateAll(all => all.flatMap(card => [...card.querySelectorAll("figure.product-photo img")].map(img => [card.dataset.productId, img.getAttribute("src"), img.naturalWidth])));
   expect(photos).toEqual([
-    ["20261130-01", "photos/seven-2026-winter/hachiware-tortilla.webp", 720],
-    ["20261201-01", "photos/seven-2026-winter/omelette-rice.webp", 720],
+    ["20261130-01", "photos/seven-2026-winter/hachiware-tortilla-clean.webp", 720],
+    ["20261201-01", "photos/seven-2026-winter/omelette-rice-clean.webp", 720],
     ["20261201-02", "photos/seven-2026-winter/broccoli-salad.webp", 720],
     ["20261201-03", "photos/seven-2026-winter/mushroom-soup-closeup.webp", 720],
     ["20261201-04", "photos/seven-2026-winter/momonga-omelet.webp", 720],
-    ["20261201-05", "photos/seven-2026-winter/berry-smoothie.webp", 720],
-    ["20261202-01", "photos/seven-2026-winter/haitoku-ramen.webp", 720],
+    ["20261201-05", "photos/seven-2026-winter/berry-smoothie-clean.webp", 720],
+    ["20261202-01", "photos/seven-2026-winter/haitoku-ramen-clean.webp", 720],
     ["20261202-02", "photos/seven-2026-winter/butamen-thick-noodle-snack.webp", 720],
-    ["20261202-03", "photos/seven-2026-winter/cut-yocchan.webp", 720],
+    ["20261202-03", "photos/seven-2026-winter/cut-yocchan-clean.webp", 720],
     ["20261202-04", "photos/seven-2026-winter/lucky-mayo-okaki.webp", 720]
   ]);
   expect(await cards.evaluateAll(all => all.every(card => card.querySelector('.actions a[href^="https://"]')))).toBeTruthy();
@@ -57,6 +57,14 @@ test("product list is mobile friendly with JST status, filters, and official lin
     await page.reload();
     await expect(mug).toContainText(label);
   }
+});
+
+test("superseded product photo filenames are not served", async ({ request }) => {
+  const names = ["haitoku-ramen", "omelette-rice", "berry-smoothie", "cut-yocchan", "hachiware-tortilla"];
+  const statuses = await Promise.all(names.map(async name =>
+    (await request.get("/photos/seven-2026-winter/" + name + ".webp")).status()
+  ));
+  expect(statuses).toEqual(Array(names.length).fill(404));
 });
 
 test("only loaded local photos appear in the matching card", async ({ page }) => {
