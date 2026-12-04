@@ -31049,6 +31049,98 @@
       "decision": "店舗券の日程を既存ページに追記。フロア券は別。",
       "nextCheck": "公開反映と店舗公式の受付詳細を確認。",
       "recheckDueAt": "2026-12-06"
+    },
+    {
+      "id": "popup-2026-12-18-sogo-omiya",
+      "title": "ちいかわPOP UP STORE そごう大宮店",
+      "kind": "new_listing",
+      "targetKey": "popup-2026-12-18-sogo-omiya",
+      "sourceIds": [
+        "popup-2026-12-18-sogo-omiya-source"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-05",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2027-01-12",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-05",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-18-sogo-omiya"
+        ],
+        "note": "同会場の前回開催 popup-2025-12-27-sogo-omiya とは別日程。"
+      },
+      "listingIds": [
+        "popup-2026-12-18-sogo-omiya"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://chiikawa-info.jp/p26/pus_sgom/img/main_v12.jpg",
+          "observedAt": "2026-12-04T23:09:16.773+00:00",
+          "summary": "そごう大宮店 7階 催事場、12/18開始・2027-01-12終了。10:00～19:00／1月2日 9:30～18:30／最終日 17:00閉場。1/1休館。",
+          "recordPath": "research/dec05-popups-observations.json"
+        },
+        {
+          "url": "https://chiikawa-info.jp/p26/pus_sgom/img/moushikomi_261202.jpg",
+          "observedAt": "2026-12-04T23:09:16.773+00:00",
+          "summary": "12/18～20に入場整理券。開始時刻・申込先未確認。",
+          "recordPath": "research/dec05-popups-observations.json"
+        }
+      ],
+      "decision": "公式の会場・会期・営業時間・整理券対象日を掲載。",
+      "nextCheck": "公開反映と公式Xの整理券受付条件を確認。",
+      "recheckDueAt": "2026-12-06"
+    },
+    {
+      "id": "popup-2026-12-18-kintetsu-nara",
+      "title": "ちいかわPOP UP STORE 近鉄百貨店 奈良店",
+      "kind": "new_listing",
+      "targetKey": "popup-2026-12-18-kintetsu-nara",
+      "sourceIds": [
+        "popup-2026-12-18-kintetsu-nara-source"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-05",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2027-01-04",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-05",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-18-kintetsu-nara"
+        ],
+        "note": "同会場の前回開催 popup-2025-12-19-kintetsu-nara とは別日程。"
+      },
+      "listingIds": [
+        "popup-2026-12-18-kintetsu-nara"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://chiikawa-info.jp/p26/pus_kthn/img/main_v12.jpg",
+          "observedAt": "2026-12-04T23:09:16.773+00:00",
+          "summary": "近鉄百貨店 奈良店 3階 催事場、12/18開始・2027-01-04終了。10:00～19:00／12月31日・1月2日 18:00閉場／最終日 16:00閉場。1/1休館。",
+          "recordPath": "research/dec05-popups-observations.json"
+        },
+        {
+          "url": "https://chiikawa-info.jp/p26/pus_kthn/img/moushikomi_261202.jpg",
+          "observedAt": "2026-12-04T23:09:16.773+00:00",
+          "summary": "12/18～20に入場整理券。開始時刻・申込先未確認。",
+          "recordPath": "research/dec05-popups-observations.json"
+        }
+      ],
+      "decision": "公式の会場・会期・営業時間・整理券対象日を掲載。",
+      "nextCheck": "公開反映と公式Xの整理券受付条件を確認。",
+      "recheckDueAt": "2026-12-06"
     }
   ]
 }
