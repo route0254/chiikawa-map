@@ -30803,7 +30803,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-04T10:00:00+09:00",
       "reflectDueAt": "2026-12-04",
-      "publishedAt": null,
+      "publishedAt": "2026-12-04T19:06:40+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30836,7 +30836,7 @@
         "chiikawaland-sapporo",
         "chiikawaland-fukuoka"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -30847,8 +30847,8 @@
         }
       ],
       "decision": "確認済みの条件で既存ページを更新。",
-      "nextCheck": "実際の公開反映を確認。",
-      "recheckDueAt": "2026-12-04"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "daimaru-kyoto-tokyo-banana-queue-20261204",
@@ -30865,7 +30865,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-04",
-      "publishedAt": null,
+      "publishedAt": "2026-12-04T19:06:40+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30876,7 +30876,7 @@
       "listingIds": [
         "tokyo-banana-popup-daimaru-kyoto-2026-12"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -30887,8 +30887,8 @@
         }
       ],
       "decision": "確認済みの条件で既存ページを更新。",
-      "nextCheck": "実際の公開反映を確認。",
-      "recheckDueAt": "2026-12-04"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "ecute-omiya-tokyo-banana-hours-20261204",
@@ -30905,7 +30905,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-04",
-      "publishedAt": null,
+      "publishedAt": "2026-12-04T19:06:40+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30916,7 +30916,7 @@
       "listingIds": [
         "tokyo-banana-popup-ec-omiya-2026-11"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -30927,8 +30927,8 @@
         }
       ],
       "decision": "確認済みの条件で既存ページを更新。",
-      "nextCheck": "実際の公開反映を確認。",
-      "recheckDueAt": "2026-12-04"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "bakery-nagoya-airwait-20261204",
@@ -30945,7 +30945,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-04",
-      "publishedAt": null,
+      "publishedAt": "2026-12-04T19:06:40+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30956,7 +30956,7 @@
       "listingIds": [
         "chiikawa-bakery-popup-2026-12-11-nagoya-parco"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -30967,8 +30967,88 @@
         }
       ],
       "decision": "確認済みの条件で既存ページを更新。",
-      "nextCheck": "実際の公開反映を確認。",
-      "recheckDueAt": "2026-12-04"
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "chiikawa-park-store-osaka-entry-20261205",
+      "title": "ちいかわパークストア 大阪の追加入店整理券",
+      "kind": "reservation_update",
+      "targetKey": "chiikawa-park-store-osaka:december-extra-ticket",
+      "sourceIds": [
+        "lucua-south-entry-calendar"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-04",
+      "eventStartsAt": "2026-12-14",
+      "eventEndsAt": "2026-12-23",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-05",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-park-store-osaka"
+        ],
+        "note": "公開JSONと既存IDを照合。"
+      },
+      "listingIds": [
+        "chiikawa-park-store-osaka"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.lucua.jp/south-entry/",
+          "observedAt": "2026-12-04T23:04:32.898+00:00",
+          "summary": "ルクア公式の日別欄に店舗整理券WEB。受付先・時刻は店舗の別途案内を確認。",
+          "recordPath": "research/dec05-morning-source-observations.json"
+        }
+      ],
+      "decision": "店舗券の日程を既存ページに追記。フロア券は別。",
+      "nextCheck": "公開反映と店舗公式の受付詳細を確認。",
+      "recheckDueAt": "2026-12-06"
+    },
+    {
+      "id": "nagano-market-umeda-entry-20261205",
+      "title": "ナガノマーケット UMEDAの入店整理券",
+      "kind": "reservation_update",
+      "targetKey": "nagano-market-umeda:december-extra-ticket",
+      "sourceIds": [
+        "lucua-south-entry-calendar"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-04",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-04",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-market-umeda"
+        ],
+        "note": "公開JSONと既存IDを照合。"
+      },
+      "listingIds": [
+        "nagano-market-umeda"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.lucua.jp/south-entry/",
+          "observedAt": "2026-12-04T23:04:32.898+00:00",
+          "summary": "ルクア公式の日別欄に店舗整理券WEB。受付先・時刻は店舗の別途案内を確認。",
+          "recordPath": "research/dec05-morning-source-observations.json"
+        }
+      ],
+      "decision": "店舗券の日程を既存ページに追記。フロア券は別。",
+      "nextCheck": "公開反映と店舗公式の受付詳細を確認。",
+      "recheckDueAt": "2026-12-06"
     }
   ]
 }
