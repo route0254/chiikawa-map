@@ -30723,7 +30723,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-03T10:01:00+09:00",
       "reflectDueAt": "2026-12-04",
-      "publishedAt": null,
+      "publishedAt": "2026-12-04T08:14:28+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30734,7 +30734,7 @@
       "listingIds": [
         "seven-eleven-chiikawa-winter-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -30745,8 +30745,8 @@
         }
       ],
       "decision": "セブン特設の12月3日欄へ反映。",
-      "nextCheck": "実際の公開反映を確認。",
-      "recheckDueAt": "2026-12-04"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "seven-x-bun-light-20261204",
@@ -30757,13 +30757,13 @@
         "dec04-seven-x-bun-light"
       ],
       "officialAnnouncedAt": "2026-11-24",
-      "discoveredAt": "2026-12-03T23:08:33+00:00",
+      "discoveredAt": "2026-12-03",
       "eventStartsAt": "2026-12-03T10:00:00+09:00",
       "eventEndsAt": "2026-12-09T23:59:00+09:00",
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-04",
-      "publishedAt": null,
+      "publishedAt": "2026-12-04T08:14:28+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30774,7 +30774,7 @@
       "listingIds": [
         "seven-eleven-chiikawa-winter-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -30785,6 +30785,188 @@
         }
       ],
       "decision": "セブン特設の12月3日欄へ反映。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "clinic-land-wave2-entry-20261204",
+      "title": "ちいかわらんど常設12店舗 クリニック第2弾の入店予約",
+      "kind": "listing_update",
+      "targetKey": "chiikawaland-harajuku:clinic-land-wave2-entry-20261204",
+      "sourceIds": [
+        "clinic-land-wave2-entry-20261204-source"
+      ],
+      "officialAnnouncedAt": "2026-12-03",
+      "discoveredAt": "2026-12-04",
+      "eventStartsAt": "2026-12-11",
+      "eventEndsAt": "2026-12-16",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-04T10:00:00+09:00",
+      "reflectDueAt": "2026-12-04",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-harajuku",
+          "chiikawaland-solamachi",
+          "chiikawaland-yokohama",
+          "chiikawaland-shinjuku",
+          "chiikawaland-ikebukuro",
+          "chiikawaland-koshigaya",
+          "chiikawaland-osaka-umeda",
+          "chiikawaland-kyoto",
+          "chiikawaland-shinsaibashi",
+          "chiikawaland-kanazawa",
+          "chiikawaland-sapporo",
+          "chiikawaland-fukuoka"
+        ],
+        "note": "公開JSONと既存IDを照合。"
+      },
+      "listingIds": [
+        "chiikawaland-harajuku",
+        "chiikawaland-solamachi",
+        "chiikawaland-yokohama",
+        "chiikawaland-shinjuku",
+        "chiikawaland-ikebukuro",
+        "chiikawaland-koshigaya",
+        "chiikawaland-osaka-umeda",
+        "chiikawaland-kyoto",
+        "chiikawaland-shinsaibashi",
+        "chiikawaland-kanazawa",
+        "chiikawaland-sapporo",
+        "chiikawaland-fukuoka"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_land/status/2128400422360760582",
+          "observedAt": "2026-12-04T09:58:27.327Z",
+          "summary": "公式投稿と同画像を確認。LINE抽選は12/6 23:59まで。店舗別の制限範囲・期間・二次先着を掲載。",
+          "recordPath": "research/dec04-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認済みの条件で既存ページを更新。",
+      "nextCheck": "実際の公開反映を確認。",
+      "recheckDueAt": "2026-12-04"
+    },
+    {
+      "id": "daimaru-kyoto-tokyo-banana-queue-20261204",
+      "title": "大丸京都 東京ばな奈の開店時整列",
+      "kind": "listing_update",
+      "targetKey": "tokyo-banana-popup-daimaru-kyoto-2026-12:daimaru-kyoto-tokyo-banana-queue-20261204",
+      "sourceIds": [
+        "daimaru-kyoto-tokyo-banana-queue-20261204-source"
+      ],
+      "officialAnnouncedAt": "2026-12-02",
+      "discoveredAt": "2026-12-04",
+      "eventStartsAt": "2026-12-02",
+      "eventEndsAt": "2026-12-08",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-04",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "tokyo-banana-popup-daimaru-kyoto-2026-12"
+        ],
+        "note": "公開JSONと既存IDを照合。"
+      },
+      "listingIds": [
+        "tokyo-banana-popup-daimaru-kyoto-2026-12"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.daimaru.co.jp/kyoto/news/15411.html",
+          "observedAt": "2026-12-04T09:58:27.327Z",
+          "summary": "12/3以降は地階四条西入口下（地下道ウインドウ前）。",
+          "recordPath": "research/dec04-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認済みの条件で既存ページを更新。",
+      "nextCheck": "実際の公開反映を確認。",
+      "recheckDueAt": "2026-12-04"
+    },
+    {
+      "id": "ecute-omiya-tokyo-banana-hours-20261204",
+      "title": "エキュート大宮 東京ばな奈の催事営業時間",
+      "kind": "listing_update",
+      "targetKey": "tokyo-banana-popup-ec-omiya-2026-11:ecute-omiya-tokyo-banana-hours-20261204",
+      "sourceIds": [
+        "ecute-omiya-tokyo-banana-hours-20261204-source"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-04",
+      "eventStartsAt": "2026-11-30",
+      "eventEndsAt": "2026-12-13",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-04",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "tokyo-banana-popup-ec-omiya-2026-11"
+        ],
+        "note": "公開JSONと既存IDを照合。"
+      },
+      "listingIds": [
+        "tokyo-banana-popup-ec-omiya-2026-11"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.ecute.jp/omiya/limitedshop/7354",
+          "observedAt": "2026-12-04T09:58:27.327Z",
+          "summary": "月～土9:30～21:00、日祝9:30～20:30。中央改札南。",
+          "recordPath": "research/dec04-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認済みの条件で既存ページを更新。",
+      "nextCheck": "実際の公開反映を確認。",
+      "recheckDueAt": "2026-12-04"
+    },
+    {
+      "id": "bakery-nagoya-airwait-20261204",
+      "title": "名古屋ベーカリー 入場整理券の受付",
+      "kind": "listing_update",
+      "targetKey": "chiikawa-bakery-popup-2026-12-11-nagoya-parco:bakery-nagoya-airwait-20261204",
+      "sourceIds": [
+        "bakery-nagoya-airwait-20261204-source"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-04",
+      "eventStartsAt": "2026-12-11",
+      "eventEndsAt": "2027-01-11",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-04",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-bakery-popup-2026-12-11-nagoya-parco"
+        ],
+        "note": "公開JSONと既存IDを照合。"
+      },
+      "listingIds": [
+        "chiikawa-bakery-popup-2026-12-11-nagoya-parco"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://chiikawabakery.jp/information-popup_nagoya/",
+          "observedAt": "2026-12-04T09:58:27.327Z",
+          "summary": "対象日は前日までの公式X告知、当日8時からAirWAIT。実施日一覧は別途確認。",
+          "recordPath": "research/dec04-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認済みの条件で既存ページを更新。",
       "nextCheck": "実際の公開反映を確認。",
       "recheckDueAt": "2026-12-04"
     }
