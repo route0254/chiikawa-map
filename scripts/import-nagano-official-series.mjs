@@ -466,7 +466,8 @@ async function addCoordinates(events, knownRecords) {
 async function buildArticleEvents(indexUrl, pathPart, type) {
   const html = await fetchText(indexUrl);
   const articles = extractArticles(html, indexUrl, pathPart)
-    .filter(article => parseDateRanges(article.details));
+    .filter(article => parseDateRanges(article.details) ||
+      (type === "popup" && /^\d{3}年\d{1,2}月\d{1,2}日/.test(article.details)));
   const details = await mapLimit(articles, 5, async article => ({
     ...article,
     html: await fetchText(article.sourceUrl)
@@ -477,7 +478,18 @@ async function buildArticleEvents(indexUrl, pathPart, type) {
     const address = extractPostalAddress(article.html);
     if (!address && isForeignEvent(article)) continue;
 
-    const dates = parseDateRanges(article.details);
+    let dates = parseDateRanges(article.details);
+    if (!dates) {
+      // A truncated index year is not safe to infer. Prefer the explicit schedule
+      // on the same official event page and surface a failure if it is missing.
+      const schedule = cleanText(article.html.replace(/<!--[\s\S]*?-->/g, "")).match(
+        /日程\s*[:：]\s*(?:\|\s*)?(\d{4}年\d{1,2}月\d{1,2}日[^～|]{0,18}～\s*\d{4}年\d{1,2}月\d{1,2}日)/
+      );
+      dates = schedule && parseDateRanges(schedule[1]);
+      if (!dates) {
+        throw new Error(`公式一覧の年表記と詳細ページの日程を確認できません: ${article.sourceUrl}`);
+      }
+    }
     const isPopup = type === "popup";
     const venueName = isPopup
       ? popupVenueLabel(article.heading)

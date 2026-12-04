@@ -22,7 +22,10 @@ const dateLabel = date => {
   return `${year}年${Number(month)}月${Number(day)}日`;
 };
 const dateRange = event => `${dateLabel(event.startDate)}～${dateLabel(event.endDate)}`;
-const article = event => `<article class="col-4 col-12-mobile special"><a href="${event.sourceUrl}"><h3>${event.name}</h3><p class="setumei">${dateRange(event)} | ${event.venueName} にて開催</p></a></article>`;
+const malformedIndex = ["truncatedYear", "truncatedYearNoSchedule"].includes(process.env.NAGANO_FIXTURE_CHANGE);
+const malformedEvent = popup.find(event => event.sourceUrl.endsWith("/shizuoka_p/index.html"));
+const indexDateRange = event => malformedIndex && event.id === malformedEvent?.id ? dateRange(event).slice(1) : dateRange(event);
+const article = event => `<article class="col-4 col-12-mobile special"><a href="${event.sourceUrl}"><h3>${event.name}</h3><p class="setumei">${indexDateRange(event)} | ${event.venueName} にて開催</p></a></article>`;
 const pages = new Map([
   ["https://nagano-info.jp/pus.html", [...popup].reverse().map(article).join("")],
   ["https://nagano-info.jp/museum.html", [...exhibition].reverse().map(article).join("")],
@@ -31,7 +34,9 @@ const pages = new Map([
 for (const [index, event] of [...popup, ...exhibition].entries()) {
   const address = shortenedIds.has(event.id) ? event.address.replace(/\s(?:1F|本館[^\s]*).*$/, "") : event.address;
   const postalAddress = index % 2 ? `（〒000-0000 ${address}）` : `〒000-0000 （${address}）`;
-  pages.set(event.sourceUrl, `<p>${postalAddress}</p>${event.hoursText ? `<span>営業時間：${event.hoursText}</span>` : ""}`);
+  const schedule = event.id === malformedEvent?.id && process.env.NAGANO_FIXTURE_CHANGE === "truncatedYear"
+    ? `<p>日程：<br class="disp_smp">${dateRange(event)}</p>` : "";
+  pages.set(event.sourceUrl, `<p>${postalAddress}</p>${schedule}${event.hoursText ? `<span>営業時間：${event.hoursText}</span>` : ""}`);
 }
 const requests = [];
 globalThis.fetch = async input => {

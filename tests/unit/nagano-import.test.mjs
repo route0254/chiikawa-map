@@ -111,3 +111,12 @@ test("取込CLIは会期・住所の実変更と開催の欠落を差分とし�
     assert.match(result.stderr, /ナガノ公式一覧との差分があります: nagano-market-popup/);
   }
 });
+
+test("POP UP一覧の日付に3桁年がある場合は同じ公式詳細の明記日程だけで補う", async t => {
+  const fixture = await fixtureProject(t);
+  const fixed = fixture.run("--check", "truncatedYear");
+  assert.equal(fixed.status, 0, fixed.stderr);
+  const unconfirmed = fixture.run("--check", "truncatedYearNoSchedule");
+  assert.equal(unconfirmed.status, 1, unconfirmed.stdout);
+  assert.match(unconfirmed.stderr, /公式一覧の年表記と詳細ページの日程を確認できません.*shizuoka_p/);
+});
