@@ -30985,7 +30985,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-05",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T08:11:51+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -30996,7 +30996,7 @@
       "listingIds": [
         "chiikawa-park-store-osaka"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31007,7 +31007,7 @@
         }
       ],
       "decision": "店舗券の日程を既存ページに追記。フロア券は別。",
-      "nextCheck": "公開反映と店舗公式の受付詳細を確認。",
+      "nextCheck": "店舗公式の受付詳細を確認。",
       "recheckDueAt": "2026-12-06"
     },
     {
@@ -31025,7 +31025,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-04",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T08:11:51+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -31036,7 +31036,7 @@
       "listingIds": [
         "nagano-market-umeda"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31047,7 +31047,7 @@
         }
       ],
       "decision": "店舗券の日程を既存ページに追記。フロア券は別。",
-      "nextCheck": "公開反映と店舗公式の受付詳細を確認。",
+      "nextCheck": "店舗公式の受付詳細を確認。",
       "recheckDueAt": "2026-12-06"
     },
     {
@@ -31065,7 +31065,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-05",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T08:17:59+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -31076,7 +31076,7 @@
       "listingIds": [
         "popup-2026-12-18-sogo-omiya"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31093,7 +31093,7 @@
         }
       ],
       "decision": "公式の会場・会期・営業時間・整理券対象日を掲載。",
-      "nextCheck": "公開反映と公式Xの整理券受付条件を確認。",
+      "nextCheck": "公式Xの整理券受付条件を確認。",
       "recheckDueAt": "2026-12-06"
     },
     {
@@ -31111,7 +31111,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-05",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T08:17:59+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -31122,7 +31122,7 @@
       "listingIds": [
         "popup-2026-12-18-kintetsu-nara"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31139,8 +31139,128 @@
         }
       ],
       "decision": "公式の会場・会期・営業時間・整理券対象日を掲載。",
-      "nextCheck": "公開反映と公式Xの整理券受付条件を確認。",
+      "nextCheck": "公式Xの整理券受付条件を確認。",
       "recheckDueAt": "2026-12-06"
+    },
+    {
+      "id": "mogumogu-fushimi-new-year-entry-20261225",
+      "title": "ちいかわもぐもぐ本舗 京都伏見店 年末年始の入店予約",
+      "kind": "reservation_update",
+      "targetKey": "mogumogu-fushimi:new-year-entry-2026",
+      "sourceIds": [
+        "mogumogu-fushimi-new-year-entry-20261225-source"
+      ],
+      "officialAnnouncedAt": "2026-12-04",
+      "discoveredAt": "2026-12-05",
+      "eventStartsAt": "2026-12-25",
+      "eventEndsAt": "2027-01-11",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-24T20:00:00+09:00",
+      "reflectDueAt": "2026-12-05",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "mogumogu-fushimi"
+        ],
+        "note": "既存の常設店ページに追記。"
+      },
+      "listingIds": [
+        "mogumogu-fushimi"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.chiikawamogumogu.jp/2026/12/04/post-2857/",
+          "observedAt": "2026-12-05T01:59:25.027+00:00",
+          "summary": "12月25日〜2027年1月11日は、平日も含め毎日デジタル入店チケットが必要です。来店前日の20:00から公式LINEで先着受付（初回は12月24日20:00）。 公式本文の12月25日の曜日にずれがあるため、掲載では日付のみを記載。",
+          "recordPath": null
+        }
+      ],
+      "decision": "年末年始の期間・対象日・受付条件を掲載。",
+      "nextCheck": "公開ページを照合。",
+      "recheckDueAt": null
+    },
+    {
+      "id": "mogumogu-kawagoe-new-year-entry-20261225",
+      "title": "ちいかわもぐもぐ本舗 川越店 年末年始の入店予約",
+      "kind": "reservation_update",
+      "targetKey": "mogumogu-kawagoe:new-year-entry-2026",
+      "sourceIds": [
+        "mogumogu-kawagoe-new-year-entry-20261225-source"
+      ],
+      "officialAnnouncedAt": "2026-12-04",
+      "discoveredAt": "2026-12-05",
+      "eventStartsAt": "2026-12-25",
+      "eventEndsAt": "2027-01-11",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-24T20:00:00+09:00",
+      "reflectDueAt": "2026-12-05",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "mogumogu-kawagoe"
+        ],
+        "note": "既存の常設店ページに追記。"
+      },
+      "listingIds": [
+        "mogumogu-kawagoe"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.chiikawamogumogu.jp/2026/12/04/post-2863/",
+          "observedAt": "2026-12-05T01:59:25.027+00:00",
+          "summary": "12月25日〜2027年1月11日は、平日も含め毎日デジタル入店チケットが必要です。来店前日の20:00から公式LINEで先着受付（初回は12月24日20:00）。 公式本文の12月25日の曜日にずれがあるため、掲載では日付のみを記載。",
+          "recordPath": null
+        }
+      ],
+      "decision": "年末年始の期間・対象日・受付条件を掲載。",
+      "nextCheck": "公開ページを照合。",
+      "recheckDueAt": null
+    },
+    {
+      "id": "mogumogu-otaru-new-year-entry-20261225",
+      "title": "ちいかわもぐもぐ本舗 小樽店 年末年始の入店予約",
+      "kind": "reservation_update",
+      "targetKey": "mogumogu-otaru:new-year-entry-2026",
+      "sourceIds": [
+        "mogumogu-otaru-new-year-entry-20261225-source"
+      ],
+      "officialAnnouncedAt": "2026-12-04",
+      "discoveredAt": "2026-12-05",
+      "eventStartsAt": "2026-12-25",
+      "eventEndsAt": "2027-01-11",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-24T20:00:00+09:00",
+      "reflectDueAt": "2026-12-05",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "mogumogu-otaru"
+        ],
+        "note": "既存の常設店ページに追記。"
+      },
+      "listingIds": [
+        "mogumogu-otaru"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.chiikawamogumogu.jp/2026/12/04/post-2868/",
+          "observedAt": "2026-12-05T01:59:25.027+00:00",
+          "summary": "12月25日〜2027年1月11日は、平日も含め毎日デジタル入店チケットが必要です。来店前日の20:00から公式LINEで先着受付（初回は12月24日20:00）。 公式本文の12月25日の曜日にずれがあるため、掲載では日付のみを記載。",
+          "recordPath": null
+        }
+      ],
+      "decision": "年末年始の期間・対象日・受付条件を掲載。",
+      "nextCheck": "公開ページを照合。",
+      "recheckDueAt": null
     }
   ]
 }
