@@ -31157,7 +31157,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-24T20:00:00+09:00",
       "reflectDueAt": "2026-12-05",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T11:06:13+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -31168,7 +31168,7 @@
       "listingIds": [
         "mogumogu-fushimi"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31179,7 +31179,7 @@
         }
       ],
       "decision": "年末年始の期間・対象日・受付条件を掲載。",
-      "nextCheck": "公開ページを照合。",
+      "nextCheck": "通常巡回で公式の変更を確認。",
       "recheckDueAt": null
     },
     {
@@ -31197,7 +31197,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-24T20:00:00+09:00",
       "reflectDueAt": "2026-12-05",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T11:06:13+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -31208,7 +31208,7 @@
       "listingIds": [
         "mogumogu-kawagoe"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31219,7 +31219,7 @@
         }
       ],
       "decision": "年末年始の期間・対象日・受付条件を掲載。",
-      "nextCheck": "公開ページを照合。",
+      "nextCheck": "通常巡回で公式の変更を確認。",
       "recheckDueAt": null
     },
     {
@@ -31237,7 +31237,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-24T20:00:00+09:00",
       "reflectDueAt": "2026-12-05",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T11:06:13+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -31248,7 +31248,7 @@
       "listingIds": [
         "mogumogu-otaru"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31259,8 +31259,102 @@
         }
       ],
       "decision": "年末年始の期間・対象日・受付条件を掲載。",
-      "nextCheck": "公開ページを照合。",
+      "nextCheck": "通常巡回で公式の変更を確認。",
       "recheckDueAt": null
+    },
+    {
+      "id": "park-permanent-christmas-greeting-20261205",
+      "title": "池袋ちいかわパーク 常設ページのグリーティングと案内更新",
+      "kind": "reservation_update",
+      "targetKey": "chiikawa-park-tokyo:refresh:2026-12-05",
+      "sourceIds": [
+        "park-christmas-greeting-20261120",
+        "official-observation-2e055e576944",
+        "chiikawa-park-ticket"
+      ],
+      "officialAnnouncedAt": "2026-11-20",
+      "discoveredAt": "2026-12-05",
+      "eventStartsAt": "2026-11-20",
+      "eventEndsAt": "2026-12-25",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-05",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-park-tokyo"
+        ],
+        "note": "既存の常設ページを更新。"
+      },
+      "listingIds": [
+        "chiikawa-park-tokyo"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://chiikawapark-tokyo.jp/news/4ih42cnudl28/",
+          "observedAt": "2026-12-05T10:05:30.167+00:00",
+          "summary": "12月25日までクリスマス限定衣装。",
+          "recordPath": "research/dec05-evening-source-observations.json"
+        },
+        {
+          "url": "https://chiikawapark-tokyo.jp/news/1a7tec-c3-0/",
+          "observedAt": "2026-12-05T10:05:30.167+00:00",
+          "summary": "11月1日以降の変更は実施済み。",
+          "recordPath": "research/dec05-evening-source-observations.json"
+        },
+        {
+          "url": "https://chiikawapark-tokyo.jp/ticket/",
+          "observedAt": "2026-12-05T10:05:30.167+00:00",
+          "summary": "毎月15日正午の先着販売ルール。",
+          "recordPath": "research/dec05-evening-source-observations.json"
+        }
+      ],
+      "decision": "開催・発売の時制と根拠先を現在の情報に修正。",
+      "nextCheck": "公開ページを照合。",
+      "recheckDueAt": "2026-12-26"
+    },
+    {
+      "id": "okinawa-restaurant-booking-link-20261205",
+      "title": "沖縄レストラン 予約先と発売時制の更新",
+      "kind": "reservation_update",
+      "targetKey": "chiikawa-restaurant-okinawa:refresh:2026-12-05",
+      "sourceIds": [
+        "okinawa-restaurant-lawson-direct"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-05",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-05",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-restaurant-okinawa"
+        ],
+        "note": "既存の常設ページを更新。"
+      },
+      "listingIds": [
+        "chiikawa-restaurant-okinawa"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://l-tike.com/event/mevent/?mid=773853",
+          "observedAt": "2026-12-05T10:05:30.167+00:00",
+          "summary": "沖縄店の食事券付きカフェ・BOX予約券は2月5日分まで掲載。",
+          "recordPath": "research/dec05-evening-source-observations.json"
+        }
+      ],
+      "decision": "開催・発売の時制と根拠先を現在の情報に修正。",
+      "nextCheck": "公開ページを照合。",
+      "recheckDueAt": "2027-02-01"
     }
   ]
 }
