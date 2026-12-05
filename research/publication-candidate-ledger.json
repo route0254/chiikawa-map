@@ -31279,7 +31279,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-05",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T19:12:33+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -31290,7 +31290,7 @@
       "listingIds": [
         "chiikawa-park-tokyo"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31313,7 +31313,7 @@
         }
       ],
       "decision": "開催・発売の時制と根拠先を現在の情報に修正。",
-      "nextCheck": "公開ページを照合。",
+      "nextCheck": "通常巡回で公式続報を確認。",
       "recheckDueAt": "2026-12-26"
     },
     {
@@ -31331,7 +31331,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-05",
-      "publishedAt": null,
+      "publishedAt": "2026-12-05T19:12:33+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -31342,7 +31342,7 @@
       "listingIds": [
         "chiikawa-restaurant-okinawa"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31353,8 +31353,128 @@
         }
       ],
       "decision": "開催・発売の時制と根拠先を現在の情報に修正。",
-      "nextCheck": "公開ページを照合。",
+      "nextCheck": "通常巡回で公式続報を確認。",
       "recheckDueAt": "2027-02-01"
+    },
+    {
+      "id": "chiikawaland-ikebukuro-entry-20261206",
+      "title": "ちいかわらんど 池袋パルコ店 12月6日の整列・整理券",
+      "kind": "reservation_update",
+      "targetKey": "chiikawaland-ikebukuro:entry:2026-12-06",
+      "sourceIds": [
+        "chiikawaland-ikebukuro-entry-20261206"
+      ],
+      "officialAnnouncedAt": "2026-12-05",
+      "discoveredAt": "2026-12-06",
+      "eventStartsAt": "2026-12-06",
+      "eventEndsAt": "2026-12-06",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-06",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-ikebukuro"
+        ],
+        "note": "常設店の当日案内。新規スポットを作らない。"
+      },
+      "listingIds": [
+        "chiikawaland-ikebukuro"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_land/status/2129154558664565140",
+          "observedAt": "2026-12-05T23:05:48Z",
+          "summary": "【12月6日】ちいかわクリニックの新商品コーナーのみ整理券が必要です。開店前の列はP’PARCO前の公式案内図の★印から。店舗全体の入場制限ではありません。",
+          "recordPath": "research/dec06-morning-source-observations.json"
+        }
+      ],
+      "decision": "12月6日分を既存の12月11日以降の予約条件と区別して追記。",
+      "nextCheck": "公開照合。12月7日巡回で日付限定部分を外し、次回案内への公式リンクを戻す。",
+      "recheckDueAt": "2026-12-07"
+    },
+    {
+      "id": "chiikawaland-koshigaya-entry-20261206",
+      "title": "ちいかわらんど 越谷レイクタウン店 12月6日の整列・整理券",
+      "kind": "reservation_update",
+      "targetKey": "chiikawaland-koshigaya:entry:2026-12-06",
+      "sourceIds": [
+        "chiikawaland-koshigaya-entry-20261206"
+      ],
+      "officialAnnouncedAt": "2026-12-05",
+      "discoveredAt": "2026-12-06",
+      "eventStartsAt": "2026-12-06",
+      "eventEndsAt": "2026-12-06",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-06",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-koshigaya"
+        ],
+        "note": "常設店の当日案内。新規スポットを作らない。"
+      },
+      "listingIds": [
+        "chiikawaland-koshigaya"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_land/status/2129159413437260039",
+          "observedAt": "2026-12-05T23:05:48Z",
+          "summary": "【12月6日】開店前に3階P3入口へ向かう場合はP2立体駐車場のエレベーターを利用し、公式案内図の★印で整列してください。混雑時は入場整理券を配布する場合があります。",
+          "recordPath": "research/dec06-morning-source-observations.json"
+        }
+      ],
+      "decision": "12月6日分を既存の12月11日以降の予約条件と区別して追記。",
+      "nextCheck": "公開照合。12月7日巡回で日付限定部分を外し、次回案内への公式リンクを戻す。",
+      "recheckDueAt": "2026-12-07"
+    },
+    {
+      "id": "chiikawaland-fukuoka-entry-20261206",
+      "title": "ちいかわらんど 福岡パルコ店 12月6日の整列・整理券",
+      "kind": "reservation_update",
+      "targetKey": "chiikawaland-fukuoka:entry:2026-12-06",
+      "sourceIds": [
+        "chiikawaland-fukuoka-entry-20261206"
+      ],
+      "officialAnnouncedAt": "2026-12-05",
+      "discoveredAt": "2026-12-06",
+      "eventStartsAt": "2026-12-06",
+      "eventEndsAt": "2026-12-06",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-06",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-fukuoka"
+        ],
+        "note": "常設店の当日案内。新規スポットを作らない。"
+      },
+      "listingIds": [
+        "chiikawaland-fukuoka"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_land/status/2129163012078723500",
+          "observedAt": "2026-12-05T23:05:48Z",
+          "summary": "【12月6日】11月27日発売のクリニック商品を買う方は、福岡PARCO本館1Fコンコース口のアイアム側入口に9:20までに整列。混雑状況により整理券に切り替わる場合があります。",
+          "recordPath": "research/dec06-morning-source-observations.json"
+        }
+      ],
+      "decision": "12月6日分を既存の12月11日以降の予約条件と区別して追記。",
+      "nextCheck": "公開照合。12月7日巡回で日付限定部分を外し、次回案内への公式リンクを戻す。",
+      "recheckDueAt": "2026-12-07"
     }
   ]
 }
