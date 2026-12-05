@@ -160,3 +160,20 @@ test("sold-out mugs and the separate X campaign have the right states", async ({
   await page.reload();
   await expect(light.locator(".state")).toHaveText("応募受付終了");
 });
+
+test("the AnyMy lottery links to official store search and separates its chance prize from LINE", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 820 });
+  await page.clock.setFixedTime(new Date("2026-12-05T12:00:00+09:00"));
+  await page.goto(special + "#d2026-12-12");
+  const card = page.locator('[data-product-id="20261212-01"]');
+  await expect(card.locator(".state")).toHaveText("開始前");
+  await expect(card.locator(".linebadge")).toHaveText("LINE対象外");
+  await expect(card).toContainText("販売開始〜2027/1/11");
+  await expect(card).toContainText("抽選で100名");
+  await expect(card).toContainText("セブンのLINEキャンペーンとは別");
+  await expect(card.getByRole("link", { name: /取扱店を探す/ })).toHaveAttribute("href", "https://anymy.jp/kuji/location-search?project_id=31");
+  await expect(card.getByRole("link", { name: /景品・応募案内/ })).toHaveAttribute("href", "https://anymy.jp/kuji/projects/31");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+  await page.getByLabel("LINE対象商品だけ").check();
+  await expect(card).toBeHidden();
+});
