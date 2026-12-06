@@ -31399,8 +31399,8 @@
         }
       ],
       "decision": "12月6日分を既存の12月11日以降の予約条件と区別して追記。",
-      "nextCheck": "12月7日の巡回で、期限を過ぎた12月6日分を外す。",
-      "recheckDueAt": "2026-12-07"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "chiikawaland-koshigaya-entry-20261206",
@@ -31445,8 +31445,8 @@
         }
       ],
       "decision": "12月6日分を既存の12月11日以降の予約条件と区別して追記。",
-      "nextCheck": "12月7日の巡回で、期限を過ぎた12月6日分を外す。",
-      "recheckDueAt": "2026-12-07"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "chiikawaland-fukuoka-entry-20261206",
@@ -31491,8 +31491,8 @@
         }
       ],
       "decision": "12月6日分を既存の12月11日以降の予約条件と区別して追記。",
-      "nextCheck": "12月7日の巡回で、期限を過ぎた12月6日分を外す。",
-      "recheckDueAt": "2026-12-07"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "chiikawa-photo-2026-12-26-aeon-kisarazu",
@@ -31509,7 +31509,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-06",
-      "publishedAt": null,
+      "publishedAt": "2026-12-06T19:05:45+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -31520,7 +31520,7 @@
       "listingIds": [
         "chiikawa-photo-2026-12-26-aeon-kisarazu"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31528,11 +31528,17 @@
           "observedAt": "2026-12-06T09:57:51Z",
           "summary": "施設が12月26日に訂正。1Fサウスアトリウムで9:30頃から参加券を配布。",
           "recordPath": "research/dec06-evening-source-observations.json"
+        },
+        {
+          "url": "https://github.com/route0254/chiikawa-map/pull/195",
+          "observedAt": "2026-12-06T19:05:45+09:00",
+          "summary": "公開詳細と現行JSONを対象mainと照合。",
+          "recordPath": "research/dec07-morning-source-observations.json"
         }
       ],
       "decision": "会場公式の現行個別ページを採用。",
-      "nextCheck": "公開JSONと詳細ページを照合後、開催前日に会場の入場案内を再確認。",
-      "recheckDueAt": "2026-12-06"
+      "nextCheck": "開催前日に公式の入場案内を再確認。",
+      "recheckDueAt": "2026-12-25"
     },
     {
       "id": "chiikawa-muchaphoto-2027-01-03-aeon-tsurumiryokuchi",
@@ -31549,7 +31555,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2027-01-03T09:00:00+09:00",
       "reflectDueAt": "2026-12-06",
-      "publishedAt": null,
+      "publishedAt": "2026-12-06T19:05:45+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -31560,7 +31566,7 @@
       "listingIds": [
         "chiikawa-muchaphoto-2027-01-03-aeon-tsurumiryokuchi"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -31568,11 +31574,97 @@
           "observedAt": "2026-12-06T09:57:51Z",
           "summary": "1月3日。撮影会場とAR受付は3F。両券は9:00に立体駐車場5F32番出入口付近で先着配布。",
           "recordPath": "research/dec06-evening-source-observations.json"
+        },
+        {
+          "url": "https://github.com/route0254/chiikawa-map/pull/195",
+          "observedAt": "2026-12-06T19:05:45+09:00",
+          "summary": "公開詳細と現行JSONを対象mainと照合。",
+          "recordPath": "research/dec07-morning-source-observations.json"
         }
       ],
       "decision": "会場公式の現行個別ページを採用。",
-      "nextCheck": "公開JSONと詳細ページを照合後、開催前日に会場の入場案内を再確認。",
-      "recheckDueAt": "2026-12-06"
+      "nextCheck": "開催前日に公式の入場案内を再確認。",
+      "recheckDueAt": "2027-01-02"
+    },
+    {
+      "id": "chiikawa-muchaphoto-2026-12-26-aeon-tamadairanomori",
+      "title": "ちいかわ むちゃフォトパーティ!! イオンモール多摩平の森",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-muchaphoto-2026-12-26-aeon-tamadairanomori",
+      "sourceIds": [
+        "chiikawa-muchaphoto-2026-12-26-aeon-tamadairanomori"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-06",
+      "eventStartsAt": "2026-12-26",
+      "eventEndsAt": "2026-12-27",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-26T09:00:00+09:00",
+      "reflectDueAt": "2026-12-07",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-muchaphoto-2026-12-26-aeon-tamadairanomori"
+        ],
+        "note": "既存現行・履歴の掲載を照合。"
+      },
+      "listingIds": [
+        "chiikawa-muchaphoto-2026-12-26-aeon-tamadairanomori"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://tamadairanomori.aeonmall.jp/event/541c7bde-2b03-48d7-b984-c4ff7e492154",
+          "observedAt": "2026-12-06T23:05:01Z",
+          "summary": "12月26日・27日の両日、1Fセンターコートで撮影会とARラリー。撮影会参加券とAR景品交換券は各日9:00から同じ列で配布。",
+          "recordPath": "research/dec07-morning-source-observations.json"
+        }
+      ],
+      "decision": "公式の個別案内を反映。",
+      "nextCheck": "公開後、表示と現行JSONを照合。",
+      "recheckDueAt": "2026-12-07"
+    },
+    {
+      "id": "chiikawaland-fukuoka-entry-20261207",
+      "title": "ちいかわらんど 福岡パルコ店 12月7日の整列",
+      "kind": "reservation_update",
+      "targetKey": "chiikawaland-fukuoka-entry-20261207",
+      "sourceIds": [
+        "chiikawaland-fukuoka-entry-20261207"
+      ],
+      "officialAnnouncedAt": "2026-12-06",
+      "discoveredAt": "2026-12-06T23:05:01Z",
+      "eventStartsAt": "2026-12-07",
+      "eventEndsAt": "2026-12-07",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-07",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-fukuoka"
+        ],
+        "note": "既存現行・履歴の掲載を照合。"
+      },
+      "listingIds": [
+        "chiikawaland-fukuoka"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_land/status/2129510460001235348",
+          "observedAt": "2026-12-06T23:05:01Z",
+          "summary": "公式投稿の配信データと添付図で確認。12月7日の11月27日発売分は本館1Fコンコース口のアイアム側入口に9:20までに整列。",
+          "recordPath": "research/dec07-morning-source-observations.json"
+        }
+      ],
+      "decision": "公式の個別案内を反映。",
+      "nextCheck": "公開後、表示と現行JSONを照合。",
+      "recheckDueAt": "2026-12-08"
     }
   ]
 }
