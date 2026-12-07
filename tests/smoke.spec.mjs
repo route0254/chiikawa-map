@@ -1957,7 +1957,7 @@ test(
 );
 
 
-async function includeArchivedSpotsForLayout(page, ids, excludedIds = [], insertBefore = {}) {
+async function includeArchivedSpotsForLayout(page, ids, groupIds, insertBefore = {}) {
   const [officialSpots, archivedSpots] = await Promise.all(
     ["official-spots.json", "official-events-archive.json"].map(async name =>
       JSON.parse(await readFile(resolve(projectDirectory, "data", name), "utf8"))
@@ -1969,8 +1969,14 @@ async function includeArchivedSpotsForLayout(page, ids, excludedIds = [], insert
     return spot;
   });
 
+  // Freeze the membership at the tested coordinates; newly published events are
+  // covered separately by the unmocked group-marker tests.
+  const members = new Set(groupIds);
+  const pointKey = spot => `${spot.lat.toFixed(6)},${spot.lng.toFixed(6)}`;
+  const points = new Set([...officialSpots, ...selected]
+    .filter(spot => members.has(spot.id)).map(pointKey));
   const layoutSpots = officialSpots.filter(
-    spot => !excludedIds.includes(spot.id)
+    spot => members.has(spot.id) || !points.has(pointKey(spot))
   );
   for (const spot of selected) {
     const anchorIndex = layoutSpots.findIndex(item => item.id === insertBefore[spot.id]);
@@ -1991,27 +1997,6 @@ async function includeArchivedSpotsForLayout(page, ids, excludedIds = [], insert
 test(
   "同一座標の2〜6スポットを件数別パターンで外向きに配置する",
   async ({ page }) => {
-    await includeArchivedSpotsForLayout(page, [
-      "collab-skytree-2026",
-      "pocket-popup-ikebukuro",
-      "nagano-market-popup-2026-09-04-nagoya-p",
-      "movie-cafe-shinsaibashi",
-      "popup-2026-09-18-jr-ikebukuro",
-      "ramen-buta-nagoya",
-      "movie-cafe-nagoya"
-    ], [
-      "tokyo-banana-popup-solamachi-2026-10",
-      // 過去イベントを加えた合成fixtureの件数を固定する（名古屋6件・池袋5件）。
-      // 現行全件（新POPUPを含む）は別の非モック検査で検証する。
-      "chiikawa-pocket-2026-11-13-nagoya-parco",
-      "chiikawa-clinic-2026-11-27-nagoya-parco",
-      "chiikawa-bakery-popup-2026-12-11-nagoya-parco",
-      "popup-2026-11-24-jr-ikebukuro"
-    ], {
-      "collab-skytree-2026": "collab-tokyo-metro-escape",
-      "ramen-buta-nagoya": "chiikawa-yaki-nagoya",
-      "movie-cafe-nagoya": "nagano-market-popup-2026-09-04-nagoya-p"
-    });
     const scenarios = [
       {
         directions: [
@@ -2095,6 +2080,20 @@ test(
       }
     ];
 
+    await includeArchivedSpotsForLayout(page, [
+      "collab-skytree-2026",
+      "pocket-popup-ikebukuro",
+      "nagano-market-popup-2026-09-04-nagoya-p",
+      "movie-cafe-shinsaibashi",
+      "popup-2026-09-18-jr-ikebukuro",
+      "ramen-buta-nagoya",
+      "movie-cafe-nagoya"
+    ], scenarios.flatMap(({ ids }) => ids), {
+      "collab-skytree-2026": "collab-tokyo-metro-escape",
+      "ramen-buta-nagoya": "chiikawa-yaki-nagoya",
+      "movie-cafe-nagoya": "nagano-market-popup-2026-09-04-nagoya-p"
+    });
+
     for (
       const scenario of
       scenarios
@@ -2140,32 +2139,6 @@ test(
 test(
   "同一座標の6スポットを展開し、ピンと名称ラベルを分散する",
   async ({ page }) => {
-    await includeArchivedSpotsForLayout(page, [
-      "nagano-market-popup-2026-09-04-nagoya-p",
-      "ramen-buta-nagoya",
-      "movie-cafe-nagoya"
-    ], [
-      "chiikawa-pocket-2026-11-13-nagoya-parco",
-      "chiikawa-clinic-2026-11-27-nagoya-parco",
-      "chiikawa-bakery-popup-2026-12-11-nagoya-parco"
-    ], {
-      "ramen-buta-nagoya": "chiikawa-yaki-nagoya",
-      "movie-cafe-nagoya": "nagano-market-popup-2026-09-04-nagoya-p"
-    });
-    await page.goto(
-      "/?spot=chiikawaland-nagoya"
-    );
-
-    await waitForSpots(page);
-
-    await expect(
-      page.locator(
-        "#spot-detail-panel"
-      )
-    ).toBeVisible();
-
-    await page.waitForTimeout(700);
-
     const duplicateSpots = [
       {
         id:
@@ -2209,6 +2182,28 @@ test(
       duplicateSpots.map(
         spot => spot.id
       );
+
+    await includeArchivedSpotsForLayout(page, [
+      "nagano-market-popup-2026-09-04-nagoya-p",
+      "ramen-buta-nagoya",
+      "movie-cafe-nagoya"
+    ], duplicateIds, {
+      "ramen-buta-nagoya": "chiikawa-yaki-nagoya",
+      "movie-cafe-nagoya": "nagano-market-popup-2026-09-04-nagoya-p"
+    });
+    await page.goto(
+      "/?spot=chiikawaland-nagoya"
+    );
+
+    await waitForSpots(page);
+
+    await expect(
+      page.locator(
+        "#spot-detail-panel"
+      )
+    ).toBeVisible();
+
+    await page.waitForTimeout(700);
 
     const markerPositions = [];
 
@@ -2452,6 +2447,7 @@ for (const location of [
 
 const NAGOYA_LAND = "chiikawaland-nagoya";
 const NAGOYA_BAKERY = "chiikawa-bakery-popup-2026-12-11-nagoya-parco";
+const NAGOYA_POCKET_5 = "chiikawa-pocket-5-nagoya-parco";
 const NAGOYA_ARCHIVE = "pocket-popup-nagoya";
 const NAGOYA_POINT = '.spot-group-marker[data-spot-group="35.163600,136.907400"]';
 // Test after the Pocket pop-up ends and before the Bakery pop-up opens.
@@ -2472,6 +2468,7 @@ test("名古屋PARCOの履歴付き共有URLから実データ全件を正しい
   const archived = expected.find(spot => spot.id === NAGOYA_ARCHIVE);
   expect(bakery).toBeTruthy();
   expect(archived).toBeTruthy();
+  expect(expected.some(spot => spot.id === NAGOYA_POCKET_5)).toBe(true);
   expect(expected.length).toBeGreaterThan(6);
   await page.goto("/?spot=" + NAGOYA_LAND + "&past=1");
 
@@ -2501,7 +2498,7 @@ test("名古屋PARCOの履歴付き共有URLから実データ全件を正しい
     const exact = page.locator(`.spot-group-option[data-spot-id="${spot.id}"]`);
     await expect(exact).toContainText(spot.name);
     if (spot.id === NAGOYA_ARCHIVE) await expect(exact).toContainText("履歴");
-    if (spot.id === NAGOYA_BAKERY) await expect(exact).toContainText("開催前");
+    if ([NAGOYA_BAKERY, NAGOYA_POCKET_5].includes(spot.id)) await expect(exact).toContainText("開催前");
     await exact.click();
     await expect(detail.locator("#spot-detail-title")).toHaveText(spot.name);
     if (spot.address) await expect(detail.locator(".spot-address")).toContainText(spot.address);
