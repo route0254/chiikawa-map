@@ -1,0 +1,748 @@
+{
+  "checkedDateJst": "2026-12-08",
+  "sources": [
+    {
+      "url": "https://www.sej.co.jp/cmp/ck2612/mgc.html",
+      "checkedAt": "2026-12-08",
+      "summary": "全3種の店頭予約は予定数に達し受付終了。実際の終了日時は公表なし。"
+    },
+    {
+      "url": "https://tamanohikari.co.jp/info/2300.html",
+      "checkedAt": "2026-12-08",
+      "summary": "12月4日告知で、注文番号 #24000 までは12月末まで、#24001～#29000 は2027年1月中、#29001 以降・新規注文は2027年2月以降がお届け目安。指定不可。"
+    },
+    {
+      "url": "https://ikebukuro.parco.jp/pnews/detail/?id=13950",
+      "checkedAt": "2026-12-08",
+      "summary": "池袋PARCOは2027年2月3日（水）全館休館。施設公式の検索取得版で確認。"
+    },
+    {
+      "url": "https://cafe.parco.jp/event/reservation/chiikawaramenbuta_ikebukuro?area=029688",
+      "checkedAt": "2026-12-08",
+      "summary": "施設公式の検索取得版：12月1日～25日分、11:00～14:00予約優先。12月26日以降は確認できず。"
+    }
+  ],
+  "httpChecks": [
+    {
+      "url": "https://asoview.com/",
+      "checkedAt": "2026-12-08T09:59:13.917+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.asoview.com/",
+      "bytes": 15810,
+      "error": null,
+      "title": "【アソビュー！】休日の便利でお得な遊び予約サイト"
+    },
+    {
+      "url": "https://cafe.parco.jp/event/reservation/chiikawaramenbuta_ikebukuro?area=029688",
+      "checkedAt": "2026-12-08T09:59:18.337+00:00",
+      "httpStatus": null,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "The read operation timed out",
+      "title": null
+    },
+    {
+      "url": "https://cafe.parco.jp/event/reservation/chiikawarestaurant_okinawa?area=030528",
+      "checkedAt": "2026-12-08T09:59:18.336+00:00",
+      "httpStatus": null,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "The read operation timed out",
+      "title": null
+    },
+    {
+      "url": "https://chiikatsu-map.com/data/collaborations-current.json",
+      "checkedAt": "2026-12-08T09:59:09.761+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikatsu-map.com/data/collaborations-current.json",
+      "bytes": 94543,
+      "error": null,
+      "title": null
+    },
+    {
+      "url": "https://chiikatsu-map.com/data/official-events-archive.json",
+      "checkedAt": "2026-12-08T09:59:09.813+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikatsu-map.com/data/official-events-archive.json",
+      "bytes": 1309326,
+      "error": null,
+      "title": null
+    },
+    {
+      "url": "https://chiikatsu-map.com/data/official-spots.json",
+      "checkedAt": "2026-12-08T09:59:09.753+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikatsu-map.com/data/official-spots.json",
+      "bytes": 248348,
+      "error": null,
+      "title": null
+    },
+    {
+      "url": "https://chiikatsu-map.com/official-links.html",
+      "checkedAt": "2026-12-08T09:59:09.760+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikatsu-map.com/official-links.html",
+      "bytes": 5991,
+      "error": null,
+      "title": "公式サイト・SNS｜ちい活MAP"
+    },
+    {
+      "url": "https://chiikawa-info.jp/",
+      "checkedAt": "2026-12-08T09:59:09.253+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa-info.jp/",
+      "bytes": 42952,
+      "error": null,
+      "title": "ちいかわインフォ ｜ スパイラルキュート"
+    },
+    {
+      "url": "https://chiikawa-info.jp/ck_land.html",
+      "checkedAt": "2026-12-08T09:59:09.237+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa-info.jp/ck_land.html",
+      "bytes": 15506,
+      "error": null,
+      "title": "ちいかわらんど(常設店) ｜ スパイラルキュート"
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/chiikawa_pocket052612/index.html",
+      "checkedAt": "2026-12-08T09:59:09.221+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa-info.jp/p26/chiikawa_pocket052612/index.html",
+      "bytes": 8310,
+      "error": null,
+      "title": "ちいかわぽけっと POP UP STORE 第5弾(2026/12/19(土)～2027/2/14(日))"
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/chiikawaclinic/",
+      "checkedAt": "2026-12-08T09:59:09.221+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa-info.jp/p26/chiikawaclinic/",
+      "bytes": 14275,
+      "error": null,
+      "title": "ちいかわクリニック 第1弾(2026/11/27(金)～)＆第2弾(2026/12/11(金)～)"
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_amsr/index.html",
+      "checkedAt": "2026-12-08T09:59:09.182+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa-info.jp/p26/pus_amsr/index.html",
+      "bytes": 5049,
+      "error": null,
+      "title": "ちいかわPOP UP STORE イオンモール新利府(2026/12/18(金)～2027/1/5(火))"
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_christmas_market/",
+      "checkedAt": "2026-12-08T09:59:09.183+00:00",
+      "httpStatus": 404,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 404: Not Found",
+      "title": null
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_kthn/",
+      "checkedAt": "2026-12-08T09:59:09.179+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa-info.jp/p26/pus_kthn/",
+      "bytes": 7422,
+      "error": null,
+      "title": "ちいかわPOP UP STORE 近鉄百貨店奈良店(2026/12/18(金)～2027/1/4(月))"
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_mtes/index.html",
+      "checkedAt": "2026-12-08T09:59:09.181+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa-info.jp/p26/pus_mtes/index.html",
+      "bytes": 5454,
+      "error": null,
+      "title": "ちいかわPOP UP STORE 水戸エクセル本館(2026/12/4(金)～12/20(日))"
+    },
+    {
+      "url": "https://chiikawa-info.jp/p26/pus_sgom/",
+      "checkedAt": "2026-12-08T09:59:09.182+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa-info.jp/p26/pus_sgom/",
+      "bytes": 7396,
+      "error": null,
+      "title": "ちいかわPOP UP STORE そごう大宮店(2026/12/18(金)～2027/1/12(火))"
+    },
+    {
+      "url": "https://chiikawa-info.jp/pus",
+      "checkedAt": "2026-12-08T09:59:09.360+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa-info.jp/pus",
+      "bytes": 238555,
+      "error": null,
+      "title": "ちいかわPOP UP STORE ｜ スパイラルキュート"
+    },
+    {
+      "url": "https://chiikawa-info.jp/pus.html",
+      "checkedAt": "2026-12-08T09:59:09.357+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa-info.jp/pus.html",
+      "bytes": 238555,
+      "error": null,
+      "title": "ちいかわPOP UP STORE ｜ スパイラルキュート"
+    },
+    {
+      "url": "https://chiikawa.toho-movie.jp/specialitem.html",
+      "checkedAt": "2026-12-08T09:59:12.741+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawa.toho-movie.jp/specialitem.html",
+      "bytes": 32741,
+      "error": null,
+      "title": "『映画ちいかわ 人魚の島のひみつ』入場者特典"
+    },
+    {
+      "url": "https://chiikawabakery.jp/",
+      "checkedAt": "2026-12-08T09:59:12.337+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawabakery.jp/",
+      "bytes": 92892,
+      "error": null,
+      "title": "ちいかわベーカリー"
+    },
+    {
+      "url": "https://chiikawabakery.jp/information-popup_nagoya/",
+      "checkedAt": "2026-12-08T09:59:12.201+00:00",
+      "httpStatus": 403,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 403: Forbidden",
+      "title": null
+    },
+    {
+      "url": "https://chiikawabakery.jp/topics/",
+      "checkedAt": "2026-12-08T09:59:12.405+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawabakery.jp/topics/",
+      "bytes": 52020,
+      "error": null,
+      "title": "Topics | ちいかわベーカリー"
+    },
+    {
+      "url": "https://chiikawabakery.jp/topics/20261127/",
+      "checkedAt": "2026-12-08T09:59:12.365+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawabakery.jp/topics/20261127/",
+      "bytes": 54285,
+      "error": null,
+      "title": "「ちいかわベーカリー mini」オープン決定！！ 2026年12月18日（金）、大丸東京店地下１階に初出店！ | ちいかわベーカリー"
+    },
+    {
+      "url": "https://chiikawamarket.jp/",
+      "checkedAt": "2026-12-08T09:59:13.590+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawamarket.jp/",
+      "bytes": 931801,
+      "error": null,
+      "title": "ちいかわマーケット 公式グッズショップ"
+    },
+    {
+      "url": "https://chiikawapark-tokyo.jp/news/1a7tec-c3-0/",
+      "checkedAt": "2026-12-08T09:59:12.493+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawapark-tokyo.jp/news/1a7tec-c3-0/",
+      "bytes": 20146,
+      "error": null,
+      "title": "ゲームコーナーのクリア景品変更に関するお知らせ（11月） | ちいかわパーク"
+    },
+    {
+      "url": "https://chiikawapark-tokyo.jp/news/4ih42cnudl28/",
+      "checkedAt": "2026-12-08T09:59:12.489+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawapark-tokyo.jp/news/4ih42cnudl28/",
+      "bytes": 19577,
+      "error": null,
+      "title": "クリスマスシーズン限定のグリーティング開催中📸✨ | ちいかわパーク"
+    },
+    {
+      "url": "https://chiikawapark-tokyo.jp/ticket/",
+      "checkedAt": "2026-12-08T09:59:12.477+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawapark-tokyo.jp/ticket/",
+      "bytes": 37659,
+      "error": null,
+      "title": "チケット情報 | ちいかわパーク"
+    },
+    {
+      "url": "https://chiikawapark.com/",
+      "checkedAt": "2026-12-08T09:59:14.429+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://chiikawapark.com/",
+      "bytes": 185878,
+      "error": null,
+      "title": "ちいかわ@にゅーす│ちいかわニュースまとめサイト - ちいかわ@にゅーす│毎日更新のちいかわまとめ情報！あっと驚く最新ニュースをいち早くキャッチしよう♪"
+    },
+    {
+      "url": "https://hamamatsushitoro.aeonmall.jp/event/dcd77ac0-0c6d-4b3f-99b4-ac4732fe3645",
+      "checkedAt": "2026-12-08T09:59:12.599+00:00",
+      "httpStatus": 406,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 406: Not Acceptable",
+      "title": null
+    },
+    {
+      "url": "https://ikebukuro.parco.jp/pnews/detail/?id=13950",
+      "checkedAt": "2026-12-08T09:59:22.592+00:00",
+      "httpStatus": null,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "The read operation timed out",
+      "title": null
+    },
+    {
+      "url": "https://l-tike.com/event/mevent/?mid=773853",
+      "checkedAt": "2026-12-08T09:59:12.848+00:00",
+      "httpStatus": 503,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 503: Service Unavailable",
+      "title": null
+    },
+    {
+      "url": "https://nagano-info.jp/",
+      "checkedAt": "2026-12-08T09:59:13.954+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://nagano-info.jp/",
+      "bytes": 15758,
+      "error": null,
+      "title": "ナガノマーケットインフォ ｜ スパイラルキュート"
+    },
+    {
+      "url": "https://nagano-info.jp/popupshop/shizuoka_p/index.html",
+      "checkedAt": "2026-12-08T09:59:14.148+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://nagano-info.jp/popupshop/shizuoka_p/index.html",
+      "bytes": 34073,
+      "error": null,
+      "title": "ナガノマーケット POP UP SHOP 静岡PARCO(2026/12/4(金)～2027/1/11(月祝))"
+    },
+    {
+      "url": "https://nagano-info.jp/pus.html",
+      "checkedAt": "2026-12-08T09:59:14.067+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://nagano-info.jp/pus.html",
+      "bytes": 72066,
+      "error": null,
+      "title": "ナガノマーケット POP UP SHOP ｜ スパイラルキュート"
+    },
+    {
+      "url": "https://nagano-info.jp/tenpo_nm/umeda/",
+      "checkedAt": "2026-12-08T09:59:14.348+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://nagano-info.jp/tenpo_nm/umeda/",
+      "bytes": 61975,
+      "error": null,
+      "title": "ナガノマーケット UMEDA店(2026/11/24(火)～)"
+    },
+    {
+      "url": "https://nagano-market.jp/",
+      "checkedAt": "2026-12-08T09:59:15.572+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://nagano-market.jp/",
+      "bytes": 844775,
+      "error": null,
+      "title": "ナガノキャラクターズ公式通販サイト｜ナガノマーケット"
+    },
+    {
+      "url": "https://pbs.twimg.com/media/HYxGyQ-a0AAQuj-.jpg",
+      "checkedAt": "2026-12-08T09:59:16.021+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://pbs.twimg.com/media/HYxGyQ-a0AAQuj-.jpg",
+      "bytes": 137719,
+      "error": null,
+      "title": null
+    },
+    {
+      "url": "https://pbs.twimg.com/media/HYxJ3ETawAAMFH0.jpg",
+      "checkedAt": "2026-12-08T09:59:15.977+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://pbs.twimg.com/media/HYxJ3ETawAAMFH0.jpg",
+      "bytes": 140529,
+      "error": null,
+      "title": null
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html",
+      "checkedAt": "2026-12-08T09:59:15.913+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html",
+      "bytes": 294085,
+      "error": null,
+      "title": "「ちいかわ」初のスマホアプリ『ちいかわぽけっと』公式グッズ第5弾、2026年12月19日（土）に発売開始が決定！！ | 株式会社アプリボットのプレスリリース"
+    },
+    {
+      "url": "https://qlia.store/pages/chiikawa3",
+      "checkedAt": "2026-12-08T09:59:15.941+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://qlia.store/pages/chiikawa3",
+      "bytes": 300066,
+      "error": null,
+      "title": "ちいかわ ボンボンドロップシール（ちいかわらんど・ちいかわ寿司・Chiikawa Baby 3種1セット） 抽選販売 &ndash; Q-LiA Online Store"
+    },
+    {
+      "url": "https://shimoda.aeonmall.jp/event/06fffcb8-caee-4f29-b9ce-c1e59995f2a0",
+      "checkedAt": "2026-12-08T09:59:16.364+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://shimoda.aeonmall.jp/event/06fffcb8-caee-4f29-b9ce-c1e59995f2a0",
+      "bytes": 94158,
+      "error": null,
+      "title": "イベント｜ちいかわPOP UP STORE｜イオンモール下田"
+    },
+    {
+      "url": "https://shimoda.aeonmall.jp/event/49c2d09b-4fc7-4895-ba47-5dc79dcaf023",
+      "checkedAt": "2026-12-08T09:59:16.324+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://shimoda.aeonmall.jp/event/49c2d09b-4fc7-4895-ba47-5dc79dcaf023",
+      "bytes": 91019,
+      "error": null,
+      "title": "イベント｜ちいかわ＆ハチワレ＆うさぎ写真撮影会｜イオンモール下田"
+    },
+    {
+      "url": "https://shizuoka.parco.jp/pnews/detail/?id=39551",
+      "checkedAt": "2026-12-08T09:59:25.660+00:00",
+      "httpStatus": null,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "The read operation timed out",
+      "title": null
+    },
+    {
+      "url": "https://tamadairanomori.aeonmall.jp/event/541c7bde-2b03-48d7-b984-c4ff7e492154",
+      "checkedAt": "2026-12-08T09:59:16.224+00:00",
+      "httpStatus": 406,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 406: Not Acceptable",
+      "title": null
+    },
+    {
+      "url": "https://tamanohikari.co.jp/info/2300.html",
+      "checkedAt": "2026-12-08T09:59:17.757+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://tamanohikari.co.jp/info/2300.html",
+      "bytes": 28083,
+      "error": null,
+      "title": "【重要】「ちいかわ 日本酒とお出汁のだし割りセット」発送時期のご案内 | お知らせ | 玉乃光酒造株式会社"
+    },
+    {
+      "url": "https://www.chiikawa-restaurant.com/",
+      "checkedAt": "2026-12-08T09:59:16.164+00:00",
+      "httpStatus": 503,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 503: Service Unavailable",
+      "title": null
+    },
+    {
+      "url": "https://www.chiikawa-yaki.com/",
+      "checkedAt": "2026-12-08T09:59:17.861+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.chiikawa-yaki.com/",
+      "bytes": 58478,
+      "error": null,
+      "title": "ちいかわ焼き"
+    },
+    {
+      "url": "https://www.chiikawa-yaki.com/news/",
+      "checkedAt": "2026-12-08T09:59:17.475+00:00",
+      "httpStatus": 404,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 404: Not Found",
+      "title": null
+    },
+    {
+      "url": "https://www.chiikawamogumogu.jp/",
+      "checkedAt": "2026-12-08T09:59:18.041+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.chiikawamogumogu.jp/",
+      "bytes": 20203,
+      "error": null,
+      "title": null
+    },
+    {
+      "url": "https://www.chiikawamogumogu.jp/2026/10/28/post-2535/",
+      "checkedAt": "2026-12-08T09:59:18.325+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.chiikawamogumogu.jp/2026/10/28/post-2535/",
+      "bytes": 23694,
+      "error": null,
+      "title": "ちいかわベビーカステラ京都錦店の入店予約について | ちいかわもぐもぐ本舗"
+    },
+    {
+      "url": "https://www.chiikawamogumogu.jp/2026/11/04/post-2710/",
+      "checkedAt": "2026-12-08T09:59:18.401+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.chiikawamogumogu.jp/2026/11/04/post-2710/",
+      "bytes": 22590,
+      "error": null,
+      "title": "ちいかわベビーカステラ 京都錦店OPEN記念 ノベルティプレゼント！ | ちいかわもぐもぐ本舗"
+    },
+    {
+      "url": "https://www.chiikawamogumogu.jp/2026/11/16/post-2798/",
+      "checkedAt": "2026-12-08T09:59:18.003+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.chiikawamogumogu.jp/2026/11/16/post-2798/",
+      "bytes": 6324,
+      "error": null,
+      "title": null
+    },
+    {
+      "url": "https://www.chiikawamogumogu.jp/2026/12/04/post-2857/",
+      "checkedAt": "2026-12-08T09:59:18.345+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.chiikawamogumogu.jp/2026/12/04/post-2857/",
+      "bytes": 22931,
+      "error": null,
+      "title": "京都伏見店 12月25日(金)～2027年1月11日(月)入店予約実施のお知らせ | ちいかわもぐもぐ本舗"
+    },
+    {
+      "url": "https://www.chiikawamogumogu.jp/2026/12/04/post-2863/",
+      "checkedAt": "2026-12-08T09:59:18.316+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.chiikawamogumogu.jp/2026/12/04/post-2863/",
+      "bytes": 22962,
+      "error": null,
+      "title": "川越店 12月25日(金)～2027年1月11日(月)入店予約実施のお知らせ | ちいかわもぐもぐ本舗"
+    },
+    {
+      "url": "https://www.chiikawamogumogu.jp/2026/12/04/post-2868/",
+      "checkedAt": "2026-12-08T09:59:18.330+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.chiikawamogumogu.jp/2026/12/04/post-2868/",
+      "bytes": 22885,
+      "error": null,
+      "title": "小樽店 12月25日(金)～2027年1月11日(月)入店予約実施のお知らせ | ちいかわもぐもぐ本舗"
+    },
+    {
+      "url": "https://www.chiikawamogumogu.jp/stores/castella/",
+      "checkedAt": "2026-12-08T09:59:17.961+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.chiikawamogumogu.jp/stores/castella/",
+      "bytes": 10267,
+      "error": null,
+      "title": null
+    },
+    {
+      "url": "https://www.chiikawamogumogu.jp/stores/kamakura/",
+      "checkedAt": "2026-12-08T09:59:18.077+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.chiikawamogumogu.jp/stores/kamakura/",
+      "bytes": 10210,
+      "error": null,
+      "title": null
+    },
+    {
+      "url": "https://www.daimaru.co.jp/kyoto/topics/wss_261202_08.html",
+      "checkedAt": "2026-12-08T09:59:19.120+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.daimaru.co.jp/kyoto/topics/wss_261202_08.html",
+      "bytes": 49466,
+      "error": null,
+      "title": "ウイークリーセレクトスイーツ〈東京ばな奈〉 【大丸京都店】"
+    },
+    {
+      "url": "https://www.daimaru.co.jp/tokyo/hours.html",
+      "checkedAt": "2026-12-08T09:59:19.111+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.daimaru.co.jp/tokyo/hours.html",
+      "bytes": 23065,
+      "error": null,
+      "title": "営業時間 【大丸東京店】"
+    },
+    {
+      "url": "https://www.jrkumamotocity.com/newsevent/detail/?cd=000688",
+      "checkedAt": "2026-12-08T09:59:21.256+00:00",
+      "httpStatus": 403,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 403: Forbidden",
+      "title": null
+    },
+    {
+      "url": "https://www.lucua.jp/south-entry/",
+      "checkedAt": "2026-12-08T09:59:21.301+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lucua.jp/south-entry/",
+      "bytes": 86140,
+      "error": null,
+      "title": "「LUCUA キャラクターズワールド」ご入場に関するご案内 | LUCUA osaka"
+    },
+    {
+      "url": "https://www.mito-excel.com/event/item_eventnews.jsp?id=1438",
+      "checkedAt": "2026-12-08T09:59:21.194+00:00",
+      "httpStatus": 503,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 503: Service Unavailable",
+      "title": null
+    },
+    {
+      "url": "https://www.popcondplay.com/ip/news/view/1017",
+      "checkedAt": "2026-12-08T09:59:22.271+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.popcondplay.com/ip/news/view/1017",
+      "bytes": 63673,
+      "error": null,
+      "title": "팝콘D플레이"
+    },
+    {
+      "url": "https://www.popcondplay.com/ip/news/view/952",
+      "checkedAt": "2026-12-08T09:59:22.227+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.popcondplay.com/ip/news/view/952",
+      "bytes": 66068,
+      "error": null,
+      "title": "팝콘D플레이"
+    },
+    {
+      "url": "https://www.popcondplay.com/ip/news/view/991",
+      "checkedAt": "2026-12-08T09:59:22.360+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.popcondplay.com/ip/news/view/991",
+      "bytes": 64658,
+      "error": null,
+      "title": "팝콘D플레이"
+    },
+    {
+      "url": "https://www.popcondplay.com/reserve/view/121",
+      "checkedAt": "2026-12-08T09:59:22.535+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.popcondplay.com/reserve/view/121",
+      "bytes": 149285,
+      "error": null,
+      "title": "팝콘D플레이"
+    },
+    {
+      "url": "https://www.sej.co.jp/cmp/ck2612/",
+      "checkedAt": "2026-12-08T09:59:21.620+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.sej.co.jp/cmp/ck2612/",
+      "bytes": 134123,
+      "error": null,
+      "title": "冬もちいかわとワクワクしよっ！キャンペーン！｜セブン‐イレブン"
+    },
+    {
+      "url": "https://www.sej.co.jp/cmp/ck2612/collabo.html",
+      "checkedAt": "2026-12-08T09:59:21.754+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.sej.co.jp/cmp/ck2612/collabo.html",
+      "bytes": 231669,
+      "error": null,
+      "title": "「冬もちいかわとワクワクしよっ！」キャンペーン！ちいかわコラボ商品のご紹介｜セブン‐イレブン"
+    },
+    {
+      "url": "https://www.sej.co.jp/cmp/ck2612/drink/",
+      "checkedAt": "2026-12-08T09:59:21.709+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.sej.co.jp/cmp/ck2612/drink/",
+      "bytes": 110226,
+      "error": null,
+      "title": "対象の飲料を一度に2本買うと、ちいかわ オリジナルチャーム1個プレゼント！｜セブン‐イレブン"
+    },
+    {
+      "url": "https://www.sej.co.jp/cmp/ck2612/energy/",
+      "checkedAt": "2026-12-08T09:59:21.675+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.sej.co.jp/cmp/ck2612/energy/",
+      "bytes": 120292,
+      "error": null,
+      "title": "対象の栄養ドリンク・パウチゼリーを一度に3個買うと、ちいかわ オリジナルA5ノート1冊プレゼント！｜セブン‐イレブン"
+    },
+    {
+      "url": "https://www.sej.co.jp/cmp/ck2612/ice/",
+      "checkedAt": "2026-12-08T09:59:21.445+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.sej.co.jp/cmp/ck2612/ice/",
+      "bytes": 109587,
+      "error": null,
+      "title": "対象のアイスを一度に2個買うと、ちいかわ オリジナルA4クリアファイル1枚プレゼント！｜セブン‐イレブン"
+    },
+    {
+      "url": "https://www.sej.co.jp/cmp/ck2612/mgc.html",
+      "checkedAt": "2026-12-08T09:59:21.684+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.sej.co.jp/cmp/ck2612/mgc.html",
+      "bytes": 110934,
+      "error": null,
+      "title": "ちいかわ ふたつきマグカップ ちいかわ・ハチワレ・うさぎの選べる3種｜セブン‐イレブン"
+    },
+    {
+      "url": "https://www.sej.co.jp/cmp/ck2612/receipt/",
+      "checkedAt": "2026-12-08T09:59:21.681+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.sej.co.jp/cmp/ck2612/receipt/",
+      "bytes": 144285,
+      "error": null,
+      "title": "ちいかわ LINEミニアプリ シリアル応募キャンペーン！｜セブン‐イレブン"
+    },
+    {
+      "url": "https://www.sej.co.jp/company/news_release/news/2026/20261124.html",
+      "checkedAt": "2026-12-08T09:59:21.677+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.sej.co.jp/company/news_release/news/2026/20261124.html",
+      "bytes": 124451,
+      "error": null,
+      "title": "『ちいかわ』コラボフェア開催！ 作中の食べ物や世界観から着想したコラボ商品全12アイテムを発売 ～12月3日（木）より全国のセブン-イレブンで順次販売開始～｜セブン‐イレブン"
+    },
+    {
+      "url": "https://www.teapawt.org/chiikawa_land",
+      "checkedAt": "2026-12-08T09:59:22.147+00:00",
+      "httpStatus": 403,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 403: Forbidden",
+      "title": null
+    },
+    {
+      "url": "https://www.tepawt.org/chiikawa_popup",
+      "checkedAt": "2026-12-08T09:59:24.724+00:00",
+      "httpStatus": 503,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 503: Service Unavailable",
+      "title": null
+    },
+    {
+      "url": "https://x.com/chiikawa_land",
+      "checkedAt": "2026-12-08T09:59:24.524+00:00",
+      "httpStatus": 403,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 403: Forbidden",
+      "title": null
+    },
+    {
+      "url": "https://x.com/chiikawa_land/status/2129510460001235348",
+      "checkedAt": "2026-12-08T09:59:24.521+00:00",
+      "httpStatus": 403,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 403: Forbidden",
+      "title": null
+    },
+    {
+      "url": "https://x.com/chiikawapark_s/status/2126194687166046443",
+      "checkedAt": "2026-12-08T09:59:24.529+00:00",
+      "httpStatus": 403,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 403: Forbidden",
+      "title": null
+    },
+    {
+      "url": "https://x.com/nagano_mkt_shop",
+      "checkedAt": "2026-12-08T09:59:24.549+00:00",
+      "httpStatus": 403,
+      "finalUrl": null,
+      "bytes": 0,
+      "error": "HTTP Error 403: Forbidden",
+      "title": null
+    }
+  ],
+  "summary": "HTTP取得は経路の疎通結果であり本文確認・網羅を意味しない。PARCOは元URLの直接取得に失敗したため施設公式の検索取得版から確認。既存の梅田WEB整理券、茨木のかくれんぼ、クーリア抽選は掲載確認済み。夕分の基準公開JSONはmainと一致。"
+}
