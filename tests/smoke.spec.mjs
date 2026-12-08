@@ -2407,7 +2407,7 @@ for (const location of [
   { name: "池袋", anchorId: "chiikawaland-ikebukuro" }
 ]) {
   test(
-    `${location.name}の現在掲載全件で名称ラベルが重ならず全件を開ける`,
+    `${location.name}の現在掲載全件を同地点ピンから正しい詳細に開ける`,
     async ({ page }) => {
       const officialSpots = JSON.parse(await readFile(
         resolve(projectDirectory, "data", "official-spots.json"), "utf8"
@@ -2423,6 +2423,26 @@ for (const location of [
       await page.goto("/?spot=" + anchor.id);
       await waitForSpots(page);
       await page.waitForTimeout(700);
+
+      if (currentGroup.length > 6) {
+        const key = anchor.lat.toFixed(6) + "," + anchor.lng.toFixed(6);
+        const marker = page.locator(`.spot-group-marker[data-spot-group="${key}"]`);
+        const options = page.locator(".spot-group-option");
+        await expect(marker).toHaveText(String(currentGroup.length));
+        await page.locator("#detail-close").click();
+        await marker.click();
+        await expect(options).toHaveCount(currentGroup.length);
+        expect(await options.evaluateAll(buttons => buttons.map(button => button.dataset.spotId).sort()))
+          .toEqual(currentGroup.map(spot => spot.id).sort());
+        await page.keyboard.press("Escape");
+        for (const spot of currentGroup) {
+          await marker.click();
+          await page.locator(`.spot-group-option[data-spot-id="${spot.id}"]`).click();
+          await expect(page.locator("#spot-detail-title")).toHaveText(spot.name);
+          await page.locator("#detail-close").click();
+        }
+        return;
+      }
 
       const audit = await getDuplicateLayoutAudit(
         page, currentGroup.map(spot => spot.id)
@@ -2523,13 +2543,25 @@ test.describe("スマホの同地点ピン", () => {
     await page.goto("/?spot=" + NAGOYA_LAND);
     const detail = page.locator("#spot-detail-panel");
     await expect(detail).toBeVisible();
-    await expect(page.locator(NAGOYA_POINT)).toHaveCount(0);
-    await page.locator("#detail-close").tap();
+    const publishedArchive = JSON.parse(await readFile(
+      resolve(projectDirectory, "data", "official-events-archive.json"), "utf8"
+    ));
+    const archivedIds = new Set(publishedArchive.map(spot => spot.id));
+    const current = expected.filter(spot => !archivedIds.has(spot.id));
     const anchorPin = page.locator('.spot-marker[data-spot-id="' + NAGOYA_LAND + '"]');
-    await expect(anchorPin).toBeVisible();
+    await page.locator("#detail-close").tap();
     const toggle = page.locator("#filter-toggle");
     const ended = page.locator("#filter-ended");
     const marker = page.locator(NAGOYA_POINT);
+
+    async function expectCurrentOnly() {
+      if (current.length > 6) {
+        await expect(marker).toHaveText(String(current.length));
+      } else {
+        await expect(marker).toHaveCount(0);
+        await expect(anchorPin).toBeVisible();
+      }
+    }
 
     async function setPast(value) {
       await toggle.tap();
@@ -2539,6 +2571,7 @@ test.describe("スマホの同地点ピン", () => {
       await page.locator("#filter-close").tap();
       if (value) await expect(marker).toHaveText(String(expected.length));
     }
+    await expectCurrentOnly();
     await setPast(true);
     for (const id of [NAGOYA_BAKERY, NAGOYA_ARCHIVE]) {
       await marker.tap();
@@ -2550,8 +2583,7 @@ test.describe("スマホの同地点ピン", () => {
       await page.locator("#detail-close").tap();
     }
     await setPast(false);
-    await expect(marker).toHaveCount(0);
-    await expect(anchorPin).toBeVisible();
+    await expectCurrentOnly();
     await setPast(true);
     await expect(marker).toBeVisible();
   });
