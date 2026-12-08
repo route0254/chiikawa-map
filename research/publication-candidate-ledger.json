@@ -32101,7 +32101,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-08",
-      "publishedAt": null,
+      "publishedAt": "2026-12-08T19:07:30+09:00",
       "evidence": [
         {
           "url": "https://www.sej.co.jp/cmp/ck2612/mgc.html",
@@ -32120,11 +32120,11 @@
       "listingIds": [
         "seven-eleven-chiikawa-winter-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
-      "decision": "既存掲載を公式の最新情報に更新。",
-      "nextCheck": "公開後に該当箇所を全件照合。",
-      "recheckDueAt": "2026-12-08"
+      "decision": "PR #201。公開ページと公開JSONを反映後に照合。",
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "tamanohikari-delivery-20261204-update",
@@ -32141,7 +32141,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-08",
-      "publishedAt": null,
+      "publishedAt": "2026-12-08T19:07:30+09:00",
       "evidence": [
         {
           "url": "https://tamanohikari.co.jp/info/2300.html",
@@ -32160,11 +32160,11 @@
       "listingIds": [
         "tamanohikari-chiikawa-dashiwari-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
-      "decision": "既存掲載を公式の最新情報に更新。",
-      "nextCheck": "公開後に該当箇所を全件照合。",
-      "recheckDueAt": "2026-12-08"
+      "decision": "PR #201。公開ページと公開JSONを反映後に照合。",
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "ikebukuro-parco-closure-20270203-update",
@@ -32181,7 +32181,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-08",
-      "publishedAt": null,
+      "publishedAt": "2026-12-08T19:07:41+09:00",
       "evidence": [
         {
           "url": "https://ikebukuro.parco.jp/pnews/detail/?id=13950",
@@ -32204,11 +32204,207 @@
         "chiikawa-restaurant-ikebukuro",
         "ramen-buta-ikebukuro"
       ],
+      "state": "published",
+      "priority": "normal",
+      "decision": "PR #201。公開ページと公開JSONを反映後に照合。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "tokyo-banana-popup-daimaru-kyoto-2026-12-archive-dec09",
+      "title": "大丸京都店 東京ばな奈の催事終了",
+      "kind": "listing_update",
+      "targetKey": "tokyo-banana-popup-daimaru-kyoto-2026-12-archive-dec09",
+      "sourceIds": [
+        "daimaru-kyoto-tokyo-banana-queue-20261204-source"
+      ],
+      "officialAnnouncedAt": "2026-11-27",
+      "discoveredAt": "2026-12-09",
+      "eventStartsAt": "2026-12-02",
+      "eventEndsAt": "2026-12-08",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "tokyo-banana-popup-daimaru-kyoto-2026-12"
+        ],
+        "note": "公開中・履歴・コラボと照合。"
+      },
+      "listingIds": [
+        "tokyo-banana-popup-daimaru-kyoto-2026-12"
+      ],
       "state": "ready",
       "priority": "normal",
-      "decision": "既存掲載を公式の最新情報に更新。",
-      "nextCheck": "公開後に該当箇所を全件照合。",
-      "recheckDueAt": "2026-12-08"
+      "evidence": [
+        {
+          "url": "https://www.daimaru.co.jp/kyoto/news/15411.html",
+          "observedAt": "2026-12-08T22:58:41+00:00",
+          "summary": "大丸京都店の会期は12月2日～8日。日付経過と延長発表なしを確認。",
+          "recordPath": "research/dec09-morning-source-observations.json"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000002214.000025606.html",
+          "observedAt": "2026-12-08T22:58:41+00:00",
+          "summary": "グレープストーンの主催者発表でも12月2日～8日。",
+          "recordPath": "research/dec09-morning-source-observations.json"
+        }
+      ],
+      "decision": "公式内容を確認して反映。",
+      "nextCheck": "配信後にページとJSONを照合。",
+      "recheckDueAt": "2026-12-09"
+    },
+    {
+      "id": "heart-chiikawa-valentine-2027",
+      "title": "ハート×ちいかわ バレンタインチョコギフト2027",
+      "kind": "new_listing",
+      "targetKey": "heart-chiikawa-valentine-2027",
+      "sourceIds": [
+        "heart-chiikawa-valentine-2027"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-08",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2027-01-11",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "heart-chiikawa-valentine-2027"
+        ],
+        "note": "本番の現行・履歴・コラボに重複なし。この更新で新規追加した掲載IDと照合。"
+      },
+      "listingIds": [
+        "heart-chiikawa-valentine-2027"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://heart-ltd.jp/category/product/character/%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F/",
+          "observedAt": "2026-12-08T22:58:41+00:00",
+          "summary": "メーカー一覧は1月中旬表示。商品5ページで1月11日発売予定を確認。",
+          "recordPath": "research/dec09-morning-source-observations.json"
+        },
+        {
+          "url": "https://heart-ltd.jp/product/112091/",
+          "observedAt": "2026-12-08T22:58:41+00:00",
+          "summary": "2027年1月11日発売予定。地域・店舗により異なる。",
+          "recordPath": "research/dec09-morning-source-observations.json"
+        },
+        {
+          "url": "https://heart-ltd.jp/product/112093/",
+          "observedAt": "2026-12-08T22:58:41+00:00",
+          "summary": "2027年1月11日発売予定。地域・店舗により異なる。",
+          "recordPath": "research/dec09-morning-source-observations.json"
+        },
+        {
+          "url": "https://heart-ltd.jp/product/112095/",
+          "observedAt": "2026-12-08T22:58:41+00:00",
+          "summary": "2027年1月11日発売予定。地域・店舗により異なる。",
+          "recordPath": "research/dec09-morning-source-observations.json"
+        },
+        {
+          "url": "https://heart-ltd.jp/product/popular/112098/",
+          "observedAt": "2026-12-08T22:58:41+00:00",
+          "summary": "2027年1月11日発売予定。地域・店舗により異なる。",
+          "recordPath": "research/dec09-morning-source-observations.json"
+        },
+        {
+          "url": "https://heart-ltd.jp/product/112100/",
+          "observedAt": "2026-12-08T22:58:41+00:00",
+          "summary": "2027年1月11日発売予定。地域・店舗により異なる。",
+          "recordPath": "research/dec09-morning-source-observations.json"
+        }
+      ],
+      "decision": "公式内容を確認して反映。",
+      "nextCheck": "配信後にページとJSONを照合。",
+      "recheckDueAt": "2026-12-09"
+    },
+    {
+      "id": "popup-2026-12-11-aeon-sano-shintoshin-ticket-details-20261208",
+      "title": "ちいかわPOP UP STORE イオンモール佐野新都市 整理券受付",
+      "kind": "listing_update",
+      "targetKey": "popup-2026-12-11-aeon-sano-shintoshin-ticket-details-20261208",
+      "sourceIds": [
+        "aeon-sano-popup-20261211"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-08",
+      "eventStartsAt": "2026-12-11",
+      "eventEndsAt": "2026-12-27",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-10T19:00:00+09:00",
+      "reflectDueAt": "2026-12-08",
+      "publishedAt": "2026-12-08T19:48:25+09:00",
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-11-aeon-sano-shintoshin"
+        ],
+        "note": "公開中・履歴・コラボと照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-11-aeon-sano-shintoshin"
+      ],
+      "state": "published",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://pbs.twimg.com/media/HY-c_mGboAA-BDt.jpg",
+          "observedAt": "2026-12-08T10:07:20.919+00:00",
+          "summary": "12月11～13日はLINEの「ちいかわ・ナガノキャラクターズチケット」で無料の入場整理券を取得してください。12:30入場までの枠は来店前日19:00（初回12月10日19:00）、13:00以降は各回1時間前から受付。距離制限なし、対象3日間で1人1回。整理券は入場開始時刻から1時間有効です。申込時に氏名を登録し、当日は顔写真付き本人確認書類とLINEの整理券を提示してください（スクリーンショット不可）。混雑状況によりフリー入場へ切り替わる場合があります。",
+          "recordPath": "research/dec08-sano-shimoda-ticket-evidence.json"
+        }
+      ],
+      "decision": "公式内容を確認して反映。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "popup-2026-12-11-aeon-shimoda-ticket-details-20261208",
+      "title": "ちいかわPOP UP STORE イオンモール下田 整理券受付",
+      "kind": "listing_update",
+      "targetKey": "popup-2026-12-11-aeon-shimoda-ticket-details-20261208",
+      "sourceIds": [
+        "aeon-shimoda-popup-20261211"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-08",
+      "eventStartsAt": "2026-12-11",
+      "eventEndsAt": "2026-12-27",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-10T19:00:00+09:00",
+      "reflectDueAt": "2026-12-08",
+      "publishedAt": "2026-12-08T19:48:25+09:00",
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-11-aeon-shimoda"
+        ],
+        "note": "公開中・履歴・コラボと照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-11-aeon-shimoda"
+      ],
+      "state": "published",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://pbs.twimg.com/media/HY-cgXnbYAACHVH.jpg",
+          "observedAt": "2026-12-08T10:07:20.919+00:00",
+          "summary": "12月11～13日はLINEの「ちいかわ・ナガノキャラクターズチケット」で無料の入場整理券を取得してください。12:30入場までの枠は来店前日19:00（初回12月10日19:00）、13:00以降は各回1時間前から受付。距離制限なし、対象3日間で1人1回。整理券は入場開始時刻から1時間有効です。申込時に氏名を登録し、当日は顔写真付き本人確認書類とLINEの整理券を提示してください（スクリーンショット不可）。混雑状況によりフリー入場へ切り替わる場合があります。",
+          "recordPath": "research/dec08-sano-shimoda-ticket-evidence.json"
+        }
+      ],
+      "decision": "公式内容を確認して反映。",
+      "nextCheck": null,
+      "recheckDueAt": null
     }
   ]
 }
