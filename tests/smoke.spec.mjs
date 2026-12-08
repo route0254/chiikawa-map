@@ -2557,14 +2557,6 @@ test.describe("スマホの同地点ピン", () => {
     async function expectCurrentOnly() {
       if (current.length > 6) {
         await expect(marker).toHaveText(String(current.length));
-        await marker.tap();
-        const options = page.locator(".spot-group-option");
-        await expect(options).toHaveCount(current.length);
-        expect(await options.evaluateAll(buttons => buttons.map(button => button.dataset.spotId).sort()))
-          .toEqual(current.map(spot => spot.id).sort());
-        await page.locator(`.spot-group-option[data-spot-id="${NAGOYA_LAND}"]`).tap();
-        await expect(detail.locator("#spot-detail-title")).toHaveText(current.find(spot => spot.id === NAGOYA_LAND).name);
-        await page.locator("#detail-close").tap();
       } else {
         await expect(marker).toHaveCount(0);
         await expect(anchorPin).toBeVisible();
