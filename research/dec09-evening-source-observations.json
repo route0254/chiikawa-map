@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-09",
+  "observations": [
+    {
+      "sourceId": "ichibankuji-chiikawa-amusement-2027",
+      "url": "https://1kuji.com/products/chiikawa5",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "公式HTMLで店頭発売日・価格・取扱チェーンを確認。ONLINEの日時は未確認。"
+    },
+    {
+      "sourceId": "chiikawa-clinic-online-kuji-2026-12",
+      "url": "https://online-kuji.chiikawamarket.jp/store/lottery/clinic-naizomc",
+      "observedOn": "2026-12-09",
+      "result": "partial",
+      "summary": "商品固有URLのHTMLは取得。JS必須で商品本文は取得できず、告知は公式アカウントの転載表示で確認。"
+    },
+    {
+      "sourceId": "movie-seventh-bonus-official-20261019",
+      "url": "https://chiikawa.toho-movie.jp/specialitem.html",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "公式ページで第11弾と第12弾の日付と対象を確認。"
+    },
+    {
+      "sourceId": "new-chitose-airport-sushi-20261209",
+      "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/event/7956.html",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "会期・営業時間・会場を空港公式で照合。"
+    },
+    {
+      "sourceId": "observed-chiikawa-info-jp-f14e0e6fed",
+      "url": "https://chiikawa-info.jp/ck_sushi.html",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "現行会場は新千歳のみ。新会場は確認できず。"
+    },
+    {
+      "url": "https://x.com/chiikawa_popup/status/2129747126163030297",
+      "observedOn": "2026-12-09",
+      "result": "access_limited",
+      "summary": "X直接取得不可。公式投稿の埋め込み（発信者・発信日・本文・正規URL）で購入特典の配布終了を確認。",
+      "mirror": "https://tickerate99.jp/chiikawa-sushi-seiriken/"
+    },
+    {
+      "url": "https://www.sotwe.com/chiikawa_popup",
+      "observedOn": "2026-12-09",
+      "result": "partial",
+      "summary": "溝口の会場と開催期間は確認済み。専用の詳細な受付時刻が同投稿に含まれるとは確認できず、佐野・下田の条件を転用しない。"
+    },
+    {
+      "url": "https://qlia.store/pages/chiikawa3",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "応募締切12/10 18:00は公開データに登録済みで相違なし。"
+    }
+  ]
+}
