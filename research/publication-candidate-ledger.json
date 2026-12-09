@@ -32225,7 +32225,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-09",
-      "publishedAt": null,
+      "publishedAt": "2026-12-08T23:08:19Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -32236,7 +32236,7 @@
       "listingIds": [
         "tokyo-banana-popup-daimaru-kyoto-2026-12"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -32253,8 +32253,8 @@
         }
       ],
       "decision": "公式内容を確認して反映。",
-      "nextCheck": "配信後にページとJSONを照合。",
-      "recheckDueAt": "2026-12-09"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "heart-chiikawa-valentine-2027",
@@ -32271,7 +32271,7 @@
       "releaseAt": "2027-01-11",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-09",
-      "publishedAt": null,
+      "publishedAt": "2026-12-08T23:08:19Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -32282,7 +32282,7 @@
       "listingIds": [
         "heart-chiikawa-valentine-2027"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -32323,8 +32323,8 @@
         }
       ],
       "decision": "公式内容を確認して反映。",
-      "nextCheck": "配信後にページとJSONを照合。",
-      "recheckDueAt": "2026-12-09"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "popup-2026-12-11-aeon-sano-shintoshin-ticket-details-20261208",
@@ -32405,6 +32405,397 @@
       "decision": "公式内容を確認して反映。",
       "nextCheck": null,
       "recheckDueAt": null
+    },
+    {
+      "id": "ichibankuji-chiikawa-amusement-2027",
+      "title": "一番くじ ちいかわ ～みんなで遊園地～",
+      "kind": "new_listing",
+      "targetKey": "ichibankuji-chiikawa-amusement-2027",
+      "sourceIds": [
+        "ichibankuji-chiikawa-amusement-2027"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-09",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2027-04-17",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "ichibankuji-chiikawa-amusement-2027"
+        ],
+        "note": "既存データと重複せず、今回の更新での掲載IDと照合。"
+      },
+      "listingIds": [
+        "ichibankuji-chiikawa-amusement-2027"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://1kuji.com/products/chiikawa5",
+          "observedAt": "2026-12-09",
+          "summary": "店頭4/17順次、795円。オンライン開始日は未確認。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        }
+      ],
+      "decision": "公式の確認済み情報だけ掲載。",
+      "nextCheck": "取扱店検索とONLINE日時を公式で確認。",
+      "recheckDueAt": "2027-04-03"
+    },
+    {
+      "id": "chiikawa-clinic-online-kuji-2026-12",
+      "title": "ちいかわクリニック ちいかわくじ",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-clinic-online-kuji-2026-12",
+      "sourceIds": [
+        "chiikawa-clinic-online-kuji-2026-12"
+      ],
+      "officialAnnouncedAt": "2026-12-07",
+      "discoveredAt": "2026-12-09",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-11T11:00:00+09:00",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-clinic-online-kuji-2026-12"
+        ],
+        "note": "既存データと重複せず、今回の更新での掲載IDと照合。"
+      },
+      "listingIds": [
+        "chiikawa-clinic-online-kuji-2026-12"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://online-kuji.chiikawamarket.jp/store/lottery/clinic-naizomc",
+          "observedAt": "2026-12-09",
+          "summary": "マスコットの商品ページ。本文取得は限定。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        },
+        {
+          "url": "https://x.com/chiikawa_market/status/2129886853612658710",
+          "observedAt": "2026-12-09",
+          "summary": "公式アカウントの公開転載でアクリルスタンドほか12/11 11:00発売を確認。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        }
+      ],
+      "decision": "公式の確認済み情報だけ掲載。",
+      "nextCheck": "発売時に商品ページの販売・引換期限を確認。",
+      "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "chiikawa-movie-admission-gifts-dec2026",
+      "title": "映画ちいかわ 入場者特典 第11弾・第12弾",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-movie-admission-gifts-dec2026",
+      "sourceIds": [
+        "movie-seventh-bonus-official-20261019"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-09",
+      "eventStartsAt": "2026-12-12",
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-movie-admission-gifts-dec2026"
+        ],
+        "note": "既存データと重複せず、今回の更新での掲載IDと照合。"
+      },
+      "listingIds": [
+        "chiikawa-movie-admission-gifts-dec2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://chiikawa.toho-movie.jp/specialitem.html",
+          "observedAt": "2026-12-09",
+          "summary": "第11弾12/12〜18・第12弾12/19から。入場時に1人1点、劇場別に数量限定。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        }
+      ],
+      "decision": "公式の確認済み情報だけ掲載。",
+      "nextCheck": "第12弾の終了案内を確認。",
+      "recheckDueAt": "2026-12-19"
+    },
+    {
+      "id": "chiikawa-sushi-2026-11-27-new-chitose-airport-novelty-dec09",
+      "title": "新千歳空港 ちいかわ寿司 購入特典終了",
+      "kind": "listing_update",
+      "targetKey": "chiikawa-sushi-2026-11-27-new-chitose-airport-novelty-dec09",
+      "sourceIds": [
+        "new-chitose-airport-sushi-20261209",
+        "official-chiikawa-sushi-2026-11-27-new-chitose-airport"
+      ],
+      "officialAnnouncedAt": "2026-12-07",
+      "discoveredAt": "2026-12-09",
+      "eventStartsAt": "2026-11-27",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-sushi-2026-11-27-new-chitose-airport"
+        ],
+        "note": "現行掲載IDと照合。"
+      },
+      "listingIds": [
+        "chiikawa-sushi-2026-11-27-new-chitose-airport"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup/status/2129747126163030297",
+          "observedAt": "2026-12-09",
+          "summary": "公式Xの12/7投稿（埋め込みで確認）で購入特典終了。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        },
+        {
+          "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/event/7956.html",
+          "observedAt": "2026-12-09",
+          "summary": "開催終了12/20、10:00～19:00、国内線2F。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        }
+      ],
+      "decision": "公式の確認済み情報だけ掲載。",
+      "nextCheck": "本番案内と購入特典情報を再確認。",
+      "recheckDueAt": "2026-12-10"
+    },
+    {
+      "id": "chiikawa-sushi-2026-12-23-maruhiro-kawagoe",
+      "title": "むちゃうま!!ちいかわ寿司 POP UP STORE まるひろ川越店",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-sushi-2026-12-23-maruhiro-kawagoe",
+      "sourceIds": [
+        "chiikawa-sushi-2026-12-23-maruhiro-kawagoe"
+      ],
+      "officialAnnouncedAt": "2026-12-09",
+      "discoveredAt": "2026-12-09",
+      "eventStartsAt": "2026-12-23",
+      "eventEndsAt": "2027-01-11",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-sushi-2026-12-23-maruhiro-kawagoe"
+        ],
+        "note": "現行・履歴照合で重複なし。今回追加のIDを確認。"
+      },
+      "listingIds": [
+        "chiikawa-sushi-2026-12-23-maruhiro-kawagoe"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://pbs.twimg.com/media/HZFhbWOagAExagD.jpg",
+          "observedAt": "2026-12-09",
+          "summary": "12月23～27日、12月31日、1月2～4日、1月9～11日は入場整理券を配布。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        }
+      ],
+      "decision": "会場・会期と確認済みの入場情報のみ掲載。",
+      "nextCheck": "整理券の取得方法・開始時刻と対象日を公式発表で再確認。",
+      "recheckDueAt": "2026-12-10"
+    },
+    {
+      "id": "chiikawa-sushi-2026-12-23-kyoto-takashimaya",
+      "title": "むちゃうま!!ちいかわ寿司 POP UP STORE 京都髙島屋S.C.",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-sushi-2026-12-23-kyoto-takashimaya",
+      "sourceIds": [
+        "chiikawa-sushi-2026-12-23-kyoto-takashimaya"
+      ],
+      "officialAnnouncedAt": "2026-12-09",
+      "discoveredAt": "2026-12-09",
+      "eventStartsAt": "2026-12-23",
+      "eventEndsAt": "2027-01-06",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-sushi-2026-12-23-kyoto-takashimaya"
+        ],
+        "note": "現行・履歴照合で重複なし。今回追加のIDを確認。"
+      },
+      "listingIds": [
+        "chiikawa-sushi-2026-12-23-kyoto-takashimaya"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://pbs.twimg.com/media/HZFhy2Lb0AABfgJ.jpg",
+          "observedAt": "2026-12-09",
+          "summary": "12月23～27日は入場整理券を配布。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        },
+        {
+          "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/info/13_1_20231124104849/",
+          "observedAt": "2026-12-09",
+          "summary": "京都髙島屋百貨店は12/31 18:00閉店、1/1・1/2休業。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        }
+      ],
+      "decision": "会場・会期と確認済みの入場情報のみ掲載。",
+      "nextCheck": "整理券の取得方法・開始時刻と対象日を公式発表で再確認。",
+      "recheckDueAt": "2026-12-10"
+    },
+    {
+      "id": "popup-2026-12-23-kyoto-takashimaya",
+      "title": "ちいかわ POP UP STORE 京都髙島屋S.C.",
+      "kind": "new_listing",
+      "targetKey": "popup-2026-12-23-kyoto-takashimaya",
+      "sourceIds": [
+        "popup-2026-12-23-kyoto-takashimaya"
+      ],
+      "officialAnnouncedAt": "2026-12-09",
+      "discoveredAt": "2026-12-09",
+      "eventStartsAt": "2026-12-23",
+      "eventEndsAt": "2027-01-06",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-23-kyoto-takashimaya"
+        ],
+        "note": "現行・履歴照合で重複なし。今回追加のIDを確認。"
+      },
+      "listingIds": [
+        "popup-2026-12-23-kyoto-takashimaya"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://pbs.twimg.com/media/HZFiG1XbYAAGioa.jpg",
+          "observedAt": "2026-12-09",
+          "summary": "12月23～27日は入場整理券を配布。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        },
+        {
+          "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/info/13_1_20231124104849/",
+          "observedAt": "2026-12-09",
+          "summary": "京都髙島屋百貨店は12/31 18:00閉店、1/1・1/2休業。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        }
+      ],
+      "decision": "会場・会期と確認済みの入場情報のみ掲載。",
+      "nextCheck": "整理券の取得方法・開始時刻と対象日を公式発表で再確認。",
+      "recheckDueAt": "2026-12-10"
+    },
+    {
+      "id": "nagano-market-popup-2026-12-23-kyoto-takashimaya",
+      "title": "ナガノマーケット POP UP SHOP 京都髙島屋S.C.",
+      "kind": "new_listing",
+      "targetKey": "nagano-market-popup-2026-12-23-kyoto-takashimaya",
+      "sourceIds": [
+        "nagano-market-popup-2026-12-23-kyoto-takashimaya"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-09",
+      "eventStartsAt": "2026-12-23",
+      "eventEndsAt": "2027-01-06",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-market-popup-2026-12-23-kyoto-takashimaya"
+        ],
+        "note": "現行・履歴照合で重複なし。今回追加のIDを確認。"
+      },
+      "listingIds": [
+        "nagano-market-popup-2026-12-23-kyoto-takashimaya"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/special/kyoto_event_calendar/",
+          "observedAt": "2026-12-09",
+          "summary": "同じ会場で12/23～1/6開催、最終日17:00。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        },
+        {
+          "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/info/13_1_20231124104849/",
+          "observedAt": "2026-12-09",
+          "summary": "京都髙島屋百貨店は12/31 18:00閉店、1/1・1/2休業。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        }
+      ],
+      "decision": "会場・会期と確認済みの入場情報のみ掲載。",
+      "nextCheck": "整理券の取得方法・開始時刻と対象日を公式発表で再確認。",
+      "recheckDueAt": "2026-12-10"
+    },
+    {
+      "id": "chiikawa-park-winter-greeting-dec2026",
+      "title": "ちいかわパーク 年末年始グリーティング",
+      "kind": "listing_update",
+      "targetKey": "chiikawa-park-winter-greeting-dec2026",
+      "sourceIds": [
+        "chiikawa-park-winter-greeting-dec2026"
+      ],
+      "officialAnnouncedAt": "2026-12-09",
+      "discoveredAt": "2026-12-09",
+      "eventStartsAt": "2026-12-26",
+      "eventEndsAt": "2027-01-13",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-09",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-park-tokyo"
+        ],
+        "note": "施設の既存データに追記。"
+      },
+      "listingIds": [
+        "chiikawa-park-tokyo"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://chiikawapark-tokyo.jp/news/3d0vlu8v1egb/",
+          "observedAt": "2026-12-09",
+          "summary": "12/26～1/13に8キャラクター中2体ずつ、出演時刻固定なし。12/26から別途購入特典。年末年始の完売日を公式で確認。",
+          "recordPath": "research/dec09-evening-source-observations.json"
+        }
+      ],
+      "decision": "クリスマス期間の案内と区切って掲載。",
+      "nextCheck": "本番詳細で確認。",
+      "recheckDueAt": "2026-12-10"
     }
   ]
 }
