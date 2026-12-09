@@ -16,6 +16,8 @@ on:
       - "research/official-special-series-catalog.json"
       - "scripts/build-spot-pages.mjs"
       - "spot/**"
+      - "atlas/**"
+      - "scripts/build-atlas.mjs"
       - ".spot-pages-manifest.json"
       - "sitemap.xml"
       - ".github/workflows/validate-data.yml"
@@ -32,6 +34,8 @@ on:
       - "research/official-special-series-catalog.json"
       - "scripts/build-spot-pages.mjs"
       - "spot/**"
+      - "atlas/**"
+      - "scripts/build-atlas.mjs"
       - ".spot-pages-manifest.json"
       - "sitemap.xml"
       - ".github/workflows/validate-data.yml"
@@ -73,7 +77,7 @@ jobs:
         run: node scripts/audit-special-series.mjs
 
       - name: Verify generated spot pages
-        run: node scripts/build-spot-pages.mjs --check
+        run: node scripts/build-spot-pages.mjs --check && node scripts/build-atlas.mjs --check
 
       - name: Report official spot status
         run: node scripts/report-status-candidates.mjs --github-summary --fail-on-archive-candidates

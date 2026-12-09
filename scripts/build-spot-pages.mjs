@@ -342,6 +342,7 @@ function createSitemap() {
     { loc: `${siteOrigin}/official-links.html`, priority: "0.5", lastmod: pageLastModified },
     { loc: `${siteOrigin}/privacy.html`, priority: "0.4", lastmod: pageLastModified },
     { loc: `${siteOrigin}/terms.html`, priority: "0.4", lastmod: pageLastModified },
+    ...["", "en/", "ko/", "zh-hant/", "zh-hans/"].map(code => ({ loc: `${siteOrigin}/atlas/${code}`, priority: "0.7", lastmod: "2026-12-09" })),
     ...spots
       .filter(spot => !spot.isArchive)
       .map(spot => ({
