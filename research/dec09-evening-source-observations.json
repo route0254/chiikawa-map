@@ -30,13 +30,6 @@
       "summary": "会期・営業時間・会場を空港公式で照合。"
     },
     {
-      "sourceId": "observed-chiikawa-info-jp-f14e0e6fed",
-      "url": "https://chiikawa-info.jp/ck_sushi.html",
-      "observedOn": "2026-12-09",
-      "result": "success",
-      "summary": "現行会場は新千歳のみ。新会場は確認できず。"
-    },
-    {
       "url": "https://x.com/chiikawa_popup/status/2129747126163030297",
       "observedOn": "2026-12-09",
       "result": "access_limited",
@@ -54,6 +47,48 @@
       "observedOn": "2026-12-09",
       "result": "success",
       "summary": "応募締切12/10 18:00は公開データに登録済みで相違なし。"
+    },
+    {
+      "url": "https://chiikawa-info.jp/ck_sushi.html",
+      "observedOn": "2026-12-09",
+      "result": "partial",
+      "summary": "一覧では新千歳のみだったが、Xで川越・京都の新会場を告知済み。一覧の反映は遅れている。"
+    },
+    {
+      "url": "https://www.sotwe.com/chiikawa_popup",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "主催者の公開投稿の転載表示から、川越・京都の会期と公式告知画像を確認。"
+    },
+    {
+      "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/special/kyoto_event_calendar/",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "会場の開催カレンダー画像に12/23～1/6の京都3企画と最終日17:00の記載。"
+    },
+    {
+      "url": "https://pbs.twimg.com/media/HZFhbWOagAExagD.jpg",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "10:00～19:00（12月31日は18:00閉場、最終日1月11日は17:00閉場） 12月23～27日、12月31日、1月2～4日、1月9～11日は入場整理券を配布。"
+    },
+    {
+      "url": "https://pbs.twimg.com/media/HZFhy2Lb0AABfgJ.jpg",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "10:30～20:00（12月31日は18:00閉場、最終日1月6日は17:00閉場） 12月23～27日は入場整理券を配布。"
+    },
+    {
+      "url": "https://pbs.twimg.com/media/HZFiG1XbYAAGioa.jpg",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "10:30～20:00（12月31日は18:00閉場、最終日1月6日は17:00閉場） 12月23～27日は入場整理券を配布。"
+    },
+    {
+      "url": "https://chiikawapark-tokyo.jp/news/3d0vlu8v1egb/",
+      "observedOn": "2026-12-09",
+      "result": "success",
+      "summary": "12/26～1/13に8キャラクター中2体ずつ、出演時刻固定なし。12/26から別途購入特典。年末年始の完売日を公式で確認。"
     }
   ]
 }
