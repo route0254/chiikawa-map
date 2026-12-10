@@ -163,7 +163,7 @@ test("sold-out mugs and the separate X campaign have the right states", async ({
 
 test("the AnyMy lottery links to official store search and separates its chance prize from LINE", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 820 });
-  await page.clock.setFixedTime(new Date("2026-12-05T12:00:00+09:00"));
+  await page.clock.setFixedTime(new Date("2026-12-11T23:59:59+09:00"));
   await page.goto(special + "#d2026-12-12");
   const card = page.locator('[data-product-id="20261212-01"]');
   await expect(card.locator(".state")).toHaveText("開始前");
@@ -176,4 +176,8 @@ test("the AnyMy lottery links to official store search and separates its chance 
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
   await page.getByLabel("LINE対象商品だけ").check();
   await expect(card).toBeHidden();
+  await page.getByLabel("LINE対象商品だけ").uncheck();
+  await page.clock.setFixedTime(new Date("2026-12-12T00:00:00+09:00"));
+  await page.reload();
+  await expect(card.locator(".state")).toHaveText("店舗ごとに順次発売");
 });

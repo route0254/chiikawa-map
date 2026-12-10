@@ -30,10 +30,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T22:58:12+00:00",
-      "lastSuccessfulAt": "2026-12-08T22:58:12+00:00",
+      "lastAttemptAt": "2026-12-10T10:03:25+00:00",
+      "lastSuccessfulAt": "2026-12-10T10:03:25+00:00",
       "lastResult": "success",
-      "resultSummary": "HTTP本文取得。確認範囲は巡回記録参照。",
+      "resultSummary": "12月の会場一覧と京都駅西口の当日最終日を確認。",
       "lastFailure": null,
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 別Web/検索の補助観測は原サイトのlive取得成功日時へ転記しない。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。 今回の経路別観測は research/evening-20261102/source-observations.json。既存enabledと過去成功・失敗を保持。"
     },
@@ -18136,17 +18136,11 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T09:59:12.848+00:00",
-      "lastSuccessfulAt": "2026-12-05T10:05:30.167+00:00",
-      "lastResult": "fetch_failed",
-      "resultSummary": "直接取得に失敗。観測記録参照。",
-      "lastFailure": {
-        "at": "2026-12-08T09:59:12.848+00:00",
-        "kind": "fetch_failed",
-        "httpStatus": 503,
-        "detail": "HTTP Error 503: Service Unavailable",
-        "evidenceUrl": "https://l-tike.com/event/mevent/?mid=773853"
-      },
+      "lastAttemptAt": "2026-12-10T10:03:25+00:00",
+      "lastSuccessfulAt": "2026-12-10T10:03:25+00:00",
+      "lastResult": "success",
+      "resultSummary": "12/12以降の販売を確認。掲載済みの案内から変更なし。",
+      "lastFailure": null,
       "note": "research/dec05-evening-source-observations.json"
     },
     {
@@ -18682,10 +18676,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-10T08:06:00+09:00",
-      "lastSuccessfulAt": "2026-12-10T08:06:00+09:00",
+      "lastAttemptAt": "2026-12-10T10:03:25+00:00",
+      "lastSuccessfulAt": "2026-12-10T10:03:25+00:00",
       "lastResult": "success",
-      "resultSummary": "専用の公式ページを確認。12月の整理券取得方法・時刻は続報待ち。",
+      "resultSummary": "公式ポスター下段で年末年始の営業時間を確認。整理券の取り方・受付時刻は未確認。",
       "lastFailure": null,
       "note": "受付方法・時刻は別途主催者告知で確認。"
     },
@@ -18699,10 +18693,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-10T08:06:00+09:00",
-      "lastSuccessfulAt": "2026-12-10T08:06:00+09:00",
+      "lastAttemptAt": "2026-12-10T10:03:25+00:00",
+      "lastSuccessfulAt": "2026-12-10T10:03:25+00:00",
       "lastResult": "success",
-      "resultSummary": "専用の公式ページを確認。12月の整理券取得方法・時刻は続報待ち。",
+      "resultSummary": "専用ページを確認。整理券の取り方・受付時刻は未確認。",
       "lastFailure": null,
       "note": "受付方法・時刻は別途主催者告知で確認。"
     },
@@ -18739,6 +18733,40 @@
       "resultSummary": "ナガノ側の公式ページで営業時間と12/23～27の整理券配布を確認。取り方と時刻は続報待ち。",
       "lastFailure": null,
       "note": "受付方法・時刻は別途主催者告知で確認。"
+    },
+    {
+      "id": "ikebukuro-restaurant-lawson-dec2026",
+      "name": "池袋PARCO ちいかわレストラン ローチケ",
+      "url": "https://l-tike.com/event/mevent/?mid=704741",
+      "kind": "venue",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "公式の販売案内。",
+      "lastAttemptAt": "2026-12-10T10:03:25+00:00",
+      "lastSuccessfulAt": "2026-12-10T10:03:25+00:00",
+      "lastResult": "success",
+      "resultSummary": "12月26〜31日・1月2〜11日分の整理券を12月13日12:00から先着販売。",
+      "lastFailure": null
+    },
+    {
+      "id": "seven-anymy-winter-release-dec2026",
+      "name": "セブン-イレブン エニマイくじ発売案内",
+      "url": "https://www.sej.co.jp/products/toy.html",
+      "kind": "venue",
+      "scope": [
+        "collaboration"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "公式の販売案内。",
+      "lastAttemptAt": "2026-12-10T10:03:25+00:00",
+      "lastSuccessfulAt": "2026-12-10T10:03:25+00:00",
+      "lastResult": "success",
+      "resultSummary": "12/12発売予定。店ごとに発売日時が異なる。",
+      "lastFailure": null
     }
   ]
 }
