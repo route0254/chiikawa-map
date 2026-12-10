@@ -33242,6 +33242,76 @@
       "decision": "12/10追記。店内の見本を見て注文用紙を提出し、レジで受け取る。顔は選べず、個体差を理由に返品・交換不可。",
       "nextCheck": "公開サイトへの反映を確認。",
       "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "chiikawaland-dec18-release-line-admission-round",
+      "title": "ちいかわらんど 12/18新商品 16店のLINE整理券",
+      "kind": "reservation_update",
+      "targetKey": "chiikawaland-2026-12-18-admission",
+      "sourceIds": [
+        "chiikawaland-dec18-release-line-admission"
+      ],
+      "officialAnnouncedAt": "2026-12-10",
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-21",
+      "releaseAt": "2026-12-18",
+      "reservationOpensAt": "2026-12-11T10:00:00+09:00",
+      "reflectDueAt": "2026-12-11T10:00:00+09:00",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-osaka-umeda",
+          "chiikawaland-harajuku",
+          "chiikawaland-fukuoka",
+          "chiikawaland-kyoto",
+          "chiikawaland-tokyo-station",
+          "chiikawaland-solamachi",
+          "chiikawaland-nagoya",
+          "chiikawaland-sendai",
+          "chiikawaland-sapporo",
+          "chiikawaland-yokohama",
+          "chiikawaland-hiroshima",
+          "chiikawaland-shinsaibashi",
+          "chiikawaland-shinjuku",
+          "chiikawaland-kanazawa",
+          "chiikawaland-ikebukuro",
+          "chiikawaland-koshigaya"
+        ],
+        "note": "ちいかわらんど常設16店に期間限定の入店情報を追記。"
+      },
+      "listingIds": [
+        "chiikawaland-osaka-umeda",
+        "chiikawaland-harajuku",
+        "chiikawaland-fukuoka",
+        "chiikawaland-kyoto",
+        "chiikawaland-tokyo-station",
+        "chiikawaland-solamachi",
+        "chiikawaland-nagoya",
+        "chiikawaland-sendai",
+        "chiikawaland-sapporo",
+        "chiikawaland-yokohama",
+        "chiikawaland-hiroshima",
+        "chiikawaland-shinsaibashi",
+        "chiikawaland-shinjuku",
+        "chiikawaland-kanazawa",
+        "chiikawaland-ikebukuro",
+        "chiikawaland-koshigaya"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://pbs.twimg.com/media/HZKxTaVbkAAoc_Y?format=jpg&name=medium",
+          "observedAt": "2026-12-11",
+          "summary": "公式画像を目視照合。12/18新商品の対象16店。抽選12/11 10:00～12/13 23:59、結果12/14中。二次先着は空きがある場合のみ各店12/14～16の20:00。",
+          "recordPath": "research/dec11-chiikawaland-dec18-observations.json"
+        }
+      ],
+      "decision": "12/11開始のクリニック第2弾案内を残し、別日程として追記。",
+      "nextCheck": "公開サイトへの反映を確認。",
+      "recheckDueAt": "2026-12-11"
     }
   ]
 }
