@@ -33092,7 +33092,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-23",
-      "publishedAt": null,
+      "publishedAt": "2026-12-10T19:19:39+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -33103,7 +33103,7 @@
       "listingIds": [
         "chiikawa-sushi-2026-12-23-maruhiro-kawagoe"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -33114,8 +33114,8 @@
         }
       ],
       "decision": "12/30・31は9～18時、1/1休業、1/2・3は10～18時、1/11は17時閉場。",
-      "nextCheck": "公開サイトへの反映を確認。",
-      "recheckDueAt": "2026-12-10"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "ikebukuro-restaurant-reservations-dec26-jan11",
@@ -33132,7 +33132,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-13T12:00:00+09:00",
       "reflectDueAt": "2026-12-10",
-      "publishedAt": null,
+      "publishedAt": "2026-12-10T19:19:39+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -33143,7 +33143,7 @@
       "listingIds": [
         "chiikawa-restaurant-ikebukuro"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -33154,8 +33154,94 @@
         }
       ],
       "decision": "12/26〜31・1/2〜11分の2券種。12/13正午に先着販売開始。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "bakery-mini-daimaru-holiday-hours",
+      "title": "ちいかわベーカリー公式 年末年始営業時間",
+      "kind": "listing_update",
+      "targetKey": "chiikawa-bakery-mini-daimaru-tokyo",
+      "sourceIds": [
+        "bakery-mini-daimaru-holiday-hours"
+      ],
+      "officialAnnouncedAt": "2026-11-25",
+      "discoveredAt": "2026-12-10",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-18",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-bakery-mini-daimaru-tokyo"
+        ],
+        "note": "同一企画の既存掲載を更新。"
+      },
+      "listingIds": [
+        "chiikawa-bakery-mini-daimaru-tokyo"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://chiikawabakery.jp/20261125_news/",
+          "observedAt": "2026-12-11",
+          "summary": "大丸東京店は12/23〜25 10:00〜20:30、12/31 10:00〜18:00、1/3 09:30〜20:00。1/1・2休業。",
+          "recordPath": "research/dec11-morning-source-observations.json"
+        }
+      ],
+      "decision": "大丸東京店は12/23〜25 10:00〜20:30、12/31 10:00〜18:00、1/3 09:30〜20:00。1/1・2休業。",
       "nextCheck": "公開サイトへの反映を確認。",
-      "recheckDueAt": "2026-12-10"
+      "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "9090-yz-domestic-order-dec10",
+      "title": "9090公式 国内POP UPの注文案内",
+      "kind": "listing_update",
+      "targetKey": "9090-chiikawa-2027-2",
+      "sourceIds": [
+        "9090-chiikawa-2-official"
+      ],
+      "officialAnnouncedAt": "2026-12-10",
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": "2027-01-08",
+      "eventEndsAt": "2027-02-28",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "9090-chiikawa-2-shibuya",
+          "9090-chiikawa-2-shinsaibashi",
+          "9090-chiikawa-2-fukuoka",
+          "9090-chiikawa-2-nagoya"
+        ],
+        "note": "同一企画の既存掲載を更新。"
+      },
+      "listingIds": [
+        "9090-chiikawa-2-shibuya",
+        "9090-chiikawa-2-shinsaibashi",
+        "9090-chiikawa-2-fukuoka",
+        "9090-chiikawa-2-nagoya"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://yz-store.com/pages/9090-chiikawa",
+          "observedAt": "2026-12-11",
+          "summary": "12/10追記。店内の見本を見て注文用紙を提出し、レジで受け取る。顔は選べず、個体差を理由に返品・交換不可。",
+          "recordPath": "research/dec11-morning-source-observations.json"
+        }
+      ],
+      "decision": "12/10追記。店内の見本を見て注文用紙を提出し、レジで受け取る。顔は選べず、個体差を理由に返品・交換不可。",
+      "nextCheck": "公開サイトへの反映を確認。",
+      "recheckDueAt": "2026-12-11"
     }
   ]
 }

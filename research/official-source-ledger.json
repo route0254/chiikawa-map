@@ -16941,10 +16941,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-11-13T10:05:52.757Z",
-      "lastSuccessfulAt": "2026-11-13T10:05:52.757Z",
+      "lastAttemptAt": "2026-12-10T22:57:56+00:00",
+      "lastSuccessfulAt": "2026-12-10T22:57:56+00:00",
       "lastResult": "success",
-      "resultSummary": "公式本文を取得、会期・営業時間・整理券画像を視認。",
+      "resultSummary": "12/10まで。会期満了を確認。",
       "lastFailure": null,
       "note": "公式告知の会場・会期・販売または入場条件を照合する。"
     },
@@ -18432,10 +18432,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T02:04:13.748Z",
-      "lastSuccessfulAt": "2026-12-08T02:04:13.748Z",
+      "lastAttemptAt": "2026-12-10T22:57:56+00:00",
+      "lastSuccessfulAt": "2026-12-10T22:57:56+00:00",
       "lastResult": "success",
-      "resultSummary": "国内4会場の共通抽選・2次先着と会場別日時、通販日程を確認。",
+      "resultSummary": "12/10追記。店内の見本を見て注文用紙を提出し、レジで受け取る。顔は選べず、個体差を理由に返品・交換不可。",
       "lastFailure": null,
       "note": "名古屋の休館日は 公式発表 https://prtimes.jp/main/html/rd/p/000000211.000034263.html に明記。"
     },
@@ -18766,6 +18766,23 @@
       "lastSuccessfulAt": "2026-12-10T10:03:25+00:00",
       "lastResult": "success",
       "resultSummary": "12/12発売予定。店ごとに発売日時が異なる。",
+      "lastFailure": null
+    },
+    {
+      "id": "bakery-mini-daimaru-holiday-hours",
+      "name": "ちいかわベーカリー公式 年末年始営業時間",
+      "url": "https://chiikawabakery.jp/20261125_news/",
+      "kind": "venue",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "公式の会場別案内。",
+      "lastAttemptAt": "2026-12-10T22:57:56+00:00",
+      "lastSuccessfulAt": "2026-12-10T22:57:56+00:00",
+      "lastResult": "success",
+      "resultSummary": "大丸東京店は12/23〜25 10:00〜20:30、12/31 10:00〜18:00、1/3 09:30〜20:00。1/1・2休業。",
       "lastFailure": null
     }
   ]
