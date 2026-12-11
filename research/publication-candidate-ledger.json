@@ -33172,7 +33172,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-18",
-      "publishedAt": null,
+      "publishedAt": "2026-12-11T08:04:09+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -33183,7 +33183,7 @@
       "listingIds": [
         "chiikawa-bakery-mini-daimaru-tokyo"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -33194,8 +33194,8 @@
         }
       ],
       "decision": "大丸東京店は12/23〜25 10:00〜20:30、12/31 10:00〜18:00、1/3 09:30〜20:00。1/1・2休業。",
-      "nextCheck": "公開サイトへの反映を確認。",
-      "recheckDueAt": "2026-12-11"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "9090-yz-domestic-order-dec10",
@@ -33212,7 +33212,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-14",
-      "publishedAt": null,
+      "publishedAt": "2026-12-11T08:04:09+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -33229,7 +33229,7 @@
         "9090-chiikawa-2-fukuoka",
         "9090-chiikawa-2-nagoya"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -33240,8 +33240,8 @@
         }
       ],
       "decision": "12/10追記。店内の見本を見て注文用紙を提出し、レジで受け取る。顔は選べず、個体差を理由に返品・交換不可。",
-      "nextCheck": "公開サイトへの反映を確認。",
-      "recheckDueAt": "2026-12-11"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "chiikawaland-dec18-release-line-admission-round",
@@ -33258,7 +33258,7 @@
       "releaseAt": "2026-12-18",
       "reservationOpensAt": "2026-12-11T10:00:00+09:00",
       "reflectDueAt": "2026-12-11T10:00:00+09:00",
-      "publishedAt": null,
+      "publishedAt": "2026-12-11T08:09:44+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -33299,7 +33299,7 @@
         "chiikawaland-ikebukuro",
         "chiikawaland-koshigaya"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -33310,8 +33310,399 @@
         }
       ],
       "decision": "12/11開始のクリニック第2弾案内を残し、別日程として追記。",
-      "nextCheck": "公開サイトへの反映を確認。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "chiikawa-sushi-2026-12-23-maruhiro-kawagoe-dec11-entry",
+      "title": "川越ちいかわ寿司 入場と購入特典",
+      "kind": "reservation_update",
+      "targetKey": "chiikawa-sushi-2026-12-23-maruhiro-kawagoe",
+      "sourceIds": [
+        "chiikawa-sushi-2026-12-23-maruhiro-kawagoe-entry-graphic",
+        "chiikawa-sushi-2026-12-23-maruhiro-kawagoe-gift-graphic"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": "2026-12-23",
+      "eventEndsAt": "2027-01-11",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-11",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-sushi-2026-12-23-maruhiro-kawagoe"
+        ],
+        "note": "現行・履歴・コラボと照合。"
+      },
+      "listingIds": [
+        "chiikawa-sushi-2026-12-23-maruhiro-kawagoe"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kawagoe/img/moushikomi_261008.jpg",
+          "observedAt": "2026-12-11",
+          "summary": "会期中の営業日に整理券配布予定。受付方法・時刻未確認。12/23から税込2,200円ごとに対象商品購入特典。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        },
+        {
+          "url": "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kawagoe/img/present261009.jpg",
+          "observedAt": "2026-12-11",
+          "summary": "対象商品購入ごとに全8種からランダム。カプセルトイ除外。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        }
+      ],
+      "decision": "会期中の営業日に整理券配布予定。受付方法・時刻未確認。12/23から税込2,200円ごとに対象商品購入特典。",
+      "nextCheck": "公開データとの初回一致を確認。",
       "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "chiikawa-sushi-2026-12-23-kyoto-takashimaya-dec11-entry",
+      "title": "京都ちいかわ寿司 入場と購入特典",
+      "kind": "reservation_update",
+      "targetKey": "chiikawa-sushi-2026-12-23-kyoto-takashimaya",
+      "sourceIds": [
+        "chiikawa-sushi-2026-12-23-kyoto-takashimaya-entry-graphic",
+        "chiikawa-sushi-2026-12-23-kyoto-takashimaya-gift-graphic"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": "2026-12-23",
+      "eventEndsAt": "2027-01-06",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-11",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-sushi-2026-12-23-kyoto-takashimaya"
+        ],
+        "note": "現行・履歴・コラボと照合。"
+      },
+      "listingIds": [
+        "chiikawa-sushi-2026-12-23-kyoto-takashimaya"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kyoto_tk/img/moushikomi_261008.jpg",
+          "observedAt": "2026-12-11",
+          "summary": "会期中の営業日に整理券配布予定。受付方法・時刻未確認。12/23から税込2,200円ごとに対象商品購入特典。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        },
+        {
+          "url": "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kyoto_tk/img/present261009.jpg",
+          "observedAt": "2026-12-11",
+          "summary": "対象商品購入ごとに全8種からランダム。カプセルトイ除外。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        }
+      ],
+      "decision": "会期中の営業日に整理券配布予定。受付方法・時刻未確認。12/23から税込2,200円ごとに対象商品購入特典。",
+      "nextCheck": "公開データとの初回一致を確認。",
+      "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "park-store-osaka-dec30-entry",
+      "title": "大阪パークストアの店舗整理券",
+      "kind": "reservation_update",
+      "targetKey": "chiikawa-park-store-osaka",
+      "sourceIds": [
+        "lucua-south-entry-calendar"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": "2026-12-14",
+      "eventEndsAt": "2026-12-30",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-11",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-park-store-osaka"
+        ],
+        "note": "現行・履歴・コラボと照合。"
+      },
+      "listingIds": [
+        "chiikawa-park-store-osaka"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.lucua.jp/south-entry/#lp-characters-calendar",
+          "observedAt": "2026-12-11",
+          "summary": "日付パネルで店舗WEBは12/30まで。12/31はフロア案内のみ。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        }
+      ],
+      "decision": "店舗整理券の受付先・時刻は続報待ち。フロアと分離。",
+      "nextCheck": "公開データとの初回一致を確認。",
+      "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "park-purchase-badge-dec2026",
+      "title": "ちいかわパーク購入特典の期間区分",
+      "kind": "listing_update",
+      "targetKey": "chiikawa-park-tokyo",
+      "sourceIds": [
+        "chiikawa-park-winter-greeting-dec2026"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": "2026-12-26",
+      "eventEndsAt": "2027-06-30",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-11",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-park-tokyo"
+        ],
+        "note": "現行・履歴・コラボと照合。"
+      },
+      "listingIds": [
+        "chiikawa-park-tokyo"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://chiikawapark-tokyo.jp/news/3d0vlu8v1egb/",
+          "observedAt": "2026-12-11",
+          "summary": "税込1万円のバッジ特典は2026/12/26から2期間、各4種。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        }
+      ],
+      "decision": "前後半を分けて掲載。",
+      "nextCheck": "公開データとの初回一致を確認。",
+      "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "ana-festa-haneda-b1-chiikawa-end",
+      "title": "ANA FESTA羽田B1のコラボ終了",
+      "kind": "listing_update",
+      "targetKey": "ana-chiikawa-jet-2026",
+      "sourceIds": [
+        "ana-festa-haneda-b1-dec2026-1",
+        "ana-festa-haneda-b1-dec2026-2"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": null,
+      "eventEndsAt": "2026-12-13",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-11",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "ana-chiikawa-jet-2026"
+        ],
+        "note": "現行・履歴・コラボと照合。"
+      },
+      "listingIds": [
+        "ana-chiikawa-jet-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.anafesta.com/?p=81976",
+          "observedAt": "2026-12-11",
+          "summary": "12/13コラボ終了、12/14終日休業、12/15 8:00通常営業再開。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        },
+        {
+          "url": "https://www.anafesta.com/notice/2026/12/82350/",
+          "observedAt": "2026-12-11",
+          "summary": "12/13コラボ終了、12/14終日休業、12/15 8:00通常営業再開。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        }
+      ],
+      "decision": "羽田B1のみ終了。航空機・他空港はそのまま。",
+      "nextCheck": "公開データとの初回一致を確認。",
+      "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "clinic-kuji-dec2026-sale-claim",
+      "title": "クリニックくじの販売・引換期限",
+      "kind": "listing_update",
+      "targetKey": "chiikawa-clinic-online-kuji-2026-12",
+      "sourceIds": [
+        "chiikawa-clinic-online-kuji-2026-12",
+        "clinic-kuji-badge-dec2026",
+        "clinic-kuji-stand-dec2026"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": "2026-12-11",
+      "eventEndsAt": "2026-12-24",
+      "releaseAt": "2026-12-11T11:00:00+09:00",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-11",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-clinic-online-kuji-2026-12"
+        ],
+        "note": "現行・履歴・コラボと照合。"
+      },
+      "listingIds": [
+        "chiikawa-clinic-online-kuji-2026-12"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://online-kuji.chiikawamarket.jp/store/lottery/clinic-naizomc",
+          "observedAt": "2026-12-11",
+          "summary": "販売は12/24 23:59まで。景品引換と送料支払いは12/31 23:59まで。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        },
+        {
+          "url": "https://online-kuji.chiikawamarket.jp/store/lottery/clinic-canbadge",
+          "observedAt": "2026-12-11",
+          "summary": "販売は12/24 23:59まで。景品引換と送料支払いは12/31 23:59まで。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        },
+        {
+          "url": "https://online-kuji.chiikawamarket.jp/store/lottery/clinic-acrylstand",
+          "observedAt": "2026-12-11",
+          "summary": "販売は12/24 23:59まで。景品引換と送料支払いは12/31 23:59まで。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        }
+      ],
+      "decision": "3くじの販売期限と引換期限を別枠で掲載。",
+      "nextCheck": "公開データとの初回一致を確認。",
+      "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "chiikawa-babystar-takoyaki-2026-12",
+      "title": "ちいかわベビースター たこ焼き味",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-babystar-takoyaki-2026-12",
+      "sourceIds": [
+        "oyatsu-chiikawa-babystar-takoyaki"
+      ],
+      "officialAnnouncedAt": "2026-12-10T11:30:00+09:00",
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": "2026-12-14",
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-14",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-11",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-babystar-takoyaki-2026-12"
+        ],
+        "note": "重複なし。今回コラボ一覧に新規追加するID。"
+      },
+      "listingIds": [
+        "chiikawa-babystar-takoyaki-2026-12"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000777.000021119.html/",
+          "observedAt": "2026-12-11",
+          "summary": "全国コンビニ12/14、スーパー等1/25。38g、想定約87円。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        }
+      ],
+      "decision": "店舗限定企画ではなくコラボ一覧。",
+      "nextCheck": "公開データとの初回一致を確認。",
+      "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "anymy-chiikawa-winter-campaign-deadline",
+      "title": "冬のエニマイくじ応募期限",
+      "kind": "listing_update",
+      "targetKey": "anymykuji-chiikawa-winter-2026",
+      "sourceIds": [
+        "anymy-2026-winter-product-page"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": "2026-12-12",
+      "eventEndsAt": "2027-01-11",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-11",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "anymykuji-chiikawa-winter-2026"
+        ],
+        "note": "現行・履歴・コラボと照合。"
+      },
+      "listingIds": [
+        "anymykuji-chiikawa-winter-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://anymy.jp/kuji/projects/31",
+          "observedAt": "2026-12-11",
+          "summary": "応募締切1/11。公式で時刻までは確認できず。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        }
+      ],
+      "decision": "発売終了ではない。未確認時刻を除去。",
+      "nextCheck": "公開データとの初回一致を確認。",
+      "recheckDueAt": "2026-12-11"
+    },
+    {
+      "id": "cha-muuu-2026-12-18-zerobase-omotesando",
+      "title": "Cha-muuu POP-UP EVENT",
+      "kind": "new_listing",
+      "targetKey": "cha-muuu-2026-12-18-zerobase-omotesando",
+      "sourceIds": [
+        "cha-muuu-2026-12-18-zerobase-omotesando-release"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-11",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-27",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-18",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "new",
+        "ids": [],
+        "note": "現行・履歴・コラボと照合。"
+      },
+      "listingIds": [],
+      "state": "verifying",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000193449.html",
+          "observedAt": "2026-12-11",
+          "summary": "12/18〜27、表参道。会期・住所は確認。地図座標は番地単位未照合。",
+          "recordPath": "research/dec11-evening-source-observations.json"
+        }
+      ],
+      "decision": "会場の番地まで検証してから地図掲載。",
+      "nextCheck": "会場ピンの正確な座標を照合。",
+      "recheckDueAt": "2026-12-12"
     }
   ]
 }
