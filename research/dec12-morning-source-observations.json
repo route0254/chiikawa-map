@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-12",
+  "run": "morning",
+  "observations": [
+    {
+      "sourceId": "anymy-2026-winter-iy-timing",
+      "url": "https://x.com/anymyplay/status/2130225899119185958",
+      "observedAt": "2026-12-12T07:58:16+09:00",
+      "result": "content_reviewed",
+      "summary": "主催者投稿の公開索引で本文を照合。12/12 10時発売予定、9時開店対象店は開店時から整理券。"
+    },
+    {
+      "sourceId": "anymy-2026-winter-product-page",
+      "url": "https://anymy.jp/kuji/projects/31",
+      "observedAt": "2026-12-12T07:58:16+09:00",
+      "result": "content_reviewed",
+      "summary": "12/12順次発売、在庫保証なし。"
+    },
+    {
+      "sourceId": "anymy-2026-winter-seven-listing",
+      "url": "https://www.sej.co.jp/products/toy/",
+      "observedAt": "2026-12-12T07:58:16+09:00",
+      "result": "content_reviewed",
+      "summary": "店舗ごとに発売日時が異なる。"
+    },
+    {
+      "sourceId": "clinic-wave2-ordinary-update",
+      "url": "https://chiikawamarket.jp/blogs/info/20261209",
+      "observedAt": "2026-12-12T07:58:16+09:00",
+      "result": "content_reviewed",
+      "summary": "数量限定予約は2027年3月下旬以降。光る3Dマグネット3種は通常販売のみ。公式コレクション表示と照合。"
+    },
+    {
+      "sourceId": "cha-muuu-2026-12-18-zerobase-omotesando-release",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000193449.html",
+      "observedAt": "2026-12-12T07:58:16+09:00",
+      "result": "content_reviewed",
+      "summary": "12/18〜27。営業時間と入場予定、展示・体験を再照合。"
+    },
+    {
+      "sourceId": "cha-muuu-2026-12-18-zerobase-omotesando-venue-map",
+      "url": "https://www.aoyama-omotesandou.com/shop/zerobase-omotesando/",
+      "observedAt": "2026-12-12T07:58:16+09:00",
+      "result": "content_reviewed",
+      "summary": "同一番地の会場座標と照合。"
+    },
+    {
+      "sourceId": "chiikawa-official-index",
+      "url": "https://chiikawa-info.jp/",
+      "observedAt": "2026-12-12T07:58:16+09:00",
+      "result": "content_reviewed",
+      "summary": "取得できた公式本文・索引の範囲を照合。新たな掲載差分は未確認。"
+    },
+    {
+      "sourceId": "nagano-official-index",
+      "url": "https://nagano-info.jp/",
+      "observedAt": "2026-12-12T07:58:16+09:00",
+      "result": "content_reviewed",
+      "summary": "取得できた公式本文・索引の範囲を照合。新たな掲載差分は未確認。"
+    },
+    {
+      "sourceId": "bakery-topics-index",
+      "url": "https://chiikawabakery.jp/topics/",
+      "observedAt": "2026-12-12T07:58:16+09:00",
+      "result": "content_reviewed",
+      "summary": "取得できた公式本文・索引の範囲を照合。新たな掲載差分は未確認。"
+    }
+  ],
+  "notes": [
+    "検索索引経由の確認は公式ホストの直近成功時刻に転記しない。",
+    "既存のセブン特設と、発売案内・在庫・応募期限を分離。"
+  ]
+}
