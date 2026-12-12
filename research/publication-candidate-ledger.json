@@ -33684,7 +33684,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-18",
-      "publishedAt": null,
+      "publishedAt": "2026-12-12T08:06:58+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -33695,7 +33695,7 @@
       "listingIds": [
         "cha-muuu-2026-12-18-zerobase-omotesando"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -33738,7 +33738,7 @@
       "releaseAt": "2026-12-12",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-12",
-      "publishedAt": null,
+      "publishedAt": "2026-12-12T08:06:58+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -33749,7 +33749,7 @@
       "listingIds": [
         "anymykuji-chiikawa-winter-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -33790,7 +33790,7 @@
       "releaseAt": "2026-12-11",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-12",
-      "publishedAt": null,
+      "publishedAt": "2026-12-12T08:06:58+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -33801,7 +33801,7 @@
       "listingIds": [
         "chiikawa-clinic-2026-online"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -33813,6 +33813,372 @@
       ],
       "decision": "発送変更と通常販売のみの3種を追記。完売済みの別くじには変更なし。",
       "nextCheck": "公開データとの一致を確認。",
+      "recheckDueAt": "2026-12-12"
+    },
+    {
+      "id": "dec12-pm-chiikawa-park-store-osaka",
+      "title": "パークストア大阪 12月14〜31日の店舗整理券",
+      "kind": "listing_update",
+      "targetKey": "chiikawa-park-store-osaka",
+      "sourceIds": [
+        "dec12-pm-chiikawa-park-store-osaka"
+      ],
+      "officialAnnouncedAt": "2026-12-11",
+      "discoveredAt": "2026-12-12",
+      "eventStartsAt": "2026-12-14",
+      "eventEndsAt": "2026-12-31",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-13T19:00:00+09:00",
+      "reflectDueAt": "2026-12-12",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-park-store-osaka"
+        ],
+        "note": "既存掲載と照合。"
+      },
+      "listingIds": [
+        "chiikawa-park-store-osaka"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawapark_s/status/2131331048063812072",
+          "observedAt": "2026-12-12T19:06:58+09:00",
+          "summary": "店舗公式Xで12/14〜31の前日19時LINE受付を確認。既存のルクアフロア券は別の案内。",
+          "recordPath": "research/dec12-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認できた開催・販売・受付条件を掲載。",
+      "nextCheck": "公開ページを公開ブランチの内容と照合。",
+      "recheckDueAt": "2026-12-12"
+    },
+    {
+      "id": "dec12-pm-popup-2026-12-11-marui-mizonokuchi",
+      "title": "マルイファミリー溝口 LINE整理券を12月14日まで延長",
+      "kind": "listing_update",
+      "targetKey": "popup-2026-12-11-marui-mizonokuchi",
+      "sourceIds": [
+        "priority-four-1b6f0ffdf6c9"
+      ],
+      "officialAnnouncedAt": "2026-12-11",
+      "discoveredAt": "2026-12-12",
+      "eventStartsAt": "2026-12-11",
+      "eventEndsAt": "2026-12-14",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-13T19:00:00+09:00",
+      "reflectDueAt": "2026-12-12",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-11-marui-mizonokuchi"
+        ],
+        "note": "既存掲載と照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-11-marui-mizonokuchi"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup",
+          "observedAt": "2026-12-12T19:06:58+09:00",
+          "summary": "主催者公式アカウントの公開索引で12/14までの延長と期間中1人1回を確認。",
+          "recordPath": "research/dec12-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認できた開催・販売・受付条件を掲載。",
+      "nextCheck": "公開ページを公開ブランチの内容と照合。",
+      "recheckDueAt": "2026-12-12"
+    },
+    {
+      "id": "dec12-pm-popup-2026-12-16-aeon-kisarazu",
+      "title": "イオンモール木更津 12月16〜20日のLINE整理券",
+      "kind": "listing_update",
+      "targetKey": "popup-2026-12-16-aeon-kisarazu",
+      "sourceIds": [
+        "priority-four-1b6f0ffdf6c9"
+      ],
+      "officialAnnouncedAt": "2026-12-11",
+      "discoveredAt": "2026-12-12",
+      "eventStartsAt": "2026-12-16",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-15T19:00:00+09:00",
+      "reflectDueAt": "2026-12-12",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-16-aeon-kisarazu"
+        ],
+        "note": "既存掲載と照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-16-aeon-kisarazu"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup",
+          "observedAt": "2026-12-12T19:06:58+09:00",
+          "summary": "主催者公式アカウントの公開索引で二期間と受付条件を確認。施設の初日案内と照合。",
+          "recordPath": "research/dec12-evening-source-observations.json"
+        },
+        {
+          "url": "https://kisarazu.aeonmall.jp/event/025620d6-c97a-4db6-bd2b-31cb9cc826ad",
+          "observedAt": "2026-12-12T19:06:58+09:00",
+          "summary": "施設公式で初日の無料LINE整理券を確認。対象の全期間・入場回数は主催者の追加告知を使用。",
+          "recordPath": "research/dec12-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認できた開催・販売・受付条件を掲載。",
+      "nextCheck": "公開ページを公開ブランチの内容と照合。",
+      "recheckDueAt": "2026-12-12"
+    },
+    {
+      "id": "dec12-pm-popup-2026-12-16-takasaki-takashimaya",
+      "title": "ちいかわPOP UP STORE 高崎髙島屋 LINE入場整理券",
+      "kind": "listing_update",
+      "targetKey": "popup-2026-12-16-takasaki-takashimaya",
+      "sourceIds": [
+        "priority-four-1b6f0ffdf6c9"
+      ],
+      "officialAnnouncedAt": "2026-12-11",
+      "discoveredAt": "2026-12-12",
+      "eventStartsAt": "2026-12-16",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-15T19:00:00+09:00",
+      "reflectDueAt": "2026-12-12",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-16-takasaki-takashimaya"
+        ],
+        "note": "既存掲載と照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-16-takasaki-takashimaya"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup",
+          "observedAt": "2026-12-12T19:06:58+09:00",
+          "summary": "主催者公式アカウントの公開索引で対象日・受付条件を照合。",
+          "recordPath": "research/dec12-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認できた開催・販売・受付条件を掲載。",
+      "nextCheck": "公開ページを公開ブランチの内容と照合。",
+      "recheckDueAt": "2026-12-12"
+    },
+    {
+      "id": "dec12-pm-popup-2026-12-15-aeon-shinrifu",
+      "title": "ちいかわPOP UP STORE イオンモール新利府 LINE入場整理券",
+      "kind": "listing_update",
+      "targetKey": "popup-2026-12-15-aeon-shinrifu",
+      "sourceIds": [
+        "priority-four-1b6f0ffdf6c9"
+      ],
+      "officialAnnouncedAt": "2026-12-11",
+      "discoveredAt": "2026-12-12",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T19:00:00+09:00",
+      "reflectDueAt": "2026-12-12",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-15-aeon-shinrifu"
+        ],
+        "note": "既存掲載と照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-15-aeon-shinrifu"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup",
+          "observedAt": "2026-12-12T19:06:58+09:00",
+          "summary": "主催者公式アカウントの公開索引で対象日・受付条件を照合。",
+          "recordPath": "research/dec12-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認できた開催・販売・受付条件を掲載。",
+      "nextCheck": "公開ページを公開ブランチの内容と照合。",
+      "recheckDueAt": "2026-12-12"
+    },
+    {
+      "id": "dec12-pm-mogumogu-kamakura",
+      "title": "ちいかわもぐもぐ本舗 鎌倉店 次回の入店抽選",
+      "kind": "listing_update",
+      "targetKey": "mogumogu-kamakura",
+      "sourceIds": [
+        "dec12-pm-mogumogu-kamakura"
+      ],
+      "officialAnnouncedAt": "2026-12-10",
+      "discoveredAt": "2026-12-12",
+      "eventStartsAt": "2026-12-28",
+      "eventEndsAt": "2027-01-03",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-14T18:00:00+09:00",
+      "reflectDueAt": "2026-12-12",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "mogumogu-kamakura"
+        ],
+        "note": "既存掲載と照合。"
+      },
+      "listingIds": [
+        "mogumogu-kamakura"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.chiikawamogumogu.jp/2026/12/10/post-2908/",
+          "observedAt": "2026-12-12T19:06:58+09:00",
+          "summary": "運営元の専用案内を確認。3期の日程を保持して次回受付を強調。",
+          "recordPath": "research/dec12-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認できた開催・販売・受付条件を掲載。",
+      "nextCheck": "公開ページを公開ブランチの内容と照合。",
+      "recheckDueAt": "2026-12-12"
+    },
+    {
+      "id": "dec12-pm-chiikawa-muchaphoto-2026-12-19-narafamily",
+      "title": "ならファミリー むちゃフォトパーティ",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-muchaphoto-2026-12-19-narafamily",
+      "sourceIds": [
+        "dec12-pm-chiikawa-muchaphoto-2026-12-19-narafamily"
+      ],
+      "officialAnnouncedAt": "2026-12-11",
+      "discoveredAt": "2026-12-12",
+      "eventStartsAt": "2026-12-19",
+      "eventEndsAt": "2026-12-19",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-12",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-muchaphoto-2026-12-19-narafamily"
+        ],
+        "note": "現行・履歴の重複を除外し、今回の新規掲載IDを照合。"
+      },
+      "listingIds": [
+        "chiikawa-muchaphoto-2026-12-19-narafamily"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://narafa.jp/events/events-37945/",
+          "observedAt": "2026-12-12T19:06:58+09:00",
+          "summary": "会場が12/19単日の開催、東出入口外9:30配布、各回50組と確認。近鉄3階の物販とは別。",
+          "recordPath": "research/dec12-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認できた開催・販売・受付条件を掲載。",
+      "nextCheck": "公開ページを公開ブランチの内容と照合。",
+      "recheckDueAt": "2026-12-12"
+    },
+    {
+      "id": "dec12-pm-birthday-chiikawa-interior-2026-12-made-to-order",
+      "title": "バースデイ×ちいかわ インテリアグッズ（オンライン受注）",
+      "kind": "new_listing",
+      "targetKey": "birthday-chiikawa-interior-2026-12-made-to-order",
+      "sourceIds": [
+        "dec12-pm-birthday-chiikawa-interior-2026-12-made-to-order"
+      ],
+      "officialAnnouncedAt": "2026-12-10",
+      "discoveredAt": "2026-12-12",
+      "eventStartsAt": "2026-12-12",
+      "eventEndsAt": "2026-12-19",
+      "releaseAt": "2026-12-12",
+      "reservationOpensAt": "2026-12-12T12:00:00+09:00",
+      "reflectDueAt": "2026-12-12",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "birthday-chiikawa-interior-2026-12-made-to-order"
+        ],
+        "note": "現行・履歴の重複を除外し、今回の新規掲載IDを照合。"
+      },
+      "listingIds": [
+        "birthday-chiikawa-interior-2026-12-made-to-order"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/birthday_gr/status/2130913523417170208",
+          "observedAt": "2026-12-12T19:06:58+09:00",
+          "summary": "店舗ごとの在庫と現在の受付は未確認。告知期間または発売元と販売先で異なる開始案内を区別。",
+          "recordPath": "research/dec12-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認できた開催・販売・受付条件を掲載。",
+      "nextCheck": "公開ページを公開ブランチの内容と照合。",
+      "recheckDueAt": "2026-12-12"
+    },
+    {
+      "id": "dec12-pm-shobido-chiikawa-milky-fur-2026-12",
+      "title": "ちいかわ ミルキーファーシリーズ",
+      "kind": "new_listing",
+      "targetKey": "shobido-chiikawa-milky-fur-2026-12",
+      "sourceIds": [
+        "dec12-pm-shobido-chiikawa-milky-fur-2026-12"
+      ],
+      "officialAnnouncedAt": "2026-12-11",
+      "discoveredAt": "2026-12-12",
+      "eventStartsAt": "2026-12-11",
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-11",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-12",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "shobido-chiikawa-milky-fur-2026-12"
+        ],
+        "note": "現行・履歴の重複を除外し、今回の新規掲載IDを照合。"
+      },
+      "listingIds": [
+        "shobido-chiikawa-milky-fur-2026-12"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000470.000057928.html",
+          "observedAt": "2026-12-12T19:06:58+09:00",
+          "summary": "店舗ごとの在庫と現在の受付は未確認。告知期間または発売元と販売先で異なる開始案内を区別。",
+          "recordPath": "research/dec12-evening-source-observations.json"
+        }
+      ],
+      "decision": "確認できた開催・販売・受付条件を掲載。",
+      "nextCheck": "公開ページを公開ブランチの内容と照合。",
       "recheckDueAt": "2026-12-12"
     }
   ]
