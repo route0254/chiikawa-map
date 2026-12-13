@@ -34363,7 +34363,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-13",
-      "publishedAt": null,
+      "publishedAt": "2026-12-13T19:06:24+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34374,7 +34374,7 @@
       "listingIds": [
         "chiikawaland-tokyo-station"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34385,8 +34385,8 @@
         }
       ],
       "decision": "年末年始の営業時間のみ更新。整理券は変更しない。",
-      "nextCheck": "公開後に表示を確認。",
-      "recheckDueAt": "2026-12-13"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec13-pm-chiikawaland-harajuku",
@@ -34403,7 +34403,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-13",
-      "publishedAt": null,
+      "publishedAt": "2026-12-13T19:06:24+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34414,7 +34414,7 @@
       "listingIds": [
         "chiikawaland-harajuku"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34425,8 +34425,8 @@
         }
       ],
       "decision": "年末年始の営業時間のみ更新。整理券は変更しない。",
-      "nextCheck": "公開後に表示を確認。",
-      "recheckDueAt": "2026-12-13"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec13-pm-bandai-chiikawa-omamori-heart-ramune-2026-12",
@@ -34443,7 +34443,7 @@
       "releaseAt": "2026-12-14",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-13",
-      "publishedAt": null,
+      "publishedAt": "2026-12-13T19:06:24+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34454,7 +34454,7 @@
       "listingIds": [
         "bandai-chiikawa-omamori-heart-ramune-2026-12"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -34465,8 +34465,248 @@
         }
       ],
       "decision": "公式の発売日・価格・販売地域を掲載。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec14-am-chiikawaland-shinsaibashi",
+      "title": "ちいかわらんど店頭案内 chiikawaland-shinsaibashi",
+      "kind": "reservation_update",
+      "targetKey": "chiikawaland-shinsaibashi",
+      "sourceIds": [
+        "dec14-am-chiikawaland-shinsaibashi"
+      ],
+      "officialAnnouncedAt": "2026-12-13",
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": "2026-12-14",
+      "eventEndsAt": "2026-12-14",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": "2026-12-14T08:06:46+09:00",
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-shinsaibashi"
+        ],
+        "note": "掲載済み店舗の当日・集合案内を更新。"
+      },
+      "listingIds": [
+        "chiikawaland-shinsaibashi"
+      ],
+      "state": "published",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_land/status/2132091420202905702",
+          "observedAt": "2026-12-14T08:03:50+09:00",
+          "summary": "9:00頃、店舗の入店整理券",
+          "recordPath": "research/dec14-morning-source-observations.json"
+        }
+      ],
+      "decision": "9:00頃、店舗の入店整理券",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec14-am-chiikawaland-yokohama",
+      "title": "ちいかわらんど店頭案内 chiikawaland-yokohama",
+      "kind": "reservation_update",
+      "targetKey": "chiikawaland-yokohama",
+      "sourceIds": [
+        "dec14-am-chiikawaland-yokohama"
+      ],
+      "officialAnnouncedAt": "2026-12-13",
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": "2026-12-14",
+      "eventEndsAt": "2026-12-14",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": "2026-12-14T08:06:46+09:00",
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-yokohama"
+        ],
+        "note": "掲載済み店舗の当日・集合案内を更新。"
+      },
+      "listingIds": [
+        "chiikawaland-yokohama"
+      ],
+      "state": "published",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_land/status/2132051769207275701",
+          "observedAt": "2026-12-14T08:03:50+09:00",
+          "summary": "9:30、クリニック第2弾コーナーのみ",
+          "recordPath": "research/dec14-morning-source-observations.json"
+        }
+      ],
+      "decision": "9:30、クリニック第2弾コーナーのみ",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec14-am-chiikawaland-ikebukuro",
+      "title": "ちいかわらんど店頭案内 chiikawaland-ikebukuro",
+      "kind": "reservation_update",
+      "targetKey": "chiikawaland-ikebukuro",
+      "sourceIds": [
+        "dec14-am-chiikawaland-ikebukuro"
+      ],
+      "officialAnnouncedAt": "2026-12-13",
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": "2026-12-14",
+      "eventEndsAt": "2026-12-14",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": "2026-12-14T08:06:46+09:00",
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-ikebukuro"
+        ],
+        "note": "掲載済み店舗の当日・集合案内を更新。"
+      },
+      "listingIds": [
+        "chiikawaland-ikebukuro"
+      ],
+      "state": "published",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_land/status/2132086136638218345",
+          "observedAt": "2026-12-14T08:03:50+09:00",
+          "summary": "14:00まで事前抽選、以後もクリニック第2弾コーナーは当日の整理券制",
+          "recordPath": "research/dec14-morning-source-observations.json"
+        }
+      ],
+      "decision": "14:00まで事前抽選、以後もクリニック第2弾コーナーは当日の整理券制",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec14-am-chiikawaland-kanazawa",
+      "title": "ちいかわらんど店頭案内 chiikawaland-kanazawa",
+      "kind": "reservation_update",
+      "targetKey": "chiikawaland-kanazawa",
+      "sourceIds": [
+        "dec14-am-chiikawaland-kanazawa"
+      ],
+      "officialAnnouncedAt": "2026-12-13",
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": "2026-12-14",
+      "eventEndsAt": "2026-12-14",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": "2026-12-14T08:06:46+09:00",
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-kanazawa"
+        ],
+        "note": "掲載済み店舗の当日・集合案内を更新。"
+      },
+      "listingIds": [
+        "chiikawaland-kanazawa"
+      ],
+      "state": "published",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_land/status/2132074377588113480",
+          "observedAt": "2026-12-14T08:03:50+09:00",
+          "summary": "開店前の列、混雑時のみ整理券",
+          "recordPath": "research/dec14-morning-source-observations.json"
+        }
+      ],
+      "decision": "開店前の列、混雑時のみ整理券",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec14-am-chiikawaland-osaka-umeda",
+      "title": "ちいかわらんど店頭案内 chiikawaland-osaka-umeda",
+      "kind": "reservation_update",
+      "targetKey": "chiikawaland-osaka-umeda",
+      "sourceIds": [
+        "dec14-am-chiikawaland-osaka-umeda"
+      ],
+      "officialAnnouncedAt": "2026-12-13",
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": "2026-12-14",
+      "eventEndsAt": "2026-12-16",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": "2026-12-14T08:06:46+09:00",
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-osaka-umeda"
+        ],
+        "note": "掲載済み店舗の当日・集合案内を更新。"
+      },
+      "listingIds": [
+        "chiikawaland-osaka-umeda"
+      ],
+      "state": "published",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_land/status/2132086703238349275",
+          "observedAt": "2026-12-14T08:03:50+09:00",
+          "summary": "12/14–16の事前予約者。A1–A40は9:50まで",
+          "recordPath": "research/dec14-morning-source-observations.json"
+        }
+      ],
+      "decision": "12/14–16の事前予約者。A1–A40は9:50まで",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec14-am-chiikawa-muchaphoto-2026-12-19-aeon-kobe-kita",
+      "title": "神戸北 むちゃフォトパーティ",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-muchaphoto-2026-12-19-aeon-kobe-kita",
+      "sourceIds": [
+        "dec14-am-chiikawa-muchaphoto-2026-12-19-aeon-kobe-kita"
+      ],
+      "officialAnnouncedAt": "2026-12-12",
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": "2026-12-19",
+      "eventEndsAt": "2026-12-19",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-muchaphoto-2026-12-19-aeon-kobe-kita"
+        ],
+        "note": "現行・履歴には同一催事なし。既存の施設座標を利用して新規掲載。"
+      },
+      "listingIds": [
+        "chiikawa-muchaphoto-2026-12-19-aeon-kobe-kita"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://kobekita.aeonmall.jp/event/8cc86691-efd0-47b2-b709-93bdb95473e6",
+          "observedAt": "2026-12-14T08:03:50+09:00",
+          "summary": "さざんかコートで撮影会とARラリー。参加券と景品引換券は9:00に専門店街1F E入口で配布。",
+          "recordPath": "research/dec14-morning-source-observations.json"
+        }
+      ],
+      "decision": "さざんかコートで撮影会とARラリー。参加券と景品引換券は9:00に専門店街1F E入口で配布。",
       "nextCheck": "公開後に表示を確認。",
-      "recheckDueAt": "2026-12-13"
+      "recheckDueAt": "2026-12-14"
     }
   ]
 }
