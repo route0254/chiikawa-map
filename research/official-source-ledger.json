@@ -13,11 +13,17 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T22:58:07+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:56+09:00",
       "lastSuccessfulAt": "2026-12-08T22:58:07+00:00",
-      "lastResult": "success",
+      "lastResult": "access_limited",
       "resultSummary": "HTTP本文取得。確認範囲は巡回記録参照。",
-      "lastFailure": null,
+      "lastFailure": {
+        "at": "2026-12-14T08:00:56+09:00",
+        "kind": "access_limited",
+        "httpStatus": 403,
+        "detail": "直接取得はHTTP 403。公式ページは検索取得で確認。",
+        "evidenceUrl": "https://chiikawa-info.jp/"
+      },
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 別Web/検索の補助観測は原サイトのlive取得成功日時へ転記しない。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回観測は research/morning-20261031/source-observations.json。 今回の観測は取得完了時刻が未記録のため、既存の最終試行・成功日時・結果を保持。観測本文と時刻精度は別記録を参照。 今回の経路別観測は research/evening-20261031/source-observations.json。失敗・部分取得で過去成功日時は消去しない。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。 今回の経路別観測は research/evening-20261102/source-observations.json。既存enabledと過去成功・失敗を保持。"
     },
     {
@@ -30,11 +36,17 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-13T18:59:24+09:00",
+      "lastAttemptAt": "2026-12-14T08:00:56+09:00",
       "lastSuccessfulAt": "2026-12-13T18:59:24+09:00",
-      "lastResult": "success",
+      "lastResult": "access_limited",
       "resultSummary": "直近の国内会場を確認。終了当日の企画は現行に維持。",
-      "lastFailure": null,
+      "lastFailure": {
+        "at": "2026-12-14T08:00:56+09:00",
+        "kind": "access_limited",
+        "httpStatus": 403,
+        "detail": "直接取得はHTTP 403。公式ページは検索取得で確認。",
+        "evidenceUrl": "https://chiikawa-info.jp/pus.html"
+      },
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 別Web/検索の補助観測は原サイトのlive取得成功日時へ転記しない。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。 今回の経路別観測は research/evening-20261102/source-observations.json。既存enabledと過去成功・失敗を保持。"
     },
     {
@@ -47,11 +59,17 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T22:58:11+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:56+09:00",
       "lastSuccessfulAt": "2026-12-08T22:58:11+00:00",
-      "lastResult": "success",
+      "lastResult": "access_limited",
       "resultSummary": "HTTP本文取得。確認範囲は巡回記録参照。",
-      "lastFailure": null,
+      "lastFailure": {
+        "at": "2026-12-14T08:00:56+09:00",
+        "kind": "access_limited",
+        "httpStatus": 403,
+        "detail": "直接取得はHTTP 403。公式ページは検索取得で確認。",
+        "evidenceUrl": "https://chiikawa-info.jp/cafe.html"
+      },
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 別Web/検索の補助観測は原サイトのlive取得成功日時へ転記しない。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回観測は research/morning-20261031/source-observations.json。 今回の観測は取得完了時刻が未記録のため、既存の最終試行・成功日時・結果を保持。観測本文と時刻精度は別記録を参照。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。"
     },
     {
@@ -64,11 +82,17 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T22:58:11+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:56+09:00",
       "lastSuccessfulAt": "2026-12-08T22:58:11+00:00",
-      "lastResult": "success",
+      "lastResult": "access_limited",
       "resultSummary": "HTTP本文取得。確認範囲は巡回記録参照。",
-      "lastFailure": null,
+      "lastFailure": {
+        "at": "2026-12-14T08:00:56+09:00",
+        "kind": "access_limited",
+        "httpStatus": 403,
+        "detail": "直接取得はHTTP 403。公式ページは検索取得で確認。",
+        "evidenceUrl": "https://chiikawa-info.jp/tenrankai.html"
+      },
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 別Web/検索の補助観測は原サイトのlive取得成功日時へ転記しない。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。"
     },
     {
@@ -221,10 +245,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T22:58:11+00:00",
-      "lastSuccessfulAt": "2026-12-08T22:58:11+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:55+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:00:55+09:00",
       "lastResult": "success",
-      "resultSummary": "HTTP本文取得。確認範囲は巡回記録参照。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null,
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。\n朝のweb観測: success。web代替で取得。忠清10/30–11/12は既存rejected候補（海外）、国内新規なし。 観測の時刻精度: 2026-10-22朝の巡回（取得成功の厳密時刻は未保存）。HTTP取得履歴・既知のlastSuccessfulAtを維持。根拠: research/morning-existing-2026-10-22-evidence.json 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回観測は research/morning-20261031/source-observations.json。 今回の観測は取得完了時刻が未記録のため、既存の最終試行・成功日時・結果を保持。観測本文と時刻精度は別記録を参照。 今回の経路別観測は research/evening-20261031/source-observations.json。失敗・部分取得で過去成功日時は消去しない。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。 今回の経路別観測は research/evening-20261102/source-observations.json。既存enabledと過去成功・失敗を保持。"
     },
@@ -238,10 +262,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T22:58:11+00:00",
-      "lastSuccessfulAt": "2026-12-08T22:58:11+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:55+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:00:55+09:00",
       "lastResult": "success",
-      "resultSummary": "HTTP本文取得。確認範囲は巡回記録参照。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null,
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。\n朝のweb観測: success。末尾index.htmlなしでweb取得。既存2025年会場一覧、国内新規なし。 観測の時刻精度: 2026-10-22朝の巡回（取得成功の厳密時刻は未保存）。HTTP取得履歴・既知のlastSuccessfulAtを維持。根拠: research/morning-existing-2026-10-22-evidence.json 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。"
     },
@@ -255,10 +279,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T22:58:11+00:00",
-      "lastSuccessfulAt": "2026-12-08T22:58:11+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:55+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:00:55+09:00",
       "lastResult": "success",
-      "resultSummary": "HTTP本文取得。確認範囲は巡回記録参照。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null,
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。\n朝のweb観測: success。web代替で取得。直近は2024年タオル美術館、国内新規なし。 観測の時刻精度: 2026-10-22朝の巡回（取得成功の厳密時刻は未保存）。HTTP取得履歴・既知のlastSuccessfulAtを維持。根拠: research/morning-existing-2026-10-22-evidence.json 【2026-10-24夕・別web経路】retrieved_partial: Full image/detail comparison incomplete 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。"
     },
@@ -335,10 +359,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-13T07:59:57+09:00",
-      "lastSuccessfulAt": "2026-12-13T07:59:57+09:00",
+      "lastAttemptAt": "2026-12-14T08:00:56+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:00:56+09:00",
       "lastResult": "success",
-      "resultSummary": "既存の年末年始案内、公式ニュース一覧を確認。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null,
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 別Web/検索の補助観測は原サイトのlive取得成功日時へ転記しない。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。"
     },
@@ -353,10 +377,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T22:58:13+00:00",
-      "lastSuccessfulAt": "2026-12-08T22:58:13+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:56+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:00:56+09:00",
       "lastResult": "success",
-      "resultSummary": "HTTP本文取得。確認範囲は巡回記録参照。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null,
       "note": "既存official-links.html、公開JSON、公式履歴原本または特設系列台帳からURLを登録。取得結果と完了日時は巡回記録で管理する。登録だけで取得成功・新着網羅とは扱わない。 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回観測は research/morning-20261031/source-observations.json。 11/3の対象限定・経路別観測は research/archive-gransta-20261103/source-observations.json。既存enabledを保持。"
     },
@@ -440,10 +464,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T22:58:11+00:00",
-      "lastSuccessfulAt": "2026-12-08T22:58:11+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:55+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:00:55+09:00",
       "lastResult": "success",
-      "resultSummary": "HTTP本文取得。確認範囲は巡回記録参照。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null,
       "note": "総合入口を巡回対象へ登録。個別告知・会場別案内は別途照合する。\n朝のweb観測: success。公式index.html代替取得。既存系列と国内3常設店、海外2常設店確認。 観測の時刻精度: 2026-10-22朝の巡回（取得成功の厳密時刻は未保存）。HTTP取得履歴・既知のlastSuccessfulAtを維持。根拠: research/morning-existing-2026-10-22-evidence.json 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 別Web/検索の補助観測は原サイトのlive取得成功日時へ転記しない。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回観測は research/morning-20261031/source-observations.json。 今回の観測は取得完了時刻が未記録のため、既存の最終試行・成功日時・結果を保持。観測本文と時刻精度は別記録を参照。 今回の経路別観測は research/evening-20261031/source-observations.json。失敗・部分取得で過去成功日時は消去しない。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。 今回の経路別観測は research/evening-20261102/source-observations.json。既存enabledと過去成功・失敗を保持。"
     },
@@ -474,10 +498,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-11-29T19:07:40+09:00",
-      "lastSuccessfulAt": "2026-11-29T19:07:40+09:00",
+      "lastAttemptAt": "2026-12-14T08:01:01+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:01:01+09:00",
       "lastResult": "success",
-      "resultSummary": "年明けの大阪予約詳細の不整合を解消できる追加根拠なし。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null,
       "note": "掲載対象の個別案内。未確認の変更日・発表日時は推測しない。\n朝のweb観測: success。webで公式予約案内本文確認。 観測の時刻精度: 2026-10-21 23:00 UTC頃（取得成功の厳密時刻は未保存）。HTTP取得履歴・既知のlastSuccessfulAtを維持。根拠: research/morning-existing-2026-10-22-evidence.json 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 別Web/検索の補助観測は原サイトのlive取得成功日時へ転記しない。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29予約システムメンテナンスの確認は research/bakery-maintenance-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回経路の観測は research/evening-20261030/source-observations.json。 今回観測は research/morning-20261031/source-observations.json。 今回の経路別観測は research/evening-20261031/source-observations.json。失敗・部分取得で過去成功日時は消去しない。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。 今回の経路別観測は research/evening-20261102/source-observations.json。既存enabledと過去成功・失敗を保持。"
     },
@@ -743,10 +767,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-10-29T23:05:48.604+00:00",
-      "lastSuccessfulAt": "2026-10-29T23:05:48.604+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:58+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:00:58+09:00",
       "lastResult": "success",
-      "resultSummary": "本文取得の確認範囲。全情報源や画像の確認完了を意味しない。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null,
       "note": "就航開始・キャンペーン登録・対象搭乗の期間を区別。予約や当日の運航を保証しない。 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。"
     },
@@ -777,10 +801,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-13T18:59:24+09:00",
-      "lastSuccessfulAt": "2026-12-13T18:59:24+09:00",
+      "lastAttemptAt": "2026-12-14T08:00:59+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:00:59+09:00",
       "lastResult": "success",
-      "resultSummary": "横浜・幕張・名古屋の案内を確認。予約案内と在庫告知を区別。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null,
       "note": "今回確認した店舗/案内の範囲のみ更新。変更の発表日時は未確認。 【2026-10-24夕・別web経路】retrieved: Available official content compared; no publication change identified within reviewed scope. 個別取得完了時刻は不明（キャッシュを含む）なので、既知の最終試行・成功日時や結果を置き換えず、別の観測記録に保存。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕の観測を追記。失敗・部分取得では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回観測は research/morning-20261031/source-observations.json。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。 今回の経路別観測は research/evening-20261102/source-observations.json。既存enabledと過去成功・失敗を保持。 今回の通常HTTP取得と別web経路の観測は research/yaki-nagoya-20261104/source-observations.json。過去の取得失敗履歴とenabledを保持。"
     },
@@ -18676,11 +18700,17 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-10T10:03:25+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:56+09:00",
       "lastSuccessfulAt": "2026-12-10T10:03:25+00:00",
-      "lastResult": "success",
+      "lastResult": "access_limited",
       "resultSummary": "公式ポスター下段で年末年始の営業時間を確認。整理券の取り方・受付時刻は未確認。",
-      "lastFailure": null,
+      "lastFailure": {
+        "at": "2026-12-14T08:00:56+09:00",
+        "kind": "access_limited",
+        "httpStatus": 403,
+        "detail": "直接取得はHTTP 403。公式ページは検索取得で確認。",
+        "evidenceUrl": "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kawagoe/index.html"
+      },
       "note": "受付方法・時刻は別途主催者告知で確認。"
     },
     {
@@ -18693,11 +18723,17 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-10T10:03:25+00:00",
+      "lastAttemptAt": "2026-12-14T08:00:59+09:00",
       "lastSuccessfulAt": "2026-12-10T10:03:25+00:00",
-      "lastResult": "success",
+      "lastResult": "access_limited",
       "resultSummary": "専用ページを確認。整理券の取り方・受付時刻は未確認。",
-      "lastFailure": null,
+      "lastFailure": {
+        "at": "2026-12-14T08:00:59+09:00",
+        "kind": "access_limited",
+        "httpStatus": 403,
+        "detail": "直接取得はHTTP 403。公式ページは検索取得で確認。",
+        "evidenceUrl": "https://chiikawa-info.jp/p26/muchauma-chiikawasushi/kyoto_tk/index.html"
+      },
       "note": "受付方法・時刻は別途主催者告知で確認。"
     },
     {
@@ -18727,10 +18763,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-10T08:06:00+09:00",
-      "lastSuccessfulAt": "2026-12-10T08:06:00+09:00",
+      "lastAttemptAt": "2026-12-14T08:00:59+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:00:59+09:00",
       "lastResult": "success",
-      "resultSummary": "ナガノ側の公式ページで営業時間と12/23～27の整理券配布を確認。取り方と時刻は続報待ち。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null,
       "note": "受付方法・時刻は別途主催者告知で確認。"
     },
@@ -18966,10 +19002,10 @@
       "cadence": "morning_evening",
       "enabled": true,
       "note": "公式告知。取得経路別の確認結果は夕方の記録参照。",
-      "lastAttemptAt": null,
-      "lastSuccessfulAt": null,
-      "lastResult": "not_checked",
-      "resultSummary": null,
+      "lastAttemptAt": "2026-12-14T08:01:01+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:01:01+09:00",
+      "lastResult": "success",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null
     },
     {
@@ -19000,10 +19036,10 @@
       "cadence": "morning_evening",
       "enabled": true,
       "note": "公式告知。取得経路別の確認結果は夕方の記録参照。",
-      "lastAttemptAt": null,
-      "lastSuccessfulAt": null,
-      "lastResult": "not_checked",
-      "resultSummary": null,
+      "lastAttemptAt": "2026-12-14T08:01:00+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:01:00+09:00",
+      "lastResult": "success",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null
     },
     {
@@ -19102,10 +19138,10 @@
       "cadence": "morning_evening",
       "enabled": true,
       "note": "原文または公開索引で確認。直接取得と索引を区別。",
-      "lastAttemptAt": "2026-12-13T07:59:57+09:00",
-      "lastSuccessfulAt": "2026-12-13T07:59:57+09:00",
+      "lastAttemptAt": "2026-12-14T08:01:00+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:01:00+09:00",
       "lastResult": "success",
-      "resultSummary": "12月14日18:00受付開始予定は現行と一致。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
       "lastFailure": null
     },
     {
@@ -19340,10 +19376,112 @@
       "cadence": "morning_evening",
       "enabled": true,
       "note": "research/dec13-evening-source-observations.json",
-      "lastAttemptAt": "2026-12-13T18:59:24+09:00",
-      "lastSuccessfulAt": "2026-12-13T18:59:24+09:00",
+      "lastAttemptAt": "2026-12-14T08:00:59+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:00:59+09:00",
       "lastResult": "success",
-      "resultSummary": "12月18日の新商品案内を確認。店舗整理券の受付時間は未確認。",
+      "resultSummary": "公式ページを取得し、現行掲載と照合。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec14-am-chiikawaland-shinsaibashi",
+      "name": "chiikawaland-shinsaibashi 店舗公式案内",
+      "url": "https://x.com/chiikawa_land/status/2132091420202905702",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec14-morning-source-observations.json",
+      "lastAttemptAt": "2026-12-14T08:03:50+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:03:50+09:00",
+      "lastResult": "success",
+      "resultSummary": "9:00頃、店舗の入店整理券",
+      "lastFailure": null
+    },
+    {
+      "id": "dec14-am-chiikawaland-yokohama",
+      "name": "chiikawaland-yokohama 店舗公式案内",
+      "url": "https://x.com/chiikawa_land/status/2132051769207275701",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec14-morning-source-observations.json",
+      "lastAttemptAt": "2026-12-14T08:03:50+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:03:50+09:00",
+      "lastResult": "success",
+      "resultSummary": "9:30、クリニック第2弾コーナーのみ",
+      "lastFailure": null
+    },
+    {
+      "id": "dec14-am-chiikawaland-ikebukuro",
+      "name": "chiikawaland-ikebukuro 店舗公式案内",
+      "url": "https://x.com/chiikawa_land/status/2132086136638218345",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec14-morning-source-observations.json",
+      "lastAttemptAt": "2026-12-14T08:03:50+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:03:50+09:00",
+      "lastResult": "success",
+      "resultSummary": "14:00まで事前抽選、以後もクリニック第2弾コーナーは当日の整理券制",
+      "lastFailure": null
+    },
+    {
+      "id": "dec14-am-chiikawaland-kanazawa",
+      "name": "chiikawaland-kanazawa 店舗公式案内",
+      "url": "https://x.com/chiikawa_land/status/2132074377588113480",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec14-morning-source-observations.json",
+      "lastAttemptAt": "2026-12-14T08:03:50+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:03:50+09:00",
+      "lastResult": "success",
+      "resultSummary": "開店前の列、混雑時のみ整理券",
+      "lastFailure": null
+    },
+    {
+      "id": "dec14-am-chiikawaland-osaka-umeda",
+      "name": "chiikawaland-osaka-umeda 店舗公式案内",
+      "url": "https://x.com/chiikawa_land/status/2132086703238349275",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec14-morning-source-observations.json",
+      "lastAttemptAt": "2026-12-14T08:03:50+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:03:50+09:00",
+      "lastResult": "success",
+      "resultSummary": "12/14–16の事前予約者。A1–A40は9:50まで",
+      "lastFailure": null
+    },
+    {
+      "id": "dec14-am-chiikawa-muchaphoto-2026-12-19-aeon-kobe-kita",
+      "name": "イオンモール神戸北 イベント公式案内",
+      "url": "https://kobekita.aeonmall.jp/event/8cc86691-efd0-47b2-b709-93bdb95473e6",
+      "kind": "venue",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec14-morning-source-observations.json",
+      "lastAttemptAt": "2026-12-14T08:03:50+09:00",
+      "lastSuccessfulAt": "2026-12-14T08:03:50+09:00",
+      "lastResult": "success",
+      "resultSummary": "さざんかコートで撮影会とARラリー。参加券と景品引換券は9:00に専門店街1F E入口で配布。",
       "lastFailure": null
     }
   ]
