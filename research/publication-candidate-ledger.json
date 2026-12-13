@@ -34196,7 +34196,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-13",
-      "publishedAt": null,
+      "publishedAt": "2026-12-13T08:07:10+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34207,7 +34207,7 @@
       "listingIds": [
         "chiikawa-muchaphoto-2026-12-12-aeon-kumiyama"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34218,8 +34218,8 @@
         }
       ],
       "decision": "会期経過後に履歴へ移動。",
-      "nextCheck": "公開後に表示を確認。",
-      "recheckDueAt": "2026-12-13"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec13-am-qlia-bonbon-chiikawa-3-20261207",
@@ -34236,7 +34236,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-07T12:00:00+09:00",
       "reflectDueAt": "2026-12-13",
-      "publishedAt": null,
+      "publishedAt": "2026-12-13T08:07:10+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34247,7 +34247,7 @@
       "listingIds": [
         "qlia-bonbon-chiikawa-3-20261207"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34258,8 +34258,8 @@
         }
       ],
       "decision": "一般の抽選告知を履歴へ移動。",
-      "nextCheck": "公開後に表示を確認。",
-      "recheckDueAt": "2026-12-13"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec13-am-gourmandise-chiikawa-powattomo-2027-03",
@@ -34276,7 +34276,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-11",
       "reflectDueAt": "2026-12-13",
-      "publishedAt": null,
+      "publishedAt": "2026-12-13T08:07:10+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34287,7 +34287,7 @@
       "listingIds": [
         "gourmandise-chiikawa-powattomo-2027-03"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34298,8 +34298,8 @@
         }
       ],
       "decision": "公式通販の予約を掲載。発売日の日付・予約期限は推定しない。",
-      "nextCheck": "公開後に表示を確認。",
-      "recheckDueAt": "2026-12-13"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec13-am-popup-2026-12-18-kintetsu-nara",
@@ -34317,7 +34317,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-13",
-      "publishedAt": null,
+      "publishedAt": "2026-12-13T08:07:10+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34328,7 +34328,7 @@
       "listingIds": [
         "popup-2026-12-18-kintetsu-nara"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -34345,7 +34345,127 @@
         }
       ],
       "decision": "2つの公式案内を区別して記載。オンラインへの置換・開店後の条件は断定しない。",
-      "nextCheck": "公開後に表示を確認。 来店前に主催者の続報を再確認。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec13-pm-chiikawaland-tokyo-station",
+      "title": "ちいかわらんど東京駅店 年末年始営業時間",
+      "kind": "listing_update",
+      "targetKey": "chiikawaland-tokyo-station",
+      "sourceIds": [
+        "dec13-pm-1e569498a548"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-13",
+      "eventStartsAt": "2026-12-31",
+      "eventEndsAt": "2027-01-03",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-13",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-tokyo-station"
+        ],
+        "note": "現行・履歴と照合済み。"
+      },
+      "listingIds": [
+        "chiikawaland-tokyo-station"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.tokyoeki-1bangai.co.jp/_statics_cms/news/261211/hour1.pdf#page=1",
+          "observedAt": "2026-12-13T18:59:24+09:00",
+          "summary": "店舗番号03-6665-9911の行。12月31日・1月2日は10:00～20:00、1月1日は10:00～18:00、1月3日は通常営業。",
+          "recordPath": "research/dec13-evening-source-observations.json"
+        }
+      ],
+      "decision": "年末年始の営業時間のみ更新。整理券は変更しない。",
+      "nextCheck": "公開後に表示を確認。",
+      "recheckDueAt": "2026-12-13"
+    },
+    {
+      "id": "dec13-pm-chiikawaland-harajuku",
+      "title": "ちいかわらんど原宿店 年末年始営業時間",
+      "kind": "listing_update",
+      "targetKey": "chiikawaland-harajuku",
+      "sourceIds": [
+        "dec13-pm-55dcda4e3fb0"
+      ],
+      "officialAnnouncedAt": "2026-12-07",
+      "discoveredAt": "2026-12-13",
+      "eventStartsAt": "2026-12-31",
+      "eventEndsAt": "2027-01-02",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-13",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-harajuku"
+        ],
+        "note": "現行・履歴と照合済み。"
+      },
+      "listingIds": [
+        "chiikawaland-harajuku"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://x.com/h_kiddyland/status/2129869206997045715",
+          "observedAt": "2026-12-13T18:59:24+09:00",
+          "summary": "12月31日は11:00～18:00、1月1日は休業、1月2日から通常営業。",
+          "recordPath": "research/dec13-evening-source-observations.json"
+        }
+      ],
+      "decision": "年末年始の営業時間のみ更新。整理券は変更しない。",
+      "nextCheck": "公開後に表示を確認。",
+      "recheckDueAt": "2026-12-13"
+    },
+    {
+      "id": "dec13-pm-bandai-chiikawa-omamori-heart-ramune-2026-12",
+      "title": "ちいかわ おまもりハートラムネ",
+      "kind": "new_listing",
+      "targetKey": "bandai-chiikawa-omamori-heart-ramune-2026-12",
+      "sourceIds": [
+        "dec13-pm-f01457700e2a"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-13",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-14",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-13",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "bandai-chiikawa-omamori-heart-ramune-2026-12"
+        ],
+        "note": "現行・履歴の重複を除外し、今回の新規掲載IDを照合。"
+      },
+      "listingIds": [
+        "bandai-chiikawa-omamori-heart-ramune-2026-12"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.sej.co.jp/products/a/item/320886",
+          "observedAt": "2026-12-13T18:59:24+09:00",
+          "summary": "全国で12月14日から順次発売。税込162円。店舗によって取り扱いが異なる。",
+          "recordPath": "research/dec13-evening-source-observations.json"
+        }
+      ],
+      "decision": "公式の発売日・価格・販売地域を掲載。",
+      "nextCheck": "公開後に表示を確認。",
       "recheckDueAt": "2026-12-13"
     }
   ]
