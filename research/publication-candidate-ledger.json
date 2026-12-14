@@ -34683,7 +34683,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-14",
-      "publishedAt": null,
+      "publishedAt": "2026-12-14T08:12:32+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34694,7 +34694,7 @@
       "listingIds": [
         "chiikawa-muchaphoto-2026-12-19-aeon-kobe-kita"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34705,7 +34705,174 @@
         }
       ],
       "decision": "さざんかコートで撮影会とARラリー。参加券と景品引換券は9:00に専門店街1F E入口で配布。",
-      "nextCheck": "公開後に表示を確認。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec14-pm-bandai-chiikawa-omamori-heart-ramune-2026-12",
+      "title": "おまもりハートラムネの販売先",
+      "kind": "listing_update",
+      "targetKey": "bandai-chiikawa-omamori-heart-ramune-2026-12:dec14-evening",
+      "sourceIds": [
+        "bandai-omamori-heart-ramune",
+        "dec13-pm-f01457700e2a"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-14",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "bandai-chiikawa-omamori-heart-ramune-2026-12"
+        ],
+        "note": "メーカーの販売先を追加。セブンの称号を販路の一つに修正。"
+      },
+      "listingIds": [
+        "bandai-chiikawa-omamori-heart-ramune-2026-12"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.bandai.co.jp/candy/products/2026/4570117933530000.html",
+          "observedAt": "2026-12-14T10:06:18.172Z",
+          "summary": "メーカーの販売先を追加。セブンの称号を販路の一つに修正。",
+          "recordPath": "research/dec14-evening-source-observations.json"
+        },
+        {
+          "url": "https://www.sej.co.jp/products/a/item/320886",
+          "observedAt": "2026-12-14T10:06:18.172Z",
+          "summary": "メーカーの販売先を追加。セブンの称号を販路の一つに修正。",
+          "recordPath": "research/dec14-evening-source-observations.json"
+        }
+      ],
+      "decision": "メーカーの販売先を追加。セブンの称号を販路の一つに修正。",
+      "nextCheck": "公開後の表示を確認。",
+      "recheckDueAt": "2026-12-14"
+    },
+    {
+      "id": "dec14-pm-bandai-chiikawa-yaa-gummy-2026-12",
+      "title": "アニメちいかわ ヤーッ!!グミ",
+      "kind": "new_listing",
+      "targetKey": "bandai-chiikawa-yaa-gummy-2026-12:dec14-evening",
+      "sourceIds": [
+        "bandai-anime-yaa-gummy"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-21",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "bandai-chiikawa-yaa-gummy-2026-12"
+        ],
+        "note": "現行・履歴とも重複なし。全国量販店向け食品として追加。"
+      },
+      "listingIds": [
+        "bandai-chiikawa-yaa-gummy-2026-12"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.bandai.co.jp/candy/products/2026/4570117933547000.html",
+          "observedAt": "2026-12-14T10:06:18.172Z",
+          "summary": "現行・履歴とも重複なし。全国量販店向け食品として追加。",
+          "recordPath": "research/dec14-evening-source-observations.json"
+        }
+      ],
+      "decision": "現行・履歴とも重複なし。全国量販店向け食品として追加。",
+      "nextCheck": "公開後の表示を確認。",
+      "recheckDueAt": "2026-12-14"
+    },
+    {
+      "id": "dec14-pm-chiikawa-park-tokyo",
+      "title": "ちいかわパーク 2月分の入場券",
+      "kind": "reservation_update",
+      "targetKey": "chiikawa-park-tokyo:dec14-evening",
+      "sourceIds": [
+        "chiikawa-park-ticket"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-15T12:00:00+09:00",
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-park-tokyo"
+        ],
+        "note": "毎月の先着販売規則から2月入場分の発売日時を明記。"
+      },
+      "listingIds": [
+        "chiikawa-park-tokyo"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://chiikawapark-tokyo.jp/ticket/",
+          "observedAt": "2026-12-14T10:06:18.172Z",
+          "summary": "毎月の先着販売規則から2月入場分の発売日時を明記。",
+          "recordPath": "research/dec14-evening-source-observations.json"
+        }
+      ],
+      "decision": "毎月の先着販売規則から2月入場分の発売日時を明記。",
+      "nextCheck": "公開後の表示を確認。",
+      "recheckDueAt": "2026-12-14"
+    },
+    {
+      "id": "dec14-pm-popup-2026-12-18-sogo-omiya",
+      "title": "そごう大宮の購入特典と整理券",
+      "kind": "listing_update",
+      "targetKey": "popup-2026-12-18-sogo-omiya:dec14-evening",
+      "sourceIds": [
+        "dec13-am-5b5f510a2017"
+      ],
+      "officialAnnouncedAt": "2026-12-14",
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2027-01-12",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-14",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-18-sogo-omiya"
+        ],
+        "note": "会場発表の購入特典を追記。整理券の取得方法・受付時刻は未発表。"
+      },
+      "listingIds": [
+        "popup-2026-12-18-sogo-omiya"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.sogo-seibu.jp/omiya/topics/chiikawa-2612",
+          "observedAt": "2026-12-14T10:06:18.172Z",
+          "summary": "会場発表の購入特典を追記。整理券の取得方法・受付時刻は未発表。",
+          "recordPath": "research/dec14-evening-source-observations.json"
+        }
+      ],
+      "decision": "会場発表の購入特典を追記。整理券の取得方法・受付時刻は未発表。",
+      "nextCheck": "公開後の表示と整理券受付の続報を確認。",
       "recheckDueAt": "2026-12-14"
     }
   ]
