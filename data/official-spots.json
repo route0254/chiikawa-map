@@ -2334,23 +2334,50 @@
     "endDate": "2027-01-12",
     "hoursText": "10:00～19:00／1月2日 9:30～18:30／最終日 17:00閉場",
     "closedDaysText": "1月1日は休館",
-    "hoursInfoUrl": "https://chiikawa-info.jp/p26/pus_sgom/img/main_v12.jpg",
-    "hoursCheckedAt": "2026-12-05",
-    "reservationType": "unknown",
-    "reservationUrl": null,
+    "hoursInfoUrl": "https://www.sogo-seibu.jp/omiya/topics/chiikawa-2612",
+    "hoursCheckedAt": "2026-12-14",
+    "reservationType": "required",
+    "reservationUrl": "https://miniapp.line.me/2007306327-qpN4VkXk/event/AfSQTycnWmjtuE5gVq1V/booth/?eventID=AfSQTycnWmjtuE5gVq1V&secret=dcchpbq9io6g00bdrfhg",
     "defaultEntryType": "other",
     "crowdControlType": "numbered_ticket",
     "crowdControlCondition": "announced",
-    "entryNote": "12月18～20日は入場整理券を配布予定。そごう大宮店の案内にも整理券の記載がありますが、申込先・受付時刻は未発表です。混雑状況によりフリー入場へ切り替わる場合があります。",
+    "entryNote": "12月18〜20日は対象期間中1人1回。12:30までの入場枠は来店前日19:00、13:00以降の入場枠は各回の1時間前から受付。整理券は表示の入場開始時刻から1時間有効で、30分ごとの入れ替え制です。入場時はLINEの整理券画面（スクリーンショット不可）と顔写真付きの本人確認書類が必要です。10:00〜10:30の整理券を持ち、9:45までに到着する方は、1階の駅側正面入口に整理券番号順にお並びください。混雑状況によりフリー入場に切り替わる場合があります。",
     "entryInfoUrl": "https://www.sogo-seibu.jp/omiya/topics/chiikawa-2612",
     "entryInfoCheckedAt": "2026-12-14",
     "lat": 35.904758,
     "lng": 139.62207,
     "address": "埼玉県さいたま市大宮区桜木町1-6-2 そごう大宮店（7階 催事場）",
-    "description": "そごう大宮店 7階 催事場で開催する期間限定ショップです。購入特典は1会計につきステッカー1枚。税込2,200円以上の購入で専用ショッパー1枚（どちらもなくなり次第終了）。地図は施設の代表地点です。",
+    "description": "12月18日からマスコット・服・バッグなどを店頭販売。自転車のちいプラ2種は、そごう大宮店では12月25日から販売します。購入特典は1会計につきステッカー1枚、税込2,200円以上で専用ショッパー1枚（どちらもなくなり次第終了）。地図は施設の代表地点です。",
     "sourceUrl": "https://chiikawa-info.jp/p26/pus_sgom/",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E5%8C%BA%E6%A1%9C%E6%9C%A8%E7%94%BA1-6-2%20%E3%81%9D%E3%81%94%E3%81%86%E5%A4%A7%E5%AE%AE%E5%BA%97%EF%BC%887%E9%9A%8E%20%E5%82%AC%E4%BA%8B%E5%A0%B4%EF%BC%89",
-    "importantNotice": "12月18～20日は入場整理券を配布予定。申込先・受付時刻は公式Xの続報をご確認ください。"
+    "importantNotice": "12月18〜20日はLINEのデジタル入場整理券が必要です。初日12月18日の12:30までの入場枠は12月17日19:00受付開始。店頭で整理券は配りません。",
+    "saleSchedule": [
+      {
+        "label": "12/18（金） そごう大宮 店頭",
+        "items": [
+          "マスコットセット 福の神なくりまんじゅう・おかめ：3,080円",
+          "優しくなったうさぎとお守りセット：2,750円",
+          "ラバーストラップキーホルダー：全8種、各770円",
+          "ハーフジップスウェット：2種、各6,600円／Tシャツ：5種、各3,850円",
+          "トリオのミニリュック：5,500円／惑星ちいかわのショルダーバッグ：4,180円"
+        ]
+      },
+      {
+        "label": "12/25（金） そごう大宮 店頭",
+        "items": [
+          "ちいプラ ちいかわと自転車：1,650円",
+          "ちいプラ ハチワレと自転車：1,980円"
+        ],
+        "note": "ちいプラ2種は、そごう大宮の店頭では12月18日に販売・予約受付を行いません。"
+      },
+      {
+        "label": "12/18（金）11:00 通販の先行予約",
+        "items": [
+          "自転車のちいプラ2種は、ちいかわマーケット（公式通販）で先行予約。"
+        ],
+        "note": "そごう大宮の入場整理券や店頭販売とは別です。"
+      }
+    ]
   },
   {
     "id": "popup-2026-12-18-kintetsu-nara",

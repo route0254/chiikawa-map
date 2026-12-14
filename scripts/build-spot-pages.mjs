@@ -178,6 +178,22 @@ function createStructuredData(spot) {
   };
 }
 
+function renderSaleSchedule(spot) {
+  if (!spot.saleSchedule?.length) return "";
+  const entries = spot.saleSchedule.map(({ label, items, note }) => `            <div>
+              <dt>${escapeHtml(label)}</dt>
+              <dd><ul>${items.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>${note ? `<p>${escapeHtml(note)}</p>` : ""}</dd>
+            </div>`).join("\n");
+  return `          <section aria-labelledby="spot-sale-heading">
+            <h2 id="spot-sale-heading">何がいつ買える？</h2>
+            <dl class="spot-page-details">
+${entries}
+            </dl>
+            <p class="spot-page-note">価格は税込。掲載は主な新商品です。品切れ・購入制限は公式案内をご確認ください。${spot.sourceUrl ? ` <a href="${escapeHtml(spot.sourceUrl)}" target="_blank" rel="noopener noreferrer">公式の商品写真・案内 ↗</a>` : ""}</p>
+          </section>
+`;
+}
+
 function createPage(spot) {
   const title = spot.category === "official"
     ? `${spot.name}｜場所・期間・公式情報｜ちい活MAP`
@@ -213,8 +229,12 @@ function createPage(spot) {
   const evidenceLink = spot.category === "community" && spot.evidenceUrl
     ? `<a href="${escapeHtml(spot.evidenceUrl)}" target="_blank" rel="noopener noreferrer">掲載根拠を見る ↗</a>`
     : "";
+  const saleSchedule = renderSaleSchedule(spot);
+  const ticketLink = saleSchedule && !spot.isArchive && spot.reservationUrl
+    ? `<br><a href="${escapeHtml(spot.reservationUrl)}" target="_blank" rel="noopener noreferrer">LINEで入場整理券を申し込む ↗</a>`
+    : "";
   const importantNotice = spot.importantNotice
-    ? `          <div class="spot-page-important-notice" role="note"><strong>⚠ ご来店前にご確認ください</strong>${escapeHtml(spot.importantNotice)}</div>\n`
+    ? `          <div class="spot-page-important-notice" role="note"><strong>⚠ ご来店前にご確認ください</strong>${escapeHtml(spot.importantNotice)}${ticketLink}</div>\n`
     : "";
   const externalMap = spot.mapUrl
     ? `<a href="${escapeHtml(spot.mapUrl)}" target="_blank" rel="noopener noreferrer">外部地図で開く ↗</a>`
@@ -288,7 +308,7 @@ ${evidenceBadgeLine}        </div>
       <div class="spot-page-content">
         <div>
           <p class="spot-page-description">${escapeHtml(spot.description || `${spot.name}のスポット情報です。`)}</p>
-${importantNotice}          <dl class="spot-page-details">
+${importantNotice}${saleSchedule}          <dl class="spot-page-details">
             ${detailRow("期間", formatPeriod(spot))}
             ${detailRow("営業時間", spot.hoursText)}
             ${detailRow("営業時間の確認日", spot.hoursCheckedAt)}

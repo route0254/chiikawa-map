@@ -59,10 +59,11 @@ const datasets = [
   {
     file: "data/official-spots.json",
     category: "official",
-    fields: [...commonFields, "additionalBrands"],
+    fields: [...commonFields, "additionalBrands", "saleSchedule"],
     optionalFields: [
       "importantNotice",
-      "additionalBrands"
+      "additionalBrands",
+      "saleSchedule"
     ],
     requiredStrings: [
       "id",
@@ -89,12 +90,14 @@ const datasets = [
     fields: [
       ...commonFields,
       "eventStatus",
-      "additionalBrands"
+      "additionalBrands",
+      "saleSchedule"
     ],
     optionalFields: [
       "eventStatus",
       "importantNotice",
-      "additionalBrands"
+      "additionalBrands",
+      "saleSchedule"
     ],
     requiredStrings: [
       "id",
@@ -453,7 +456,7 @@ function validateShape(dataset, spot, index) {
   }
 
   for (const [field, value] of Object.entries(spot)) {
-    if (numericFields.has(field) || field === "additionalBrands") {
+    if (numericFields.has(field) || field === "additionalBrands" || field === "saleSchedule") {
       continue;
     }
 
@@ -470,6 +473,21 @@ function validateShape(dataset, spot, index) {
   }
 
   return true;
+}
+
+function validateSaleSchedule(spot, location) {
+  if (!Object.hasOwn(spot, "saleSchedule")) return;
+  const schedule = spot.saleSchedule;
+  if (!Array.isArray(schedule) || schedule.length === 0 || schedule.some(row =>
+    !row || typeof row !== "object" ||
+    Object.keys(row).some(key => !["label", "items", "note"].includes(key)) ||
+    !isNonEmptyString(row.label) ||
+    !Array.isArray(row.items) || row.items.length === 0 ||
+    row.items.some(item => !isNonEmptyString(item)) ||
+    (row.note !== undefined && !isNonEmptyString(row.note))
+  )) {
+    addError(location, "saleSchedule は見出しと商品一覧を持つ配列である必要があります");
+  }
 }
 
 function validateRequiredFields(dataset, spot, location) {
@@ -866,6 +884,7 @@ for (const dataset of datasets) {
       location
     );
     validateUrls(spot, location);
+    validateSaleSchedule(spot, location);
   });
 }
 
