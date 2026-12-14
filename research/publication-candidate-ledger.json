@@ -34724,7 +34724,7 @@
       "releaseAt": "2026-12-14",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-14",
-      "publishedAt": null,
+      "publishedAt": "2026-12-14T19:14:00+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34735,7 +34735,7 @@
       "listingIds": [
         "bandai-chiikawa-omamori-heart-ramune-2026-12"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34752,8 +34752,8 @@
         }
       ],
       "decision": "メーカーの販売先を追加。セブンの称号を販路の一つに修正。",
-      "nextCheck": "公開後の表示を確認。",
-      "recheckDueAt": "2026-12-14"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec14-pm-bandai-chiikawa-yaa-gummy-2026-12",
@@ -34770,7 +34770,7 @@
       "releaseAt": "2026-12-21",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-14",
-      "publishedAt": null,
+      "publishedAt": "2026-12-14T19:14:00+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34781,7 +34781,7 @@
       "listingIds": [
         "bandai-chiikawa-yaa-gummy-2026-12"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34792,8 +34792,8 @@
         }
       ],
       "decision": "現行・履歴とも重複なし。全国量販店向け食品として追加。",
-      "nextCheck": "公開後の表示を確認。",
-      "recheckDueAt": "2026-12-14"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec14-pm-chiikawa-park-tokyo",
@@ -34810,7 +34810,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-15T12:00:00+09:00",
       "reflectDueAt": "2026-12-14",
-      "publishedAt": null,
+      "publishedAt": "2026-12-14T19:14:00+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34821,7 +34821,7 @@
       "listingIds": [
         "chiikawa-park-tokyo"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -34832,8 +34832,8 @@
         }
       ],
       "decision": "毎月の先着販売規則から2月入場分の発売日時を明記。",
-      "nextCheck": "公開後の表示を確認。",
-      "recheckDueAt": "2026-12-14"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec14-pm-popup-2026-12-18-sogo-omiya",
@@ -34850,7 +34850,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-14",
-      "publishedAt": null,
+      "publishedAt": "2026-12-14T19:14:00+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34861,7 +34861,7 @@
       "listingIds": [
         "popup-2026-12-18-sogo-omiya"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34872,8 +34872,255 @@
         }
       ],
       "decision": "会場発表の購入特典を追記。整理券の取得方法・受付時刻は未発表。",
-      "nextCheck": "公開後の表示と整理券受付の続報を確認。",
-      "recheckDueAt": "2026-12-14"
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec14-omiya-ticket-followup",
+      "title": "そごう大宮のLINE整理券・販売日程",
+      "kind": "reservation_update",
+      "targetKey": "popup-2026-12-18-sogo-omiya:dec15-morning",
+      "sourceIds": [
+        "dec13-am-5b5f510a2017"
+      ],
+      "officialAnnouncedAt": "2026-12-14",
+      "discoveredAt": "2026-12-14T19:32:00+09:00",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2027-01-12",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T19:00:00+09:00",
+      "reflectDueAt": "2026-12-15",
+      "publishedAt": "2026-12-14T19:48:43+09:00",
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-18-sogo-omiya"
+        ],
+        "note": "店頭12/18・12/25と通販12/18を分け、LINE受付、本人確認、開店前整列口を掲載。"
+      },
+      "listingIds": [
+        "popup-2026-12-18-sogo-omiya"
+      ],
+      "state": "published",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.sogo-seibu.jp/omiya/topics/chiikawa-2612",
+          "observedAt": "2026-12-14T19:32:00+09:00",
+          "summary": "店頭12/18・12/25と通販12/18を分け、LINE受付、本人確認、開店前整列口を掲載。",
+          "recordPath": null
+        }
+      ],
+      "decision": "店頭12/18・12/25と通販12/18を分け、LINE受付、本人確認、開店前整列口を掲載。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec15-am-narita-archive",
+      "title": "イオンモール成田の催事終了",
+      "kind": "listing_update",
+      "targetKey": "popup-2026-11-27-aeon-narita:dec15-morning",
+      "sourceIds": [
+        "official-popup-2026-11-27-aeon-narita"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-15T07:58:55+09:00",
+      "eventStartsAt": "2026-11-27",
+      "eventEndsAt": "2026-12-14",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-15",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-11-27-aeon-narita"
+        ],
+        "note": "主催者公式で12/14を最終日と確認し履歴へ移動。"
+      },
+      "listingIds": [
+        "popup-2026-11-27-aeon-narita"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://chiikawa-info.jp/p26/pus_anrt/",
+          "observedAt": "2026-12-15T07:58:55+09:00",
+          "summary": "主催者公式で12/14を最終日と確認し履歴へ移動。",
+          "recordPath": "research/dec15-morning-source-observations.json"
+        }
+      ],
+      "decision": "主催者公式で12/14を最終日と確認し履歴へ移動。",
+      "nextCheck": "公開後の表示を確認。",
+      "recheckDueAt": "2026-12-15"
+    },
+    {
+      "id": "dec15-am-seven-ehomaki",
+      "title": "セブン‐イレブン×ちいかわ 恵方巻（2027年）",
+      "kind": "new_listing",
+      "targetKey": "seven-eleven-chiikawa-ehomaki-2027:dec15-morning",
+      "sourceIds": [
+        "seven-ehomaki-2027"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-21T10:01:00+09:00",
+      "reflectDueAt": "2026-12-15",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "seven-eleven-chiikawa-ehomaki-2027"
+        ],
+        "note": "公開前に既存掲載との重複がないことを確認し、新規IDを採番。"
+      },
+      "listingIds": [
+        "seven-eleven-chiikawa-ehomaki-2027"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.sej.co.jp/products/ehomaki.html",
+          "observedAt": "2026-12-14",
+          "summary": "全国・数量限定2種の店頭と7NOWの受付開始、締切・受取を掲載。",
+          "recordPath": "research/dec15-morning-source-observations.json"
+        }
+      ],
+      "decision": "全国・数量限定2種の店頭と7NOWの受付開始、締切・受取を掲載。",
+      "nextCheck": "公開後の表示を確認。",
+      "recheckDueAt": "2026-12-15"
+    },
+    {
+      "id": "dec15-am-bandai-mirror",
+      "title": "バンダイ ちいかわ ホイップデコミラー",
+      "kind": "new_listing",
+      "targetKey": "bandai-chiikawa-whip-deco-mirror-2026-12:dec15-morning",
+      "sourceIds": [
+        "bandai-whip-deco-mirror"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-21",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-15",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "bandai-chiikawa-whip-deco-mirror-2026-12"
+        ],
+        "note": "公開前に既存掲載との重複がないことを確認し、新規IDを採番。"
+      },
+      "listingIds": [
+        "bandai-chiikawa-whip-deco-mirror-2026-12"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.bandai.co.jp/catalog/item.php?jan_cd=4543112280626000",
+          "observedAt": "2026-12-14",
+          "summary": "価格とメーカー発売日を掲載。売場は未発表。",
+          "recordPath": "research/dec15-morning-source-observations.json"
+        }
+      ],
+      "decision": "価格とメーカー発売日を掲載。売場は未発表。",
+      "nextCheck": "公開後の表示を確認。",
+      "recheckDueAt": "2026-12-15"
+    },
+    {
+      "id": "dec15-am-bandai-bookmark",
+      "title": "バンダイ ブックマークコレクション ちいかわ Vol.6",
+      "kind": "new_listing",
+      "targetKey": "bandai-chiikawa-bookmark-vol6-2026-12:dec15-morning",
+      "sourceIds": [
+        "bandai-bookmark-vol6",
+        "bandai-bookmark-file-vol4"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-14",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-21",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-15",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "bandai-chiikawa-bookmark-vol6-2026-12"
+        ],
+        "note": "公開前に既存掲載との重複がないことを確認し、新規IDを採番。"
+      },
+      "listingIds": [
+        "bandai-chiikawa-bookmark-vol6-2026-12"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.bandai.co.jp/catalog/item.php?jan_cd=4582770092813000",
+          "observedAt": "2026-12-14",
+          "summary": "しおりと別売りファイルの同日発売を掲載。売場は未発表。",
+          "recordPath": "research/dec15-morning-source-observations.json"
+        },
+        {
+          "url": "https://www.bandai.co.jp/catalog/item.php?jan_cd=4582770144420000",
+          "observedAt": "2026-12-14",
+          "summary": "しおりと別売りファイルの同日発売を掲載。売場は未発表。",
+          "recordPath": "research/dec15-morning-source-observations.json"
+        }
+      ],
+      "decision": "しおりと別売りファイルの同日発売を掲載。売場は未発表。",
+      "nextCheck": "公開後の表示を確認。",
+      "recheckDueAt": "2026-12-15"
+    },
+    {
+      "id": "dec15-am-land-christmas-card",
+      "title": "ちいかわらんど クリスマスカード（2026）",
+      "kind": "new_listing",
+      "targetKey": "chiikawaland-christmas-card-2026:dec15-morning",
+      "sourceIds": [
+        "chiikawaland-christmas-card-2026-sign"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-15T07:59:57+09:00",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-15",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawaland-christmas-card-2026"
+        ],
+        "note": "掲載前に現行・履歴との重複がないことを確認し新規IDを採番。"
+      },
+      "listingIds": [
+        "chiikawaland-christmas-card-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://chiikawa-info.jp/chiikawaland/harajuku/img/toku_261218.jpg?a2=",
+          "observedAt": "2026-12-15T07:59:57+09:00",
+          "summary": "12月18日から、ちいかわらんど16店で関連商品購入の方へ1人1会計1枚。カプセルトイ筐体は対象外。会計の合算・分割不可。なくなり次第終了。",
+          "recordPath": "research/dec15-morning-source-observations.json"
+        }
+      ],
+      "decision": "他の購入特典とは別に1件の告知として掲載し、常設16店と紐付け。",
+      "nextCheck": "公開後の表示を確認。",
+      "recheckDueAt": "2026-12-15"
     }
   ]
 }
