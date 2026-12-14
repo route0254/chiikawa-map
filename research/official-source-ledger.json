@@ -1760,10 +1760,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T09:59:12.477+00:00",
-      "lastSuccessfulAt": "2026-12-08T09:59:12.477+00:00",
+      "lastAttemptAt": "2026-12-14T10:06:18.172Z",
+      "lastSuccessfulAt": "2026-12-14T10:06:18.172Z",
       "lastResult": "success",
-      "resultSummary": "ページのHTTP応答を取得。確認範囲は巡回記録を参照。",
+      "resultSummary": "毎月15日12:00に2か月先の月の先着販売。",
       "lastFailure": null,
       "note": "10/12朝の個別一次情報の確認記録。再取得とは区別して観測根拠を保持する。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/27夕の経路別・部分/失敗/キャッシュ観測は research/evening-20261027/source-observations.json を参照。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。"
     },
@@ -19257,10 +19257,10 @@
       "cadence": "morning_evening",
       "enabled": true,
       "note": "research/dec13-morning-source-observations.json",
-      "lastAttemptAt": "2026-12-13T18:59:24+09:00",
-      "lastSuccessfulAt": "2026-12-13T18:59:24+09:00",
+      "lastAttemptAt": "2026-12-14T10:06:18.172Z",
+      "lastSuccessfulAt": "2026-12-14T10:06:18.172Z",
       "lastResult": "success",
-      "resultSummary": "整理券の配布を案内。開始時刻・申込先は未確認。",
+      "resultSummary": "特典と整理券の配布予定を確認。受付方法と時刻は記載なし。",
       "lastFailure": null
     },
     {
@@ -19342,10 +19342,10 @@
       "cadence": "morning_evening",
       "enabled": true,
       "note": "research/dec13-evening-source-observations.json",
-      "lastAttemptAt": "2026-12-13T18:59:24+09:00",
-      "lastSuccessfulAt": "2026-12-13T18:59:24+09:00",
+      "lastAttemptAt": "2026-12-14T10:06:18.172Z",
+      "lastSuccessfulAt": "2026-12-14T10:06:18.172Z",
       "lastResult": "success",
-      "resultSummary": "全国で12月14日から順次発売。税込162円。店舗によって取り扱いが異なる。",
+      "resultSummary": "12月14日から順次発売。",
       "lastFailure": null
     },
     {
@@ -19483,6 +19483,40 @@
       "lastResult": "success",
       "resultSummary": "さざんかコートで撮影会とARラリー。参加券と景品引換券は9:00に専門店街1F E入口で配布。",
       "lastFailure": null
+    },
+    {
+      "id": "bandai-omamori-heart-ramune",
+      "name": "バンダイ おまもりハートラムネ",
+      "url": "https://www.bandai.co.jp/candy/products/2026/4570117933530000.html",
+      "kind": "series",
+      "scope": [
+        "collaboration"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastFailure": null,
+      "note": "メーカー公式の商品情報。",
+      "lastAttemptAt": "2026-12-14T10:06:18.172Z",
+      "lastSuccessfulAt": "2026-12-14T10:06:18.172Z",
+      "lastResult": "success",
+      "resultSummary": "12月14日発売。全国量販店の菓子売場など。税込162円。"
+    },
+    {
+      "id": "bandai-anime-yaa-gummy",
+      "name": "バンダイ アニメちいかわ ヤーッ!!グミ",
+      "url": "https://www.bandai.co.jp/candy/products/2026/4570117933547000.html",
+      "kind": "series",
+      "scope": [
+        "collaboration"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastFailure": null,
+      "note": "メーカー公式の商品情報。",
+      "lastAttemptAt": "2026-12-14T10:06:18.172Z",
+      "lastSuccessfulAt": "2026-12-14T10:06:18.172Z",
+      "lastResult": "success",
+      "resultSummary": "12月21日発売。全国量販店の菓子売場など。税込270円。"
     }
   ]
 }
