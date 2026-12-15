@@ -34930,7 +34930,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-15",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T08:07:21+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34941,7 +34941,7 @@
       "listingIds": [
         "popup-2026-11-27-aeon-narita"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34952,8 +34952,8 @@
         }
       ],
       "decision": "主催者公式で12/14を最終日と確認し履歴へ移動。",
-      "nextCheck": "公開後の表示を確認。",
-      "recheckDueAt": "2026-12-15"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec15-am-seven-ehomaki",
@@ -34970,7 +34970,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-21T10:01:00+09:00",
       "reflectDueAt": "2026-12-15",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T08:07:21+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -34981,7 +34981,7 @@
       "listingIds": [
         "seven-eleven-chiikawa-ehomaki-2027"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -34992,8 +34992,8 @@
         }
       ],
       "decision": "全国・数量限定2種の店頭と7NOWの受付開始、締切・受取を掲載。",
-      "nextCheck": "公開後の表示を確認。",
-      "recheckDueAt": "2026-12-15"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec15-am-bandai-mirror",
@@ -35010,7 +35010,7 @@
       "releaseAt": "2026-12-21",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-15",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T08:07:21+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35021,7 +35021,7 @@
       "listingIds": [
         "bandai-chiikawa-whip-deco-mirror-2026-12"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -35032,8 +35032,8 @@
         }
       ],
       "decision": "価格とメーカー発売日を掲載。売場は未発表。",
-      "nextCheck": "公開後の表示を確認。",
-      "recheckDueAt": "2026-12-15"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec15-am-bandai-bookmark",
@@ -35051,7 +35051,7 @@
       "releaseAt": "2026-12-21",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-15",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T08:07:21+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35062,7 +35062,7 @@
       "listingIds": [
         "bandai-chiikawa-bookmark-vol6-2026-12"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -35079,8 +35079,8 @@
         }
       ],
       "decision": "しおりと別売りファイルの同日発売を掲載。売場は未発表。",
-      "nextCheck": "公開後の表示を確認。",
-      "recheckDueAt": "2026-12-15"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec15-am-land-christmas-card",
@@ -35097,7 +35097,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-15",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T08:07:21+09:00",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35108,7 +35108,7 @@
       "listingIds": [
         "chiikawaland-christmas-card-2026"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -35119,7 +35119,145 @@
         }
       ],
       "decision": "他の購入特典とは別に1件の告知として掲載し、常設16店と紐付け。",
-      "nextCheck": "公開後の表示を確認。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec15-pm-ramen-ikebukuro",
+      "title": "ちいかわラーメン 豚 池袋PARCO 年末年始の待機列整理券",
+      "kind": "listing_update",
+      "targetKey": "ramen-buta-ikebukuro:2026-12-26-reservation",
+      "sourceIds": [
+        "dec15-pm-ramen-livepocket-ikebukuro"
+      ],
+      "officialAnnouncedAt": "2026-12-10",
+      "discoveredAt": "2026-12-15T15:00:00+09:00",
+      "eventStartsAt": "2026-12-26",
+      "eventEndsAt": "2027-01-31",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-11T12:00:00+09:00",
+      "reflectDueAt": "2026-12-15",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "ramen-buta-ikebukuro"
+        ],
+        "note": "既存の店舗案内を更新。"
+      },
+      "listingIds": [
+        "ramen-buta-ikebukuro"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawaramenSP/status/2130892935768252703",
+          "observedAt": "2026-12-15T15:00:00+09:00",
+          "summary": "12月10日の店舗告知。12月26日～1月31日分の先着受付は12月11日12:00から各日2日前まで。",
+          "recordPath": "research/dec15-evening-source-observations.json"
+        },
+        {
+          "url": "https://livepocket.jp/t/chiikawaramen_ikebukuro",
+          "observedAt": "2026-12-15T19:07:21+09:00",
+          "summary": "予約一覧の全3ページで12月26日と1月31日の掲載を確認。年始の未掲載日は営業日・休業日とは別扱い。",
+          "recordPath": "research/dec15-evening-source-observations.json"
+        }
+      ],
+      "decision": "店舗別予約ページへリンクし、受付期間と従来の入店ルールを区別。",
+      "nextCheck": "公開後に店舗ページと地図用データを照合。",
+      "recheckDueAt": "2026-12-15"
+    },
+    {
+      "id": "dec15-pm-ramen-shibuya",
+      "title": "ちいかわラーメン 豚 渋谷PARCO 年末年始の待機列整理券",
+      "kind": "listing_update",
+      "targetKey": "ramen-buta-shibuya:2026-12-26-reservation",
+      "sourceIds": [
+        "dec15-pm-ramen-livepocket-shibuya"
+      ],
+      "officialAnnouncedAt": "2026-12-10",
+      "discoveredAt": "2026-12-15T15:00:00+09:00",
+      "eventStartsAt": "2026-12-26",
+      "eventEndsAt": "2027-01-31",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-11T12:00:00+09:00",
+      "reflectDueAt": "2026-12-15",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "ramen-buta-shibuya"
+        ],
+        "note": "既存の店舗案内を更新。"
+      },
+      "listingIds": [
+        "ramen-buta-shibuya"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawaramenSB/status/2130892819539919296",
+          "observedAt": "2026-12-15T15:00:00+09:00",
+          "summary": "12月10日の店舗告知。12月26日～1月31日分の先着受付は12月11日12:00から各日2日前まで。",
+          "recordPath": "research/dec15-evening-source-observations.json"
+        },
+        {
+          "url": "https://livepocket.jp/t/chiikawaramen_shibuya",
+          "observedAt": "2026-12-15T19:07:21+09:00",
+          "summary": "予約一覧の全3ページで12月26日と1月31日の掲載を確認。年始の未掲載日は営業日・休業日とは別扱い。",
+          "recordPath": "research/dec15-evening-source-observations.json"
+        }
+      ],
+      "decision": "店舗別予約ページへリンクし、受付期間と従来の入店ルールを区別。",
+      "nextCheck": "公開後に店舗ページと地図用データを照合。",
+      "recheckDueAt": "2026-12-15"
+    },
+    {
+      "id": "dec15-pm-ramen-shinsaibashi",
+      "title": "ちいかわラーメン 豚 心斎橋PARCO 年末年始の待機列整理券",
+      "kind": "listing_update",
+      "targetKey": "ramen-buta-shinsaibashi:2026-12-26-reservation",
+      "sourceIds": [
+        "dec15-pm-ramen-livepocket-shinsaibashi"
+      ],
+      "officialAnnouncedAt": "2026-12-10",
+      "discoveredAt": "2026-12-15T15:00:00+09:00",
+      "eventStartsAt": "2026-12-26",
+      "eventEndsAt": "2027-01-31",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-11T12:00:00+09:00",
+      "reflectDueAt": "2026-12-15",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "ramen-buta-shinsaibashi"
+        ],
+        "note": "既存の店舗案内を更新。"
+      },
+      "listingIds": [
+        "ramen-buta-shinsaibashi"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawaramenSH/status/2130893767934931430",
+          "observedAt": "2026-12-15T15:00:00+09:00",
+          "summary": "12月10日の店舗告知。12月26日～1月31日分の先着受付は12月11日12:00から各日2日前まで。",
+          "recordPath": "research/dec15-evening-source-observations.json"
+        },
+        {
+          "url": "https://livepocket.jp/t/chiikawaramen_shinsaibashi",
+          "observedAt": "2026-12-15T19:07:21+09:00",
+          "summary": "予約一覧の全3ページで12月26日と1月31日の掲載を確認。年始の未掲載日は営業日・休業日とは別扱い。",
+          "recordPath": "research/dec15-evening-source-observations.json"
+        }
+      ],
+      "decision": "店舗別予約ページへリンクし、受付期間と従来の入店ルールを区別。",
+      "nextCheck": "公開後に店舗ページと地図用データを照合。",
       "recheckDueAt": "2026-12-15"
     }
   ]
