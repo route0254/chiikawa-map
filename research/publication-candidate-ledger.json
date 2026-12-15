@@ -35259,6 +35259,46 @@
       "decision": "店舗別予約ページへリンクし、受付期間と従来の入店ルールを区別。",
       "nextCheck": "公開後に店舗ページと地図用データを照合。",
       "recheckDueAt": "2026-12-15"
+    },
+    {
+      "id": "dec15-pm-nagano-jr-omiya",
+      "title": "ナガノマーケット POP UP SHOP JR大宮駅",
+      "kind": "new_listing",
+      "targetKey": "nagano-market-popup-2026-12-30-jr-omiya",
+      "sourceIds": [
+        "nagano-market-popup-2026-12-30-jr-omiya-event-page"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-15T19:11:21+09:00",
+      "eventStartsAt": "2026-12-30",
+      "eventEndsAt": "2027-01-07",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-15",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-market-popup-2026-12-30-jr-omiya"
+        ],
+        "note": "重複なしを確認し、新規採番してこの版の生成データへ追加。そごう大宮・過去開催とは別。"
+      },
+      "listingIds": [
+        "nagano-market-popup-2026-12-30-jr-omiya"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://nagano-info.jp/popupshop/jr_omiya/index.html",
+          "observedAt": "2026-12-15T19:11:21+09:00",
+          "summary": "主催者公式で開催期間、改札外の西口会場、営業時間、初日の整理券と購入特典を確認。整理券受付の方法・時刻は未発表。",
+          "recordPath": "research/dec15-omiya-nagano-source-observations.json"
+        }
+      ],
+      "decision": "主催者公式で開催期間、改札外の西口会場、営業時間、初日の整理券と購入特典を確認。整理券受付の方法・時刻は未発表。",
+      "nextCheck": "公開確認後、初日の整理券の受付方法・時刻の公式続報を確認。",
+      "recheckDueAt": "2026-12-16"
     }
   ]
 }
