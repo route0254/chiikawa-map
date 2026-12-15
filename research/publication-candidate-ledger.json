@@ -35137,7 +35137,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-11T12:00:00+09:00",
       "reflectDueAt": "2026-12-15",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T10:16:09.273Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35148,7 +35148,7 @@
       "listingIds": [
         "ramen-buta-ikebukuro"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -35165,8 +35165,8 @@
         }
       ],
       "decision": "店舗別予約ページへリンクし、受付期間と従来の入店ルールを区別。",
-      "nextCheck": "公開後に店舗ページと地図用データを照合。",
-      "recheckDueAt": "2026-12-15"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec15-pm-ramen-shibuya",
@@ -35183,7 +35183,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-11T12:00:00+09:00",
       "reflectDueAt": "2026-12-15",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T10:16:09.273Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35194,7 +35194,7 @@
       "listingIds": [
         "ramen-buta-shibuya"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -35211,8 +35211,8 @@
         }
       ],
       "decision": "店舗別予約ページへリンクし、受付期間と従来の入店ルールを区別。",
-      "nextCheck": "公開後に店舗ページと地図用データを照合。",
-      "recheckDueAt": "2026-12-15"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec15-pm-ramen-shinsaibashi",
@@ -35229,7 +35229,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-11T12:00:00+09:00",
       "reflectDueAt": "2026-12-15",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T10:16:09.273Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35240,7 +35240,7 @@
       "listingIds": [
         "ramen-buta-shinsaibashi"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -35257,8 +35257,8 @@
         }
       ],
       "decision": "店舗別予約ページへリンクし、受付期間と従来の入店ルールを区別。",
-      "nextCheck": "公開後に店舗ページと地図用データを照合。",
-      "recheckDueAt": "2026-12-15"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec15-pm-nagano-jr-omiya",
@@ -35275,7 +35275,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-15",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T10:21:07.795Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35286,7 +35286,7 @@
       "listingIds": [
         "nagano-market-popup-2026-12-30-jr-omiya"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "normal",
       "evidence": [
         {
@@ -35297,7 +35297,133 @@
         }
       ],
       "decision": "主催者公式で開催期間、改札外の西口会場、営業時間、初日の整理券と購入特典を確認。整理券受付の方法・時刻は未発表。",
-      "nextCheck": "公開確認後、初日の整理券の受付方法・時刻の公式続報を確認。",
+      "nextCheck": "初日の整理券の受付方法・時刻の公式続報を確認。",
+      "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec16-9090-domestic-secondary",
+      "title": "9090×ちいかわ 国内4会場の二次先着と同伴条件",
+      "kind": "reservation_update",
+      "targetKey": "9090-chiikawa-2027-2:companions",
+      "sourceIds": [
+        "9090-chiikawa-2-official"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-15T22:58:11Z",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T13:00:00+09:00",
+      "reflectDueAt": "2026-12-16",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "9090-chiikawa-2-shibuya",
+          "9090-chiikawa-2-shinsaibashi",
+          "9090-chiikawa-2-fukuoka",
+          "9090-chiikawa-2-nagoya"
+        ],
+        "note": "同一企画の既存掲載を更新。"
+      },
+      "listingIds": [
+        "9090-chiikawa-2-shibuya",
+        "9090-chiikawa-2-shinsaibashi",
+        "9090-chiikawa-2-fukuoka",
+        "9090-chiikawa-2-nagoya"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://yz-store.com/pages/9090-chiikawa",
+          "observedAt": "2026-12-15T22:58:11Z",
+          "summary": "Organizer confirms conditional second round, free choice of available venue/date/time, and companion restrictions.",
+          "recordPath": "research/dec16-morning-source-observations.json"
+        }
+      ],
+      "decision": "Organizer confirms conditional second round, free choice of available venue/date/time, and companion restrictions.",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-16"
+    },
+    {
+      "id": "dec16-cha-muuu-no-onsite-sales",
+      "title": "Cha-muuu 表参道 会場販売なし",
+      "kind": "listing_update",
+      "targetKey": "cha-muuu-2026-12-18-zerobase-omotesando:sales",
+      "sourceIds": [
+        "dec16-cha-muuu-organizer-release"
+      ],
+      "officialAnnouncedAt": "2026-12-14T14:00:00+09:00",
+      "discoveredAt": "2026-12-15T22:58:11Z",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-27",
+      "releaseAt": "2026-12-18",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-16",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "cha-muuu-2026-12-18-zerobase-omotesando"
+        ],
+        "note": "同一企画の既存掲載を更新。"
+      },
+      "listingIds": [
+        "cha-muuu-2026-12-18-zerobase-omotesando"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000002.000193449.html",
+          "observedAt": "2026-12-15T22:58:11Z",
+          "summary": "Organizer confirms exhibition/try-on only at venue, no in-person sale; EC from December 18 and three Chiikawa bases at 4,500 yen each.",
+          "recordPath": "research/dec16-morning-source-observations.json"
+        }
+      ],
+      "decision": "Organizer confirms exhibition/try-on only at venue, no in-person sale; EC from December 18 and three Chiikawa bases at 4,500 yen each.",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-16"
+    },
+    {
+      "id": "dec16-parade-clinic-drawstring",
+      "title": "ちいかわクリニック 巾着ポーチ",
+      "kind": "new_listing",
+      "targetKey": "parade-chiikawa-clinic-drawstring-pouch-2026-12",
+      "sourceIds": [
+        "dec16-parade-clinic-drawstring-product"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-15T22:58:11Z",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-18",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-16",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "parade-chiikawa-clinic-drawstring-pouch-2026-12"
+        ],
+        "note": "公開データと照合。新規商品、販売ピンは追加しない。"
+      },
+      "listingIds": [
+        "parade-chiikawa-clinic-drawstring-pouch-2026-12"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.parade-inc.net/products/c261205",
+          "observedAt": "2026-12-15T22:58:11Z",
+          "summary": "Direct HTTP 503; separate indexed manufacturer result supplied full product details: 12/18 rolling, 5 variants, 500 yen, clinic POP UP and national capsule machines.",
+          "recordPath": "research/dec16-morning-source-observations.json"
+        }
+      ],
+      "decision": "Direct HTTP 503; separate indexed manufacturer result supplied full product details: 12/18 rolling, 5 variants, 500 yen, clinic POP UP and national capsule machines.",
+      "nextCheck": "公開後にサイトを照合。",
       "recheckDueAt": "2026-12-16"
     }
   ]
