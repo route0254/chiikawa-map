@@ -35315,7 +35315,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-17T13:00:00+09:00",
       "reflectDueAt": "2026-12-16",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T23:04:57.178Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35332,7 +35332,7 @@
         "9090-chiikawa-2-fukuoka",
         "9090-chiikawa-2-nagoya"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -35343,8 +35343,8 @@
         }
       ],
       "decision": "Organizer confirms conditional second round, free choice of available venue/date/time, and companion restrictions.",
-      "nextCheck": "公開後にサイトを照合。",
-      "recheckDueAt": "2026-12-16"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec16-cha-muuu-no-onsite-sales",
@@ -35361,7 +35361,7 @@
       "releaseAt": "2026-12-18",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-16",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T23:04:57.178Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35372,7 +35372,7 @@
       "listingIds": [
         "cha-muuu-2026-12-18-zerobase-omotesando"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -35383,8 +35383,8 @@
         }
       ],
       "decision": "Organizer confirms exhibition/try-on only at venue, no in-person sale; EC from December 18 and three Chiikawa bases at 4,500 yen each.",
-      "nextCheck": "公開後にサイトを照合。",
-      "recheckDueAt": "2026-12-16"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec16-parade-clinic-drawstring",
@@ -35401,7 +35401,7 @@
       "releaseAt": "2026-12-18",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-16",
-      "publishedAt": null,
+      "publishedAt": "2026-12-15T23:04:57.178Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35412,7 +35412,7 @@
       "listingIds": [
         "parade-chiikawa-clinic-drawstring-pouch-2026-12"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -35423,6 +35423,246 @@
         }
       ],
       "decision": "Direct HTTP 503; separate indexed manufacturer result supplied full product details: 12/18 rolling, 5 variants, 500 yen, clinic POP UP and national capsule machines.",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec16-pm-mini-opening-tickets",
+      "title": "大丸東京ベーカリーmini初日の整理券",
+      "kind": "reservation_update",
+      "targetKey": "chiikawa-bakery-mini-daimaru-tokyo",
+      "sourceIds": [
+        "dec13-pm-9fe515c228b3"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T10:07:08Z",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-18T08:00:00+09:00",
+      "reflectDueAt": "2026-12-16",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-bakery-mini-daimaru-tokyo"
+        ],
+        "note": "現行スポットとコラボ一覧を照合。"
+      },
+      "listingIds": [
+        "chiikawa-bakery-mini-daimaru-tokyo"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://chiikawabakery.jp/information-mini/",
+          "observedAt": "2026-12-16T10:07:08Z",
+          "summary": "12/18は8:00からAirウェイト。呼び出し15分以内。",
+          "recordPath": "research/dec16-evening-source-observations.json"
+        }
+      ],
+      "decision": "12/18は8:00からAirウェイト。呼び出し15分以内。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-16"
+    },
+    {
+      "id": "dec16-pm-pocket-seibu-entry",
+      "title": "池袋のちいかわぽけっと専用入口",
+      "kind": "listing_update",
+      "targetKey": "chiikawa-pocket-5-seibu-ikebukuro",
+      "sourceIds": [
+        "dec16-pm-pocket-seibu"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T13:00:00+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-16",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-pocket-5-seibu-ikebukuro"
+        ],
+        "note": "現行スポットとコラボ一覧を照合。"
+      },
+      "listingIds": [
+        "chiikawa-pocket-5-seibu-ikebukuro"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.sogo-seibu.jp/ikebukuro/topics/chiikawa-pocket052026",
+          "observedAt": "2026-12-16T10:07:08Z",
+          "summary": "明治通り側1階専用入口。店内から直接入れない。",
+          "recordPath": "research/dec16-evening-source-observations.json"
+        }
+      ],
+      "decision": "明治通り側1階専用入口。店内から直接入れない。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-16"
+    },
+    {
+      "id": "dec16-pm-seven-ehomaki-app",
+      "title": "セブン恵方巻7NOW店頭受取割引",
+      "kind": "reservation_update",
+      "targetKey": "seven-eleven-chiikawa-ehomaki-2027",
+      "sourceIds": [
+        "dec16-pm-seven-ehomaki"
+      ],
+      "officialAnnouncedAt": "2026-12-15T11:00:00+09:00",
+      "discoveredAt": "2026-12-16T12:04:00+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-21T10:01:00+09:00",
+      "reflectDueAt": "2026-12-16",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "seven-eleven-chiikawa-ehomaki-2027"
+        ],
+        "note": "現行スポットとコラボ一覧を照合。"
+      },
+      "listingIds": [
+        "seven-eleven-chiikawa-ehomaki-2027"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://www.sej.co.jp/company/news_release/news/2026/202612151100.html",
+          "observedAt": "2026-12-16T10:07:08Z",
+          "summary": "2商品とも税抜50円引き。",
+          "recordPath": "research/dec16-evening-source-observations.json"
+        }
+      ],
+      "decision": "2商品とも税抜50円引き。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-16"
+    },
+    {
+      "id": "dec16-pm-takasaki-first-entry",
+      "title": "高崎髙島屋 初回入場の集合変更",
+      "kind": "listing_update",
+      "targetKey": "popup-2026-12-16-takasaki-takashimaya",
+      "sourceIds": [
+        "priority-four-1b6f0ffdf6c9"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T10:07:08Z",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-16",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-16-takasaki-takashimaya"
+        ],
+        "note": "現行スポットとコラボ一覧を照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-16-takasaki-takashimaya"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup",
+          "observedAt": "2026-12-16T10:07:08Z",
+          "summary": "10:10枠は1階東口玄関に9:50。",
+          "recordPath": "research/dec16-evening-source-observations.json"
+        }
+      ],
+      "decision": "10:10枠は1階東口玄関に9:50。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-16"
+    },
+    {
+      "id": "dec16-pm-kintetsu-nara-line",
+      "title": "近鉄奈良 LINE整理券",
+      "kind": "reservation_update",
+      "targetKey": "popup-2026-12-18-kintetsu-nara",
+      "sourceIds": [
+        "priority-four-1b6f0ffdf6c9"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T10:07:08Z",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T19:00:00+09:00",
+      "reflectDueAt": "2026-12-16",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-18-kintetsu-nara"
+        ],
+        "note": "現行スポットとコラボ一覧を照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-18-kintetsu-nara"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup",
+          "observedAt": "2026-12-16T10:07:08Z",
+          "summary": "12/18〜20のLINE受付。紙の案内との関係は未確認。",
+          "recordPath": "research/dec16-evening-source-observations.json"
+        }
+      ],
+      "decision": "12/18〜20のLINE受付。紙の案内との関係は未確認。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-16"
+    },
+    {
+      "id": "dec16-pm-popups-xmas",
+      "title": "ポップアップ11会場 クリスマスグッズ3種",
+      "kind": "new_listing",
+      "targetKey": "popup-christmas-goods-2026-12",
+      "sourceIds": [
+        "priority-four-1b6f0ffdf6c9"
+      ],
+      "officialAnnouncedAt": "2026-12-16",
+      "discoveredAt": "2026-12-16T10:07:08Z",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-18",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-16",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-christmas-goods-2026-12"
+        ],
+        "note": "現行スポットとコラボ一覧を照合。"
+      },
+      "listingIds": [
+        "popup-christmas-goods-2026-12"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup",
+          "observedAt": "2026-12-16T10:07:08Z",
+          "summary": "12/18から順次。京都は12/23から、沖縄は入荷次第。",
+          "recordPath": "research/dec16-evening-source-observations.json"
+        }
+      ],
+      "decision": "12/18から順次。京都は12/23から、沖縄は入荷次第。",
       "nextCheck": "公開後にサイトを照合。",
       "recheckDueAt": "2026-12-16"
     }
