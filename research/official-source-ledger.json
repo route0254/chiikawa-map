@@ -2637,18 +2637,18 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T09:59:24.549+00:00",
+      "lastAttemptAt": "2026-12-16T22:58:47Z",
       "lastSuccessfulAt": "2026-10-25T23:11:14.690Z",
       "lastResult": "access_limited",
-      "resultSummary": "直接取得に失敗。観測記録参照。",
+      "resultSummary": "銀座・心斎橋・札幌・梅田の入店整理券。会場・対象日ごとに受付条件を確認。",
       "lastFailure": {
-        "at": "2026-12-08T09:59:24.549+00:00",
         "kind": "access_limited",
-        "httpStatus": 403,
-        "detail": "HTTP Error 403: Forbidden",
-        "evidenceUrl": "https://x.com/nagano_mkt_shop"
+        "httpStatus": null,
+        "detail": "公式Xの投稿本文は索引経由で確認。直接取得成功としては記録しない。",
+        "evidenceUrl": "https://www.sotwe.com/nagano_mkt_shop",
+        "at": "2026-12-16T22:58:47Z"
       },
-      "note": "10/12提供済みの個別一次調査を取り込む。本文/画像の確認範囲を保持し、網羅を推定しない。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。 今回の経路別観測は research/morning-20261102/source-observations.json。既存enabled・過去成功・失敗履歴を保持。"
+      "note": "research/dec17-morning-source-observations.json"
     },
     {
       "id": "individual-chiikawaland-osaka-umeda",
@@ -6084,18 +6084,18 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-16T10:07:08Z",
+      "lastAttemptAt": "2026-12-16T22:58:47Z",
       "lastSuccessfulAt": "2026-10-24T23:01:27.716Z",
       "lastResult": "access_limited",
-      "resultSummary": "公式投稿の索引で高崎初回集合、奈良LINE受付、クリスマス3種の会場を確認。",
+      "resultSummary": "佐野新都市・下田・マルイ溝口の12/18〜20の追加入場整理券。",
       "lastFailure": {
-        "at": "2026-12-16T10:07:08Z",
         "kind": "access_limited",
-        "detail": "公式投稿の直接取得は不可。投稿の索引表示と関連公式案内を照合。",
-        "evidenceUrl": "https://x.com/chiikawa_popup",
-        "httpStatus": null
+        "httpStatus": null,
+        "detail": "公式Xの投稿本文は索引経由で確認。直接取得成功としては記録しない。",
+        "evidenceUrl": "https://www.sotwe.com/chiikawa_popup",
+        "at": "2026-12-16T22:58:47Z"
       },
-      "note": "2026-10-12の確認記録。HTML取得・画像の目視確認・SNS表示範囲を区別し、保存場所の異なる原画像は取得記録により照合する。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕に表示本文を確認。提示時刻は保存ファイル時刻由来のため、取得完了の実測時刻へ転記せず別観測として保全。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。"
+      "note": "research/dec17-morning-source-observations.json"
     },
     {
       "id": "priority-four-9660f8c42df7",
@@ -16906,12 +16906,12 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-08T09:59:21.301+00:00",
-      "lastSuccessfulAt": "2026-12-08T09:59:21.301+00:00",
+      "lastAttemptAt": "2026-12-16T22:58:47Z",
+      "lastSuccessfulAt": "2026-12-16T22:58:47Z",
       "lastResult": "success",
-      "resultSummary": "ページのHTTP応答を取得。確認範囲は巡回記録を参照。",
+      "resultSummary": "12/18〜20の梅田店舗整理券とフロア券を区別。",
       "lastFailure": null,
-      "note": "今回の根拠は research/nov12-clinic-lucua に記録。未確定の日時・受付状態は推測しない。 既知の最新公式観測は別記録。正確な取得完了時刻が不明のため、直接取得の履歴を書き換えない。"
+      "note": "research/dec17-morning-source-observations.json"
     },
     {
       "id": "chiikawa-popup-kyoto-west-20261126",
@@ -18414,12 +18414,12 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-16T10:07:08Z",
-      "lastSuccessfulAt": "2026-12-16T10:07:08Z",
+      "lastAttemptAt": "2026-12-16T23:02:12Z",
+      "lastSuccessfulAt": "2026-12-16T23:02:12Z",
       "lastResult": "success",
-      "resultSummary": "二次先着は空きがある場合のみ。会場ごとの空きは未確認。",
+      "resultSummary": "1次抽選の最終集計により12/17 13:00の2次先着は大阪・心斎橋の一部日程のみ。東京・名古屋・福岡は全枠定員に達し実施なし。",
       "lastFailure": null,
-      "note": "名古屋の休館日は 公式発表 https://prtimes.jp/main/html/rd/p/000000211.000034263.html に明記。"
+      "note": "research/dec17-morning-source-observations.json"
     },
     {
       "id": "tamanohikari-delivery-20261204",
@@ -18658,12 +18658,12 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-16T10:07:08Z",
-      "lastSuccessfulAt": "2026-12-16T10:07:08Z",
+      "lastAttemptAt": "2026-12-16T22:58:47Z",
+      "lastSuccessfulAt": "2026-12-16T22:58:47Z",
       "lastResult": "success",
-      "resultSummary": "整理券の配布予定を確認。受付方法と時刻の新情報なし。",
+      "resultSummary": "公式会場案内。受付方法・開始時刻の確定資料は確認できず。",
       "lastFailure": null,
-      "note": "受付方法・時刻は別途主催者告知で確認。"
+      "note": "research/dec17-morning-source-observations.json"
     },
     {
       "id": "chiikawa-sushi-2026-12-23-kyoto-takashimaya-event-page",
@@ -18675,12 +18675,12 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-15T19:07:21+09:00",
-      "lastSuccessfulAt": "2026-12-15T19:07:21+09:00",
+      "lastAttemptAt": "2026-12-16T22:58:47Z",
+      "lastSuccessfulAt": "2026-12-16T22:58:47Z",
       "lastResult": "success",
-      "resultSummary": "公式ページ本文を取得。確認内容は巡回記録参照。",
+      "resultSummary": "公式会場案内。受付方法・開始時刻の確定資料は確認できず。",
       "lastFailure": null,
-      "note": "受付方法・時刻は別途主催者告知で確認。"
+      "note": "research/dec17-morning-source-observations.json"
     },
     {
       "id": "popup-2026-12-23-kyoto-takashimaya-event-page",
@@ -18709,12 +18709,12 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-16T07:57:10+09:00",
-      "lastSuccessfulAt": "2026-12-16T07:57:10+09:00",
+      "lastAttemptAt": "2026-12-16T22:58:47Z",
+      "lastSuccessfulAt": "2026-12-16T22:58:47Z",
       "lastResult": "success",
-      "resultSummary": "公式本文を取得。research/dec16-morning-source-observations.json 参照。",
+      "resultSummary": "公式会場案内。受付方法・開始時刻の確定資料は確認できず。",
       "lastFailure": null,
-      "note": "受付方法・時刻は別途主催者告知で確認。"
+      "note": "research/dec17-morning-source-observations.json"
     },
     {
       "id": "ikebukuro-restaurant-lawson-dec2026",
@@ -19713,6 +19713,40 @@
       "lastAttemptAt": "2026-12-16T10:07:08Z",
       "lastResult": "success",
       "resultSummary": "7NOWの店頭受取予約は対象2品とも税抜50円引き。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec17-am-sega",
+      "name": "セガプラザ プライズD123541",
+      "url": "https://segaplaza.jp/prize/D123541/",
+      "kind": "series",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec17-morning-source-observations.json",
+      "lastSuccessfulAt": "2026-12-16T22:58:47Z",
+      "lastAttemptAt": "2026-12-16T22:58:47Z",
+      "lastResult": "success",
+      "resultSummary": "12/18から順次、ドームクッション全2種。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec17-am-nagano-card",
+      "name": "ナガノマーケット公式 梅田店",
+      "url": "https://nagano-info.jp/tenpo_nm/umeda/index.html",
+      "kind": "series",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec17-morning-source-observations.json",
+      "lastSuccessfulAt": "2026-12-16T22:58:47Z",
+      "lastAttemptAt": "2026-12-16T22:58:47Z",
+      "lastResult": "success",
+      "resultSummary": "12/18からクリスマスカード購入特典。国内常設4店とソウル・台北が対象。",
       "lastFailure": null
     }
   ]

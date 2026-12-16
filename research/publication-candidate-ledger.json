@@ -35441,7 +35441,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-18T08:00:00+09:00",
       "reflectDueAt": "2026-12-16",
-      "publishedAt": null,
+      "publishedAt": "2026-12-16T10:15:41.557Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35452,7 +35452,7 @@
       "listingIds": [
         "chiikawa-bakery-mini-daimaru-tokyo"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -35463,8 +35463,8 @@
         }
       ],
       "decision": "12/18は8:00からAirウェイト。呼び出し15分以内。",
-      "nextCheck": "公開後にサイトを照合。",
-      "recheckDueAt": "2026-12-16"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec16-pm-pocket-seibu-entry",
@@ -35481,7 +35481,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-16",
-      "publishedAt": null,
+      "publishedAt": "2026-12-16T10:15:41.557Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35492,7 +35492,7 @@
       "listingIds": [
         "chiikawa-pocket-5-seibu-ikebukuro"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -35503,8 +35503,8 @@
         }
       ],
       "decision": "明治通り側1階専用入口。店内から直接入れない。",
-      "nextCheck": "公開後にサイトを照合。",
-      "recheckDueAt": "2026-12-16"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec16-pm-seven-ehomaki-app",
@@ -35521,7 +35521,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-21T10:01:00+09:00",
       "reflectDueAt": "2026-12-16",
-      "publishedAt": null,
+      "publishedAt": "2026-12-16T10:15:41.557Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35532,7 +35532,7 @@
       "listingIds": [
         "seven-eleven-chiikawa-ehomaki-2027"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -35543,8 +35543,8 @@
         }
       ],
       "decision": "2商品とも税抜50円引き。",
-      "nextCheck": "公開後にサイトを照合。",
-      "recheckDueAt": "2026-12-16"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec16-pm-takasaki-first-entry",
@@ -35561,7 +35561,7 @@
       "releaseAt": null,
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-16",
-      "publishedAt": null,
+      "publishedAt": "2026-12-16T10:15:41.557Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35572,7 +35572,7 @@
       "listingIds": [
         "popup-2026-12-16-takasaki-takashimaya"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -35583,8 +35583,8 @@
         }
       ],
       "decision": "10:10枠は1階東口玄関に9:50。",
-      "nextCheck": "公開後にサイトを照合。",
-      "recheckDueAt": "2026-12-16"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec16-pm-kintetsu-nara-line",
@@ -35601,7 +35601,7 @@
       "releaseAt": null,
       "reservationOpensAt": "2026-12-17T19:00:00+09:00",
       "reflectDueAt": "2026-12-16",
-      "publishedAt": null,
+      "publishedAt": "2026-12-16T10:15:41.557Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35612,7 +35612,7 @@
       "listingIds": [
         "popup-2026-12-18-kintetsu-nara"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -35623,8 +35623,8 @@
         }
       ],
       "decision": "12/18〜20のLINE受付。紙の案内との関係は未確認。",
-      "nextCheck": "公開後にサイトを照合。",
-      "recheckDueAt": "2026-12-16"
+      "nextCheck": null,
+      "recheckDueAt": null
     },
     {
       "id": "dec16-pm-popups-xmas",
@@ -35641,7 +35641,7 @@
       "releaseAt": "2026-12-18",
       "reservationOpensAt": null,
       "reflectDueAt": "2026-12-16",
-      "publishedAt": null,
+      "publishedAt": "2026-12-16T10:15:41.557Z",
       "existingMatch": {
         "status": "matched",
         "ids": [
@@ -35652,7 +35652,7 @@
       "listingIds": [
         "popup-christmas-goods-2026-12"
       ],
-      "state": "ready",
+      "state": "published",
       "priority": "high",
       "evidence": [
         {
@@ -35663,8 +35663,417 @@
         }
       ],
       "decision": "12/18から順次。京都は12/23から、沖縄は入荷次第。",
+      "nextCheck": null,
+      "recheckDueAt": null
+    },
+    {
+      "id": "dec17-am-sano",
+      "title": "ちいかわPOP UP STORE イオンモール佐野新都市 追加整理券",
+      "kind": "reservation_update",
+      "targetKey": "popup-2026-12-11-aeon-sano-shintoshin",
+      "sourceIds": [
+        "priority-four-1b6f0ffdf6c9"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T22:58:47Z",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T19:00:00+09:00",
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-11-aeon-sano-shintoshin"
+        ],
+        "note": "現行スポット・履歴・コラボ一覧を照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-11-aeon-sano-shintoshin"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup",
+          "observedAt": "2026-12-16T22:58:47Z",
+          "summary": "12/18～20。初回12/17 19:00。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "12/18～20。初回12/17 19:00。",
       "nextCheck": "公開後にサイトを照合。",
-      "recheckDueAt": "2026-12-16"
+      "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec17-am-shimoda",
+      "title": "ちいかわPOP UP STORE イオンモール下田 追加整理券",
+      "kind": "reservation_update",
+      "targetKey": "popup-2026-12-11-aeon-shimoda",
+      "sourceIds": [
+        "priority-four-1b6f0ffdf6c9"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T22:58:47Z",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T19:00:00+09:00",
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-11-aeon-shimoda"
+        ],
+        "note": "現行スポット・履歴・コラボ一覧を照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-11-aeon-shimoda"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup",
+          "observedAt": "2026-12-16T22:58:47Z",
+          "summary": "12/18～20。初回12/17 19:00。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "12/18～20。初回12/17 19:00。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec17-am-mizonokuchi",
+      "title": "ちいかわPOP UP STORE マルイファミリー溝口 追加整理券",
+      "kind": "reservation_update",
+      "targetKey": "popup-2026-12-11-marui-mizonokuchi",
+      "sourceIds": [
+        "priority-four-1b6f0ffdf6c9"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T22:58:47Z",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T19:00:00+09:00",
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "popup-2026-12-11-marui-mizonokuchi"
+        ],
+        "note": "現行スポット・履歴・コラボ一覧を照合。"
+      },
+      "listingIds": [
+        "popup-2026-12-11-marui-mizonokuchi"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/chiikawa_popup",
+          "observedAt": "2026-12-16T22:58:47Z",
+          "summary": "12/18～20。初回12/17 19:00。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "12/18～20。初回12/17 19:00。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec17-am-ginza",
+      "title": "ナガノマーケット GINZA店 LINE入店整理券",
+      "kind": "reservation_update",
+      "targetKey": "nagano-market-ginza",
+      "sourceIds": [
+        "nagano-market-shop-x"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T22:58:47Z",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T19:00:00+09:00",
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-market-ginza"
+        ],
+        "note": "現行スポット・履歴・コラボ一覧を照合。"
+      },
+      "listingIds": [
+        "nagano-market-ginza"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/nagano_mkt_shop",
+          "observedAt": "2026-12-16T22:58:47Z",
+          "summary": "12月18～20日はLINE入店整理券を配布。18日分は17日19:00から全枠受付。19・20日分は当日、各回の1時間前から。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "12月18～20日はLINE入店整理券を配布。18日分は17日19:00から全枠受付。19・20日分は当日、各回の1時間前から。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec17-am-sapporo",
+      "title": "ナガノマーケット SAPPORO店 LINE入店整理券",
+      "kind": "reservation_update",
+      "targetKey": "nagano-market-sapporo",
+      "sourceIds": [
+        "nagano-market-shop-x"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T22:58:47Z",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-18",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T19:00:00+09:00",
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-market-sapporo"
+        ],
+        "note": "現行スポット・履歴・コラボ一覧を照合。"
+      },
+      "listingIds": [
+        "nagano-market-sapporo"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/nagano_mkt_shop",
+          "observedAt": "2026-12-16T22:58:47Z",
+          "summary": "12月18日はLINE入店整理券を配布。全枠が17日19:00から受付。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "12月18日はLINE入店整理券を配布。全枠が17日19:00から受付。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec17-am-shinsaibashi",
+      "title": "ナガノマーケット SHINSAIBASHI店 LINE入店整理券",
+      "kind": "reservation_update",
+      "targetKey": "nagano-market-shinsaibashi",
+      "sourceIds": [
+        "nagano-market-shop-x"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T22:58:47Z",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-18",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T19:00:00+09:00",
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-market-shinsaibashi"
+        ],
+        "note": "現行スポット・履歴・コラボ一覧を照合。"
+      },
+      "listingIds": [
+        "nagano-market-shinsaibashi"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/nagano_mkt_shop",
+          "observedAt": "2026-12-16T22:58:47Z",
+          "summary": "12月18日はLINE入店整理券を配布。全枠が17日19:00から受付。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "12月18日はLINE入店整理券を配布。全枠が17日19:00から受付。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec17-am-umeda",
+      "title": "ナガノマーケット UMEDA LINE入店整理券",
+      "kind": "reservation_update",
+      "targetKey": "nagano-market-umeda",
+      "sourceIds": [
+        "nagano-market-shop-x",
+        "lucua-south-entry-calendar"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T22:58:47Z",
+      "eventStartsAt": "2026-12-18",
+      "eventEndsAt": "2026-12-20",
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T19:00:00+09:00",
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-market-umeda"
+        ],
+        "note": "現行スポット・履歴・コラボ一覧を照合。"
+      },
+      "listingIds": [
+        "nagano-market-umeda"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://x.com/nagano_mkt_shop",
+          "observedAt": "2026-12-16T22:58:47Z",
+          "summary": "12月18～20日の店舗整理券はLINEで各日前日19:00から受付（初回12月17日19:00）。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "12月18～20日の店舗整理券はLINEで各日前日19:00から受付（初回12月17日19:00）。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec17-am-sega-dome",
+      "title": "ちいかわ プレミアムドームクッション（ラッコ＆古本屋）",
+      "kind": "new_listing",
+      "targetKey": "sega-chiikawa-dome-cushion-rakko-kofuruhonya-2026",
+      "sourceIds": [
+        "dec17-am-sega"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T22:58:47Z",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-18",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "sega-chiikawa-dome-cushion-rakko-kofuruhonya-2026"
+        ],
+        "note": "既存公開データに重複なし。候補の掲載先を今回の更新で追加。"
+      },
+      "listingIds": [
+        "sega-chiikawa-dome-cushion-rakko-kofuruhonya-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://segaplaza.jp/prize/D123541/",
+          "observedAt": "2026-12-16T22:58:47Z",
+          "summary": "12/18から順次。全2種。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "12/18から順次。全2種。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec17-am-nagano-card",
+      "title": "ナガノマーケット クリスマスカード（2026）",
+      "kind": "new_listing",
+      "targetKey": "nagano-market-christmas-card-2026",
+      "sourceIds": [
+        "dec17-am-nagano-card"
+      ],
+      "officialAnnouncedAt": null,
+      "discoveredAt": "2026-12-16T22:58:47Z",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": "2026-12-18",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "nagano-market-christmas-card-2026"
+        ],
+        "note": "既存公開データに重複なし。候補の掲載先を今回の更新で追加。"
+      },
+      "listingIds": [
+        "nagano-market-christmas-card-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://nagano-info.jp/tenpo_nm/umeda/index.html",
+          "observedAt": "2026-12-16T22:58:47Z",
+          "summary": "12/18から別企画の購入カード。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "12/18から別企画の購入カード。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec17-am-9090-osaka-only",
+      "title": "9090 二次先着は大阪のみ",
+      "kind": "reservation_update",
+      "targetKey": "9090-chiikawa-2027-2",
+      "sourceIds": [
+        "9090-chiikawa-2-official"
+      ],
+      "officialAnnouncedAt": "2026-12-16",
+      "discoveredAt": "2026-12-16T23:02:12Z",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T13:00:00+09:00",
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "9090-chiikawa-2-shibuya",
+          "9090-chiikawa-2-shinsaibashi",
+          "9090-chiikawa-2-fukuoka",
+          "9090-chiikawa-2-nagoya",
+          "9090-chiikawa-2027-2"
+        ],
+        "note": "国内4会場とコラボ一覧の既存情報。海外は対象外。"
+      },
+      "listingIds": [
+        "9090-chiikawa-2-shibuya",
+        "9090-chiikawa-2-shinsaibashi",
+        "9090-chiikawa-2-fukuoka",
+        "9090-chiikawa-2-nagoya",
+        "9090-chiikawa-2027-2"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://yz-store.com/pages/9090-chiikawa",
+          "observedAt": "2026-12-16T23:02:12Z",
+          "summary": "1次抽選の最終集計により12/17 13:00の2次先着は大阪・心斎橋の一部日程のみ。東京・名古屋・福岡は全枠定員に達し実施なし。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "1次抽選の最終集計により12/17 13:00の2次先着は大阪・心斎橋の一部日程のみ。東京・名古屋・福岡は全枠定員に達し実施なし。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-17"
     }
   ]
 }
