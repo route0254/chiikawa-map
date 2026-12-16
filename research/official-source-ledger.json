@@ -6084,16 +6084,16 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-10-27T23:00:13.230+00:00",
+      "lastAttemptAt": "2026-12-16T10:07:08Z",
       "lastSuccessfulAt": "2026-10-24T23:01:27.716Z",
       "lastResult": "access_limited",
-      "resultSummary": "須坂11/6-23発表は既存ID掲載済み。その他最新投稿は掲載済み会場、重複追加しない。",
+      "resultSummary": "公式投稿の索引で高崎初回集合、奈良LINE受付、クリスマス3種の会場を確認。",
       "lastFailure": {
-        "at": "2026-10-27T23:00:13.230+00:00",
+        "at": "2026-12-16T10:07:08Z",
         "kind": "access_limited",
-        "httpStatus": 200,
-        "detail": "須坂11/6-23発表は既存ID掲載済み。その他最新投稿は掲載済み会場、重複追加しない。",
-        "evidenceUrl": "https://x.com/chiikawa_popup"
+        "detail": "公式投稿の直接取得は不可。投稿の索引表示と関連公式案内を照合。",
+        "evidenceUrl": "https://x.com/chiikawa_popup",
+        "httpStatus": null
       },
       "note": "2026-10-12の確認記録。HTML取得・画像の目視確認・SNS表示範囲を区別し、保存場所の異なる原画像は取得記録により照合する。 10/25朝の観測は research/morning-20261025-source-observations.json に保存。限定・失敗では過去の成功日時を保持。 10/25夕に表示本文を確認。提示時刻は保存ファイル時刻由来のため、取得完了の実測時刻へ転記せず別観測として保全。 10/28朝の経路別・部分/失敗/キャッシュ観測は research/morning-20261028/source-observations.json を参照。"
     },
@@ -18414,10 +18414,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-16T07:57:22+09:00",
-      "lastSuccessfulAt": "2026-12-16T07:57:22+09:00",
+      "lastAttemptAt": "2026-12-16T10:07:08Z",
+      "lastSuccessfulAt": "2026-12-16T10:07:08Z",
       "lastResult": "success",
-      "resultSummary": "公式本文を取得。research/dec16-morning-source-observations.json 参照。",
+      "resultSummary": "二次先着は空きがある場合のみ。会場ごとの空きは未確認。",
       "lastFailure": null,
       "note": "名古屋の休館日は 公式発表 https://prtimes.jp/main/html/rd/p/000000211.000034263.html に明記。"
     },
@@ -18658,10 +18658,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-15T19:07:21+09:00",
-      "lastSuccessfulAt": "2026-12-15T19:07:21+09:00",
+      "lastAttemptAt": "2026-12-16T10:07:08Z",
+      "lastSuccessfulAt": "2026-12-16T10:07:08Z",
       "lastResult": "success",
-      "resultSummary": "公式ページ本文を取得。確認内容は巡回記録参照。",
+      "resultSummary": "整理券の配布予定を確認。受付方法と時刻の新情報なし。",
       "lastFailure": null,
       "note": "受付方法・時刻は別途主催者告知で確認。"
     },
@@ -19186,10 +19186,10 @@
       "cadence": "morning_evening",
       "enabled": true,
       "note": "research/dec13-morning-source-observations.json",
-      "lastAttemptAt": "2026-12-13T07:59:57+09:00",
-      "lastSuccessfulAt": "2026-12-13T07:59:57+09:00",
+      "lastAttemptAt": "2026-12-16T10:07:08Z",
+      "lastSuccessfulAt": "2026-12-16T10:07:08Z",
       "lastResult": "success",
-      "resultSummary": "12月18～20日はオンライン整理券の申込みが必要との別案内。適用範囲・受付詳細は確認できず。",
+      "resultSummary": "12/18〜20日のオンライン整理券に言及。",
       "lastFailure": null
     },
     {
@@ -19305,10 +19305,10 @@
       "cadence": "morning_evening",
       "enabled": true,
       "note": "research/dec13-evening-source-observations.json",
-      "lastAttemptAt": "2026-12-16T07:57:20+09:00",
-      "lastSuccessfulAt": "2026-12-16T07:57:20+09:00",
+      "lastAttemptAt": "2026-12-16T10:07:08Z",
+      "lastSuccessfulAt": "2026-12-16T10:07:08Z",
       "lastResult": "success",
-      "resultSummary": "公式本文を取得。research/dec16-morning-source-observations.json 参照。",
+      "resultSummary": "デジタル整理券は実施日に当日8:00受付。実施日は公式Xで前日までに案内。",
       "lastFailure": null
     },
     {
@@ -19657,6 +19657,63 @@
         "evidenceUrl": "https://www.parade-inc.net/products/c261205"
       },
       "note": "巡回記録: research/dec16-morning-source-observations.json"
+    },
+    {
+      "id": "dec16-pm-bakery-mini-x",
+      "name": "大丸東京ベーカリーmini 初日の整理券",
+      "url": "https://x.com/chiikawabakery/status/2133117429933072473",
+      "kind": "social",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec16-evening-source-observations.json",
+      "lastSuccessfulAt": null,
+      "lastAttemptAt": "2026-12-16T10:07:08Z",
+      "lastResult": "access_limited",
+      "resultSummary": "公式投稿の索引表示で12/18 8:00 Airウェイト、呼び出し15分以内。Airウェイト直リンクを照合。",
+      "lastFailure": {
+        "at": "2026-12-16T10:07:08Z",
+        "kind": "access_limited",
+        "detail": "公式投稿の直接取得は不可。投稿の索引表示と関連公式案内を照合。",
+        "evidenceUrl": "https://x.com/chiikawabakery/status/2133117429933072473",
+        "httpStatus": null
+      }
+    },
+    {
+      "id": "dec16-pm-pocket-seibu",
+      "name": "西武池袋 ちいかわぽけっと",
+      "url": "https://www.sogo-seibu.jp/ikebukuro/topics/chiikawa-pocket052026",
+      "kind": "series",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec16-evening-source-observations.json",
+      "lastSuccessfulAt": "2026-12-16T10:07:08Z",
+      "lastAttemptAt": "2026-12-16T10:07:08Z",
+      "lastResult": "success",
+      "resultSummary": "1階明治通り側専用入口、店内通過不可、開店前整列不可。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec16-pm-seven-ehomaki",
+      "name": "セブン 2027年恵方巻 公式発表",
+      "url": "https://www.sej.co.jp/company/news_release/news/2026/202612151100.html",
+      "kind": "series",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec16-evening-source-observations.json",
+      "lastSuccessfulAt": "2026-12-16T10:07:08Z",
+      "lastAttemptAt": "2026-12-16T10:07:08Z",
+      "lastResult": "success",
+      "resultSummary": "7NOWの店頭受取予約は対象2品とも税抜50円引き。",
+      "lastFailure": null
     }
   ]
 }
