@@ -36026,6 +36026,54 @@
       "decision": "12/18から別企画の購入カード。",
       "nextCheck": "公開後にサイトを照合。",
       "recheckDueAt": "2026-12-17"
+    },
+    {
+      "id": "dec17-am-9090-osaka-only",
+      "title": "9090 二次先着は大阪のみ",
+      "kind": "reservation_update",
+      "targetKey": "9090-chiikawa-2027-2",
+      "sourceIds": [
+        "9090-chiikawa-2-official"
+      ],
+      "officialAnnouncedAt": "2026-12-16",
+      "discoveredAt": "2026-12-16T23:02:12Z",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "releaseAt": null,
+      "reservationOpensAt": "2026-12-17T13:00:00+09:00",
+      "reflectDueAt": "2026-12-17",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "9090-chiikawa-2-shibuya",
+          "9090-chiikawa-2-shinsaibashi",
+          "9090-chiikawa-2-fukuoka",
+          "9090-chiikawa-2-nagoya",
+          "9090-chiikawa-2027-2"
+        ],
+        "note": "国内4会場とコラボ一覧の既存情報。海外は対象外。"
+      },
+      "listingIds": [
+        "9090-chiikawa-2-shibuya",
+        "9090-chiikawa-2-shinsaibashi",
+        "9090-chiikawa-2-fukuoka",
+        "9090-chiikawa-2-nagoya",
+        "9090-chiikawa-2027-2"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://yz-store.com/pages/9090-chiikawa",
+          "observedAt": "2026-12-16T23:02:12Z",
+          "summary": "1次抽選の最終集計により12/17 13:00の2次先着は大阪・心斎橋の一部日程のみ。東京・名古屋・福岡は全枠定員に達し実施なし。",
+          "recordPath": "research/dec17-morning-source-observations.json"
+        }
+      ],
+      "decision": "1次抽選の最終集計により12/17 13:00の2次先着は大阪・心斎橋の一部日程のみ。東京・名古屋・福岡は全枠定員に達し実施なし。",
+      "nextCheck": "公開後にサイトを照合。",
+      "recheckDueAt": "2026-12-17"
     }
   ]
 }
