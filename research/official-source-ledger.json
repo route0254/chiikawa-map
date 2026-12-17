@@ -2398,10 +2398,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T09:59:55.431Z",
-      "lastSuccessfulAt": "2026-12-17T09:59:55.431Z",
+      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
       "lastResult": "success",
-      "resultSummary": "大丸東京miniと既存季節商品の案内を再確認。",
+      "resultSummary": "大丸東京miniの12/18開店・整理券は既存掲載。",
       "lastFailure": null,
       "note": "10/12提供済みの個別一次調査を取り込む。本文/画像の確認範囲を保持し、網羅を推定しない。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。"
     },
@@ -6084,17 +6084,11 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-16T22:58:47Z",
-      "lastSuccessfulAt": "2026-10-24T23:01:27.716Z",
-      "lastResult": "access_limited",
-      "resultSummary": "佐野新都市・下田・マルイ溝口の12/18〜20の追加入場整理券。",
-      "lastFailure": {
-        "kind": "access_limited",
-        "httpStatus": null,
-        "detail": "公式Xの投稿本文は索引経由で確認。直接取得成功としては記録しない。",
-        "evidenceUrl": "https://www.sotwe.com/chiikawa_popup",
-        "at": "2026-12-16T22:58:47Z"
-      },
+      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
+      "lastResult": "success",
+      "resultSummary": "12月18～20日はLINE入場整理券を配布。12:30までの入場枠は来店前日19:00、13:00以降は各回の1時間前から受付。初日の早い枠は12月17日19:00から。",
+      "lastFailure": null,
       "note": "research/dec17-morning-source-observations.json"
     },
     {
@@ -15725,10 +15719,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T09:59:55.431Z",
-      "lastSuccessfulAt": "2026-12-17T09:59:55.431Z",
+      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
       "lastResult": "success",
-      "resultSummary": "開催一覧を公開掲載と照合。新たな開催日の差分なし。",
+      "resultSummary": "一覧と主催者の公式投稿を照合。水戸、那覇、川越の変更を反映。",
       "lastFailure": null,
       "note": "確認範囲・経路と時刻精度は research/evening-20261031/source-observations.json に記録。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。"
     },
@@ -18414,10 +18408,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T09:59:55.431Z",
-      "lastSuccessfulAt": "2026-12-17T09:59:55.431Z",
+      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
       "lastResult": "success",
-      "resultSummary": "東京・名古屋・福岡は二次なし、大阪のみ。朝の掲載と一致。",
+      "resultSummary": "特設ページと既存の受付案内を照合。",
       "lastFailure": null,
       "note": "research/dec17-morning-source-observations.json"
     },
@@ -18607,10 +18601,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T09:59:55.431Z",
-      "lastSuccessfulAt": "2026-12-17T09:59:55.431Z",
+      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
       "lastResult": "success",
-      "resultSummary": "12月18日から「パークなみんな」のTシャツ（税込3,850円）、トートバッグ（2,750円）、ジップパーカー（7,150円）、光るめがね（うさぎ、2,800円）などが順次登場予定です。販売開始日は商品によって異なります。",
+      "resultSummary": "12/18は新商品。くりまんじゅうを含むグリーティングは12/26開始。既存情報と一致。",
       "lastFailure": null,
       "note": "research/dec09-evening-source-observations.json"
     },
@@ -18675,10 +18669,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T09:59:55.431Z",
-      "lastSuccessfulAt": "2026-12-17T09:59:55.431Z",
+      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
       "lastResult": "success",
-      "resultSummary": "主催者ページを確認。整理券受付方法・開始時刻の告知は確認できず。",
+      "resultSummary": "主催者ページと公式Xを再確認。受付開始時刻は確認できず。",
       "lastFailure": null,
       "note": "research/dec17-morning-source-observations.json"
     },
@@ -18709,10 +18703,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T09:59:55.431Z",
-      "lastSuccessfulAt": "2026-12-17T09:59:55.431Z",
+      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
       "lastResult": "success",
-      "resultSummary": "12/23～27整理券は告知済み。受付方法・時刻の確定告知は確認できず。",
+      "resultSummary": "12/23～27の整理券対象日は確認。受付開始時刻未確認。無礼講なくまマスコット取扱い確認。",
       "lastFailure": null,
       "note": "research/dec17-morning-source-observations.json"
     },
@@ -19866,6 +19860,57 @@
       "lastAttemptAt": "2026-12-17T09:59:55.431Z",
       "lastResult": "success",
       "resultSummary": "12/19の冬季箱は幕張の既存案内に記載済み。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec18-am-naha-delay",
+      "name": "0%NAHA 新商品12点の発売延期",
+      "url": "https://x.com/chiikawa_popup/status/2133521315210699170",
+      "kind": "series",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec18-morning-source-observations.json",
+      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
+      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastResult": "success",
+      "resultSummary": "12月18日に発売予定だった新商品12点（優しくなったうさぎとお守りセット、福の神なくりまんじゅう・おかめのマスコットセット、ラバーストラップ、衣類・バッグなど）は、0%NAHAでの発売を延期。新しい発売日は未発表です。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec18-am-nagano-shop",
+      "name": "無礼講なくまマスコット 店頭発売",
+      "url": "https://nagano-info.jp/tenpo_nm/ginza/index.html",
+      "kind": "series",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec18-morning-source-observations.json",
+      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
+      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastResult": "success",
+      "resultSummary": "無礼講なくまマスコット（税込1,760円、1会計1点）は、12月18日に銀座・心斎橋・札幌・梅田で店頭発売。静岡PARCOは12月25日、SEOUL・TAIPEIは入荷次第。京都髙島屋の催事でも12月23日から取り扱います。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec18-am-towel",
+      "name": "タオル美術館 クッキング！ハンカチ",
+      "url": "https://towelmuseum-shop.jp/pages/chiikawa-towel",
+      "kind": "series",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec18-morning-source-observations.json",
+      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
+      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastResult": "success",
+      "resultSummary": "お菓子作りをするちいかわ・ハチワレ・うさぎのシェニール織りタオルハンカチ全3種、各2,970円（税込）。 公式通販は12/18 10:00開始。",
       "lastFailure": null
     }
   ]
