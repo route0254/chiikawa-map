@@ -2398,10 +2398,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
-      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
       "lastResult": "success",
-      "resultSummary": "大丸東京miniの12/18開店・整理券は既存掲載。",
+      "resultSummary": "大丸東京miniは既存掲載。",
       "lastFailure": null,
       "note": "10/12提供済みの個別一次調査を取り込む。本文/画像の確認範囲を保持し、網羅を推定しない。 10/26朝の親クラウド観測を追記。成功と別経路の失敗を原記録へ併記し、過去の成功日時・失敗履歴を保持。 10/28夕の経路別観測は research/evening-20261028/source-observations.json。 10/29朝の経路別観測は research/morning-20261029/source-observations.json。 10/29夕の経路別観測は research/evening-20261029/source-observations.json。過去成功時刻と失敗履歴を保持。 10/30朝の経路別観測は research/morning-20261030/source-observations.json。過去の成功日時・失敗履歴を保持。"
     },
@@ -15719,10 +15719,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
-      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
       "lastResult": "success",
-      "resultSummary": "一覧と主催者の公式投稿を照合。水戸、那覇、川越の変更を反映。",
+      "resultSummary": "現行一覧と照合。京都髙島屋の通常催事を別会場カードとして更新。",
       "lastFailure": null,
       "note": "確認範囲・経路と時刻精度は research/evening-20261031/source-observations.json に記録。 11/1夕の経路別観測は research/evening-20261101/source-observations.json。失敗・部分確認・キャッシュで従来の成功時刻を消さず、終了専用情報源の停止設定も維持。"
     },
@@ -18601,10 +18601,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
-      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
       "lastResult": "success",
-      "resultSummary": "12/18は新商品。くりまんじゅうを含むグリーティングは12/26開始。既存情報と一致。",
+      "resultSummary": "販売開始は既存情報と一致。",
       "lastFailure": null,
       "note": "research/dec09-evening-source-observations.json"
     },
@@ -18669,10 +18669,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
-      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
       "lastResult": "success",
-      "resultSummary": "主催者ページと公式Xを再確認。受付開始時刻は確認できず。",
+      "resultSummary": "主催者の期間と施設側の受付時刻を照合。施設の該当催事案内を入場の出典に採用。",
       "lastFailure": null,
       "note": "research/dec17-morning-source-observations.json"
     },
@@ -18703,10 +18703,10 @@
       ],
       "cadence": "morning_evening",
       "enabled": true,
-      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
-      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
       "lastResult": "success",
-      "resultSummary": "12/23～27の整理券対象日は確認。受付開始時刻未確認。無礼講なくまマスコット取扱い確認。",
+      "resultSummary": "主催者の対象日を照合。施設側のLINE受付開始時刻を採用。",
       "lastFailure": null,
       "note": "research/dec17-morning-source-observations.json"
     },
@@ -19873,10 +19873,10 @@
       "cadence": "morning_evening",
       "enabled": true,
       "note": "research/dec18-morning-source-observations.json",
-      "lastSuccessfulAt": "2026-12-17T22:57:04.321Z",
-      "lastAttemptAt": "2026-12-17T22:57:04.321Z",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
       "lastResult": "success",
-      "resultSummary": "12月18日に発売予定だった新商品12点（優しくなったうさぎとお守りセット、福の神なくりまんじゅう・おかめのマスコットセット、ラバーストラップ、衣類・バッグなど）は、0%NAHAでの発売を延期。新しい発売日は未発表です。",
+      "resultSummary": "公式一覧で発売延期の案内を再確認。代替発売日は確認できず。",
       "lastFailure": null
     },
     {
@@ -19911,6 +19911,91 @@
       "lastAttemptAt": "2026-12-17T22:57:04.321Z",
       "lastResult": "success",
       "resultSummary": "お菓子作りをするちいかわ・ハチワレ・うさぎのシェニール織りタオルハンカチ全3種、各2,970円（税込）。 公式通販は12/18 10:00開始。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec18-pm-kyoto-sushi",
+      "name": "むちゃうま!!ちいかわ寿司 POP UP STORE 京都髙島屋S.C. 入場整理券",
+      "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/topics/13_1_20261210112307/?category=event-campaign",
+      "kind": "venue",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec18-evening-source-observations.json",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
+      "lastResult": "success",
+      "resultSummary": "12月23日～1月6日の全営業日（1月1・2日休業）はLINE入場整理券が必要。初日12月23日の10:40～12:30入場枠は12月22日19:00から。13:00以降の枠は各回の1時間前から受け付けます。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec18-pm-kyoto-nagano",
+      "name": "ナガノマーケット POP UP SHOP 京都高島屋S.C.(百貨店) 入場整理券",
+      "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/topics/13_1_20261210114031/?category=event-campaign",
+      "kind": "venue",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec18-evening-source-observations.json",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
+      "lastResult": "success",
+      "resultSummary": "12月23～27日はLINE入場整理券が必要。初日12月23日の10:40～12:30入場枠は12月22日19:00から。13:00以降の枠は各回の1時間前から受け付けます。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec18-pm-kyoto-standard",
+      "name": "ちいかわ POP UP STORE 京都髙島屋S.C. 入場整理券",
+      "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/topics/13_1_20261210113307/?category=event-campaign",
+      "kind": "venue",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec18-evening-source-observations.json",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
+      "lastResult": "success",
+      "resultSummary": "12月23～27日はLINE入場整理券が必要。初日12月23日の10:40～12:30入場枠は12月22日19:00から。13:00以降の枠は各回の1時間前から受け付けます。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec18-pm-cha-isetan",
+      "name": "Cha-muuu 伊勢丹新宿店",
+      "url": "https://www.mistore.jp/store/shinjuku/shops/baby_kids/toys/shopnews_list/shopnews_030.html",
+      "kind": "venue",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec18-evening-source-observations.json",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
+      "lastResult": "success",
+      "resultSummary": "全会期が事前チケット制。LivePocketで12月19日23:59まで入場抽選を受付。会期を通じて1人1回のみ申込可。",
+      "lastFailure": null
+    },
+    {
+      "id": "dec18-pm-happybag",
+      "name": "ちいかわらんど初売り・ハッピーバッグ2027（未年）",
+      "url": "https://x.com/chiikawa_land/status/2133492734824775956",
+      "kind": "series",
+      "scope": [
+        "official"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "note": "research/dec18-evening-source-observations.json",
+      "lastSuccessfulAt": "2026-12-18T10:07:02.846Z",
+      "lastAttemptAt": "2026-12-18T10:07:02.846Z",
+      "lastResult": "success",
+      "resultSummary": "初売りは店舗ごとに1月1～3日から。ハッピーバッグは税込11,000円。入店予約は商品・ノベルティの取り置きではありません。 LINE入店抽選は12月18日10:00～12月20日23:59、結果は12月21日中。空きがある店舗のみ12月21～23日の各20:00に順次二次先着。対象日・二次受付日は公式画像で店舗別にご確認ください。",
       "lastFailure": null
     }
   ]
