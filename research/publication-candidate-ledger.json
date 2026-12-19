@@ -36754,6 +36754,92 @@
       "decision": "初売りは店舗ごとに1月1～3日から。ハッピーバッグは税込11,000円。入店予約は商品・ノベルティの取り置きではありません。 LINE入店抽選は12月18日10:00～12月20日23:59、結果は12月21日中。空きがある店舗のみ12月21～23日の各20:00に順次二次先着。対象日・二次受付日は公式画像で店舗別にご確認ください。",
       "nextCheck": "公開後に該当データと公開画面を照合。",
       "recheckDueAt": "2026-12-18"
+    },
+    {
+      "id": "dec19-pm-makuhari-weather",
+      "title": "幕張クリスマスマーケット 降雪による開催可否",
+      "kind": "listing_update",
+      "targetKey": "chiikawa-christmas-market-2026-toyosuna",
+      "sourceIds": [
+        "nov10-publish-06-chiikawa-christmas-market-2026-toyosuna-source"
+      ],
+      "officialAnnouncedAt": "2026-12-18",
+      "discoveredAt": "2026-12-19",
+      "eventStartsAt": "2026-12-20",
+      "eventEndsAt": "2026-12-21",
+      "releaseAt": null,
+      "reservationOpensAt": null,
+      "reflectDueAt": "2026-12-19",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-christmas-market-2026-toyosuna",
+          "abema-chiikawa-christmas-market-2026"
+        ],
+        "note": "掲載IDに紐付け。"
+      },
+      "listingIds": [
+        "chiikawa-christmas-market-2026-toyosuna",
+        "abema-chiikawa-christmas-market-2026"
+      ],
+      "state": "ready",
+      "priority": "high",
+      "evidence": [
+        {
+          "url": "https://contents-abema.com/chiikawa-christmas-market/news/",
+          "observedAt": "2026-12-19T10:02:22.233Z",
+          "summary": "【12月20日・21日の開催は未定】降雪の影響を踏まえ、20日（日）分は19日（土）21:00、21日（月）分は20日（日）21:00に、開催可否とチケットの払い戻しの有無を発表予定です。該当日のチケット購入者にはアソビュー！からメールが届きます。お出かけ前に主催者の最新案内をご確認ください。",
+          "recordPath": "research/dec19-evening-source-observations.json"
+        }
+      ],
+      "decision": "【12月20日・21日の開催は未定】降雪の影響を踏まえ、20日（日）分は19日（土）21:00、21日（月）分は20日（日）21:00に、開催可否とチケットの払い戻しの有無を発表予定です。該当日のチケット購入者にはアソビュー！からメールが届きます。お出かけ前に主催者の最新案内をご確認ください。",
+      "nextCheck": "12/19・20の21:05 JSTに翌日の公式開催可否・返金情報を再確認。",
+      "recheckDueAt": "2026-12-19"
+    },
+    {
+      "id": "dec19-pm-applibot-snow-fes",
+      "title": "ちいかわぽけっと 2027さっぽろ雪まつり",
+      "kind": "new_listing",
+      "targetKey": "chiikawa-pocket-2027-02-04-snow-fes-odori",
+      "sourceIds": [
+        "dec19-pm-applibot-snow-fes"
+      ],
+      "officialAnnouncedAt": "2026-12-17T15:26:00+09:00",
+      "discoveredAt": "2026-12-18",
+      "eventStartsAt": "2027-02-04",
+      "eventEndsAt": "2027-02-14",
+      "releaseAt": "2027-02-04T11:00:00+09:00",
+      "reservationOpensAt": null,
+      "reflectDueAt": "2027-02-03",
+      "publishedAt": null,
+      "existingMatch": {
+        "status": "matched",
+        "ids": [
+          "chiikawa-pocket-2027-02-04-snow-fes-odori",
+          "chiikawa-pocket-2027-02-04-sapporo-parco",
+          "chiikawa-pocket-sapporo-snow-festival-2027"
+        ],
+        "note": "掲載IDに紐付け。"
+      },
+      "listingIds": [
+        "chiikawa-pocket-2027-02-04-snow-fes-odori",
+        "chiikawa-pocket-2027-02-04-sapporo-parco",
+        "chiikawa-pocket-sapporo-snow-festival-2027"
+      ],
+      "state": "ready",
+      "priority": "normal",
+      "evidence": [
+        {
+          "url": "https://www.applibot.co.jp/news/202612171531224916/",
+          "observedAt": "2026-12-19T10:02:22.233Z",
+          "summary": "大通会場6丁目の雪像とラリーは2/4〜11。札幌PARCO B2F GATEの物販は2/4〜14。入場整理券詳細は未発表。",
+          "recordPath": "research/dec19-evening-source-observations.json"
+        }
+      ],
+      "decision": "大通会場6丁目の雪像とラリーは2/4〜11。札幌PARCO B2F GATEの物販は2/4〜14。入場整理券詳細は未発表。",
+      "nextCheck": "入場整理券の対象日・受付時刻を次回巡回で確認。",
+      "recheckDueAt": "2026-12-20"
     }
   ]
 }
