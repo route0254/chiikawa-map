@@ -19997,6 +19997,24 @@
       "lastResult": "success",
       "resultSummary": "初売りは店舗ごとに1月1～3日から。ハッピーバッグは税込11,000円。入店予約は商品・ノベルティの取り置きではありません。 LINE入店抽選は12月18日10:00～12月20日23:59、結果は12月21日中。空きがある店舗のみ12月21～23日の各20:00に順次二次先着。対象日・二次受付日は公式画像で店舗別にご確認ください。",
       "lastFailure": null
+    },
+    {
+      "id": "dec19-pm-applibot-snow-fes",
+      "name": "アプリボット 2027さっぽろ雪まつり告知",
+      "url": "https://www.applibot.co.jp/news/202612171531224916/",
+      "kind": "series",
+      "scope": [
+        "official",
+        "collaboration"
+      ],
+      "cadence": "morning_evening",
+      "enabled": true,
+      "lastAttemptAt": null,
+      "lastSuccessfulAt": null,
+      "lastResult": "not_checked",
+      "resultSummary": null,
+      "lastFailure": null,
+      "note": "取得経路と観測時刻は research/dec19-evening-source-observations.json を参照。"
     }
   ]
 }
